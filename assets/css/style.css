@@ -587,3 +587,6 @@ color:transparent;-webkit-text-stroke:1.5px rgba(247,244,238,.14);white-space:no
 .ac-stat{grid-column:1 / 7;grid-row:auto}
 .ac-year{top:38%;font-size:9rem}
 }
+
+/* About hero: awards-night photo is portrait; frame on faces, not midsections */
+.page-hero .ph-media img[src*="award-night-team"]{object-position:50% 20%;transform-origin:50% 20%}
