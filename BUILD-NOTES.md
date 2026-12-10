@@ -184,3 +184,89 @@ Hamburg); Devil's Hole; Roswell; View Park. (Dec 9 meeting notes.)
   blog, contact, service-area, sitemap, robots, llms, CSS, JS, 404) — all 200.
 - Total site size: ~11 MB (mostly the 25 photos). No hotlinks, no stock photos.
 - Rebuild any time with: `cd ~/workspace/rockworks-masonry-audit && python3 build.py`
+
+## Service-area correction + slim footer (Dec 10, 2026, evening)
+
+Final settled spec from Elizabeth (overrides the earlier "delete the page"
+direction): the **/service-area/ page STAYS** — in the build, sitemap, and
+nav — redesigned as a proper modern page, and **no exclusionary language
+anywhere** on the site.
+
+- **Service-area hub redesigned**: short elegant intro, then the 21 towns as
+  ONE inline text list (`.town-line`: town names in Poppins 500, hairline
+  underline, red middot separators, generous line-height) — each town linked
+  exactly once, no county sections, no boxes, no cards, no duplicate list.
+  The two hub FAQs ("Do you serve my town?", "How do I get an estimate?")
+  are now rendered visibly as well as in FAQPage schema.
+- **Exclusionary language removed everywhere**: "Southtowns only" / "South
+  Towns only" and "we do not work in Buffalo city or the North Towns" are
+  gone from every page (home, services hub, service-area hub, About, town
+  pages, llms.txt). Positive Southtowns framing kept ("across the
+  Southtowns", "serves {town}, NY") — where they work, never where they
+  don't. The word "only" now appears on the site solely in unrelated
+  contexts (e.g. "Only print what John will stand behind" in NEEDS JOHN
+  notes, "the only kind of mailbox that survives the winter").
+- **Homepage**: "Where do you work?" FAQ dropped; intro rewritten with no
+  service-area claim ("based in Springville, providing brick, block, and
+  stone work… for homeowners"); "We are local" paragraph rewritten without
+  the boundary line; the home "Where we work" town-list section removed
+  (it duplicated the hub); H1 shortened to "Masonry & Hardscape
+  Contractor in Springville, NY".
+- **About**: "Where we work" section and FAQ rewritten positively; the
+  street-address NEEDS JOHN note reworded ("service-area only?" dropped).
+- **Town pages**: "Do you serve {town}?" FAQ and answer box reworded
+  ("{town} is in our service area" dropped; still "serves {town}, NY").
+- **Footer slimmed**: logo on white badge, one-line descriptor, phone ·
+  email · Facebook, and 4 links (Services, About, Contact, Free Estimate)
+  plus copyright. No town links, no service list, no About column. The
+  dead `service_links`/`town_links` builders were removed from template.py.
+- **JSON-LD**: business description simplified (town list dropped);
+  `areaServed` (21 towns) kept in schema — structured data only, supports
+  the town pages Elizabeth approved for search. Parent to confirm whether
+  Elizabeth wants those removed too.
+- **llms.txt**: exclusionary service-area bullet and "Do not describe this
+  business as serving Buffalo city or the North Towns" note removed;
+  towns section retitled "Towns with dedicated pages (21)".
+
+## Layout issues found and fixed in screenshot verification (Dec 10, 2026)
+
+1. **CTA band red dash (all pages)**: the `h2::after` red underline rule
+   (`main .wrap h2::after`) outranked the `.cta-band h2::after{content:none}`
+   suppression, so a stray 56px red bar rendered at the far left edge of
+   every CTA band. Fixed by raising the suppression selector to
+   `main .wrap .cta-band h2::after{content:none}`. Verified gone on the
+   home and service-area screenshots.
+2. **Service-area hub FAQs were schema-only**: the hub's `faqs` list fed
+   FAQPage JSON-LD but was never rendered visibly (the body never called
+   `faq_section`). Fixed: the hub body now renders its two FAQs visibly.
+   NOTE: the **services hub has the same pre-existing pattern** (its 3 FAQs
+   are in JSON-LD only, no visible section) — left as-is, flagging for a
+   decision; it was not part of this correction.
+3. **Counters in load-time screenshots read 0 / partial values** (e.g. "In
+   business since 207", "0.4 stars from 0 reviews"): this is the 1.4s
+   count-up animation caught mid-flight at screenshot time, not a defect —
+   the JS lands on the exact targets (2007, 4.3, 4), static HTML holds the
+   final values, and reduced-motion/no-JS shows the finals immediately.
+   (Headless `--virtual-time-budget` screenshots freeze rAF timestamps, so
+   they show 0s — a headless artifact; real-time screenshots show the
+   animation progressing normally.)
+
+## Verification results (build.py, Dec 10, 2026, after correction)
+
+- 55 pages built (+404.html) — 56 HTML files, 0 errors.
+- 56 unique titles, 56 unique meta descriptions, exactly 1 H1 per page.
+- NEEDS JOHN placeholders: 317 (unchanged — no content changed beyond the
+  correction above). 33 images referenced; 6 missing — the same 6 pending
+  Facebook photos as before.
+- Grep of built HTML: no "Southtowns only", "South Towns only",
+  "do not work in Buffalo", or "North Towns" anywhere in page copy
+  (only hit is this BUILD-NOTES.md file itself, documenting the change).
+- /service-area/ present in build and sitemap; each of the 21 towns linked
+  exactly once on the hub page; 0 town links in the footer on every page
+  checked; nav still links Service Area.
+- Screenshots (Playwright Chromium headless shell, local server port 8471):
+  home desktop + mobile, service-area desktop + mobile, flagstone-patios
+  service page, Hamburg town page, award-driveway project page — hero image
+  shows, logo mark renders, no overlaps or breaks at 1280px or 390px.
+  The sticky mobile call bar floats over content while scrolling by design
+  (body has 88px bottom padding so page ends are not covered).
