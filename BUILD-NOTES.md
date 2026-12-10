@@ -299,3 +299,23 @@ sitemap.xml and _redirects is byte-for-byte what the generator produced.
 **Generator warning:** if `build.py` writes `assets/css/style.css` or
 `assets/js/main.js`, copy these two files into the generator's templates
 first, or a re-run will undo the redesign.
+
+## Facebook photos + Before & After page — December 9, 2026
+
+- Pulled from the Rock Works Facebook Page (Photos tab, 235 photos reviewed)
+  into `assets/facebook/`: award-plaque, june-2026-home-makeover-1,
+  june-2026-patio-before / -after, makeover-garage-before, makeover-entry-before,
+  makeover-garage-after, makeover-entry-after, river-rock-veneer-home,
+  chimney-under-construction, interior-stone-fireplace, outdoor-fireplace-2015.
+  Before/after pairs come from Facebook posts captioned "Before" / "After".
+- **Still missing:** `catalog-pool-patio.jpg` (the Jan 15, 2026 catalog photo is
+  not in the Page's Photos tab) and `hamburg-unilock-job.jpg` (Unilock posted
+  that job on its own page/reel; not in Rock Works' photos). Get originals from John.
+- New page `/before-after/` (added to sitemap.xml, llms.txt, projects hub;
+  main.js adds a "Before & After" nav link on every page). Own BreadcrumbList,
+  ImageGallery and FAQPage schema. On desktop each pair pins full-screen and
+  scrolling drives the wipe; on mobile it auto-sweeps; always draggable.
+- Service heroes/cards now use Facebook job photos for stone veneer,
+  fireplaces and new chimneys (`SERVICE_IMG` in main.js).
+- Removed two leftover CSS rules (`.ba-before::after`, `.ba-after::after`) that
+  drew a stray "AFTER" label on the slider.
