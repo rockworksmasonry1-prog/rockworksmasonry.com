@@ -541,3 +541,18 @@ transition:opacity .5s .2s,transform .7s .2s var(--ease)}
 .cmp-word{font-size:3.2rem}
 }
 @media (prefers-reduced-motion:reduce){.cmp-word{display:none}}
+
+/* ================= header: always visible, never wraps ================= */
+.site-header,.site-header.hide{transform:none!important}
+.main-nav a{white-space:nowrap}
+@media (min-width:861px) and (max-width:1240px){
+.header-inner{gap:12px}
+.main-nav a{padding:10px 9px;font-size:.86rem}
+.main-nav a::after{left:9px;right:9px}
+.header-phone{display:none}
+.brand-word{display:none}
+}
+@media (min-width:861px) and (max-width:980px){
+.main-nav a{padding:10px 7px;font-size:.82rem}
+.header-inner > .btn{padding:12px 16px;font-size:.82rem}
+}
