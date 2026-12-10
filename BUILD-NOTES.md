@@ -270,3 +270,32 @@ anywhere** on the site.
   shows, logo mark renders, no overlaps or breaks at 1280px or 390px.
   The sticky mobile call bar floats over content while scrolling by design
   (body has 88px bottom padding so page ends are not covered).
+
+## Redesign — December 9, 2026 (Bucher Digital)
+
+"Cinematic Stone" visual redesign, done entirely in `assets/css/style.css`
+and `assets/js/main.js`. **No HTML file was changed**, so every title, meta
+description, canonical, H1, internal link, JSON-LD block (GeneralContractor,
+Service, FAQPage, HowTo, BreadcrumbList, Article), robots.txt, llms.txt,
+sitemap.xml and _redirects is byte-for-byte what the generator produced.
+
+- `main.js` regroups each page's flat content into full-width bands at run
+  time (one per H2), builds a photographic page hero from the existing
+  breadcrumb + H1 + lead on inner pages, adds decorative service photography
+  (alt="", aria-hidden), a trust marquee, horizontal featured-work showcase,
+  drag-to-compare before/after slider, and a CTA band with photo.
+- Motion: GSAP 3.12.5 + ScrollTrigger + Lenis 1.1.13, loaded from jsDelivr
+  after the page is usable. Masked word reveals, clip-path image wipes,
+  scroll-scrubbed parallax, pinned horizontal showcase, magnetic buttons,
+  custom cursor, scroll progress bar. Page transitions use cross-document
+  View Transitions (CSS) with a JS curtain fallback.
+- Respects `prefers-reduced-motion` (everything still and visible) and works
+  without JS (base styles). All original behaviour kept: mobile nav, mailto
+  estimate form, counters, pending-photo swap.
+- Before/after slider: activates automatically on any page with a figure
+  captioned "before:" followed by one captioned "after:" — drop
+  `june-2026-patio-before.jpg` / `-after.jpg` into `assets/facebook/`.
+
+**Generator warning:** if `build.py` writes `assets/css/style.css` or
+`assets/js/main.js`, copy these two files into the generator's templates
+first, or a re-run will undo the redesign.
