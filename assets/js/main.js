@@ -288,7 +288,7 @@
       var bImg=bi.cloneNode();bImg.className='ba-img ba-img-before';bImg.removeAttribute('data-pending');
       var aWrap=el('div','ba-after');var aImg=ai.cloneNode();aImg.className='ba-img';aImg.removeAttribute('data-pending');aImg.alt='';
       aWrap.appendChild(aImg);sl.appendChild(bImg);sl.appendChild(aWrap);
-      sl.appendChild(el('span','ba-tag ba-tag-b','Before'));sl.appendChild(el('span','ba-tag ba-tag-a','After'));
+      sl.insertBefore(el('span','ba-tag ba-tag-b','Before'),aWrap);aWrap.appendChild(el('span','ba-tag ba-tag-a','After'));
       var handle=el('div','ba-handle','<i></i><b aria-hidden="true">&larr; &rarr;</b>');sl.appendChild(handle);
       var rng=el('input','ba-range');rng.type='range';rng.min=0;rng.max=100;rng.value=50;rng.setAttribute('aria-label','Drag to compare before and after');
       sl.appendChild(rng);
@@ -319,7 +319,9 @@
     if(top){top.insertBefore(el('span','cmp-num',(i<9?'0':'')+(i+1)+' / '+(d.querySelectorAll('.band--compare').length<10?'0':'')+d.querySelectorAll('.band--compare').length),top.firstChild);}
     var fp=b.querySelector('.band-body > p');if(top&&fp&&b.querySelector('.band-body > .ba')&&fp.compareDocumentPosition(b.querySelector('.band-body > .ba'))&4){top.appendChild(fp);}
     var ba=b.querySelector('.ba');
-    if(ba){var wd=el('div','cmp-word','<span class="cw-b">Before</span><span class="cw-a">After</span>');wd.setAttribute('aria-hidden','true');var sl0=ba.querySelector('.ba-slider')||ba;sl0.appendChild(wd);}
+    if(ba){var sl0=ba.querySelector('.ba-slider'),aw=sl0&&sl0.querySelector('.ba-after');
+      if(sl0&&aw){var wb=el('span','cmp-word cmp-b','Before'),wa=el('span','cmp-word cmp-a','After');
+        wb.setAttribute('aria-hidden','true');wa.setAttribute('aria-hidden','true');sl0.insertBefore(wb,aw);aw.appendChild(wa);}}
   });
 
   // Photos not on disk yet: swap in a "photo coming soon" block.
@@ -562,15 +564,9 @@
     // flips, and the frame opens up. Elsewhere: an automatic sweep.
     d.querySelectorAll('.ba-slider').forEach(function(sl){
       var band=sl.closest('.band--compare'),o={v:100};
-      var wb=band&&band.querySelector('.cw-b'),wa=band&&band.querySelector('.cw-a');
-      var tb=sl.querySelector('.ba-tag-b'),ta=sl.querySelector('.ba-tag-a');
-      function paint(){
-        if(!sl.classList.contains('touched')){sl.baSet(o.v);}
-        var p=1-o.v/100;
-        if(wb){wb.style.opacity=1-p;wb.style.transform='translateY('+(-p*40)+'%)';}
-        if(wa){wa.style.opacity=p;wa.style.transform='translateY('+((1-p)*40)+'%)';}
-        if(tb){tb.style.opacity=Math.min(1,o.v/30);} if(ta){ta.style.opacity=Math.min(1,(100-o.v)/30);}
-      }
+      // Labels live inside their own photo layer, so they wipe with it and
+      // always match what is on screen, whether scrolled or dragged.
+      function paint(){if(!sl.classList.contains('touched')){sl.baSet(o.v);}}
       if(band&&desktop){
         gsap.timeline({scrollTrigger:{trigger:band,start:'top top',end:'+=170%',pin:true,scrub:.6,anticipatePin:1},onUpdate:paint})
           .fromTo(sl,{clipPath:'inset(9% 14% 9% 14% round 2px)',scale:.94},{clipPath:'inset(0% 0% 0% 0% round 2px)',scale:1,duration:.5,ease:'power2.out'},0)
