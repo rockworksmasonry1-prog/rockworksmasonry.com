@@ -10,3 +10,5 @@
 /news /blog/ 301
 /news/* /blog/ 301
 /cart / 301
+/pizza-ovens /outdoor-kitchens/ 301
+/fire-boulders /fire-pits/ 301
