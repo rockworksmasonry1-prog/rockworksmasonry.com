@@ -40,7 +40,7 @@
     'services':IMG+'flagstone-patio-with-landscape.jpg',
     'service-area':IMG+'patio-fire-pit-woods-1.jpg',
     'projects':FB+'award-driveway-aerial-2.jpg',
-    'about':IMG+'patio-fire-pit-dusk-pool.jpg',
+    'about':FB+'award-driveway-aerial-2.jpg',
     'contact':IMG+'flagstone-patio-walkway.jpg',
     'blog':IMG+'flagstone-walkway-house.jpg',
     'town':IMG+'patio-fire-pit-woods-1.jpg'
@@ -140,6 +140,7 @@
       else if(has('.steps')){type='process';}
       else if(has('details.faq')){type='faq';}
       else if(has('.town-list, .town-line')){type='towns';}
+      else if(has('.award-collage')){type='award';}
       else if(elems.filter(function(x){return x.tagName==='FIGURE'&&/^\s*[^:]{0,40}before:/i.test((x.querySelector('figcaption')||{}).textContent||'');}).length){type='compare';}
       else if(elems.filter(function(x){return x.tagName==='P'&&x.firstElementChild&&x.firstElementChild.tagName==='STRONG'&&x.innerHTML.trim().indexOf('<strong>')===0;}).length>=3){type='pillars';}
       if(isHome&&type==='prose'&&firstH2Band){type='statement';}
@@ -183,7 +184,7 @@
     // tones: alternate light / stone; showcase, process are dark
     var light=true;
     bands.forEach(function(b){
-      if(b.classList.contains('band--showcase')||b.classList.contains('band--process')||b.classList.contains('band--compare')){b.classList.add('tone-dark');light=true;return;}
+      if(b.classList.contains('band--showcase')||b.classList.contains('band--process')||b.classList.contains('band--compare')||b.classList.contains('band--award')){b.classList.add('tone-dark');light=true;return;}
       if(b.classList.contains('band--statement')||b.classList.contains('band--intro')){light=false;return;}
       if(!light){b.classList.add('tone-stone');}
       light=!light;
@@ -312,6 +313,13 @@
       i++;
     }
   }
+
+  // Award band (About): giant outlined year behind the collage
+  d.querySelectorAll('.award-collage').forEach(function(c){
+    var bd=c.closest('.band'),tp=bd&&bd.querySelector('.band-top'),fp=bd&&bd.querySelector('.band-body > p');if(tp&&fp){tp.appendChild(fp);}
+    var y=el('div','ac-year','2026');y.setAttribute('aria-hidden','true');c.insertBefore(y,c.firstChild);
+    var st=el('div','ac-stat','<b>220+</b><span>entries &middot; Best Driveway Finalist</span>');st.setAttribute('aria-hidden','true');c.appendChild(st);
+  });
 
   // Compare bands (Before & After page): chapter numbers + giant word that flips
   d.querySelectorAll('.band--compare').forEach(function(b,i){
@@ -517,9 +525,27 @@
 
     // ---- Figures: clip wipe + inner parallax
     d.querySelectorAll('main .fig-frame').forEach(function(f){
+      if(f.closest('.award-collage')){return;}
       var im=f.querySelector('img');
       gsap.fromTo(f,{clipPath:'inset(100% 0% 0% 0%)'},{clipPath:'inset(0% 0% 0% 0%)',duration:1.6,ease:'expo.inOut',scrollTrigger:{trigger:f,start:'top 85%'}});
       gsap.fromTo(im,{scale:1.25},{scale:1.05,ease:'none',scrollTrigger:{trigger:f,start:'top bottom',end:'bottom top',scrub:true}});
+    });
+
+    // ---- Award collage (About): photos arrive one by one at different
+    // speeds, the plaque tilts into place, the year slides behind them
+    d.querySelectorAll('.award-collage').forEach(function(c){
+      var team=c.querySelector('.ac-team .fig-frame'),plq=c.querySelector('.ac-plaque'),drv=c.querySelector('.ac-drive .fig-frame'),yr=c.querySelector('.ac-year'),stat=c.querySelector('.ac-stat');
+      var tl=gsap.timeline({scrollTrigger:{trigger:c,start:'top 75%'}});
+      if(team){tl.fromTo(team,{clipPath:'inset(100% 0% 0% 0%)'},{clipPath:'inset(0% 0% 0% 0%)',duration:1.5,ease:'expo.inOut'},0)
+        .fromTo(team.querySelector('img'),{scale:1.3},{scale:1,duration:2,ease:'expo.out'},0);}
+      if(drv){tl.fromTo(drv,{clipPath:'inset(0% 0% 0% 100%)'},{clipPath:'inset(0% 0% 0% 0%)',duration:1.5,ease:'expo.inOut'},.25);}
+      if(plq){tl.fromTo(plq,{y:120,rotate:-9,opacity:0},{y:0,rotate:-3,opacity:1,duration:1.6,ease:'expo.out'},.5);}
+      if(stat){tl.fromTo(stat,{y:40,opacity:0},{y:0,opacity:1,duration:1.2,ease:'expo.out'},.9);}
+      if(desktop){
+        if(plq){gsap.to(plq,{yPercent:-22,rotate:2,ease:'none',scrollTrigger:{trigger:c,start:'top bottom',end:'bottom top',scrub:true}});}
+        if(team){gsap.fromTo(team.querySelector('img'),{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:c,start:'top bottom',end:'bottom top',scrub:true}});}
+        if(yr){gsap.fromTo(yr,{xPercent:12},{xPercent:-18,ease:'none',scrollTrigger:{trigger:c,start:'top bottom',end:'bottom top',scrub:true}});}
+      }
     });
 
     // ---- Service cards: staggered clip reveal
