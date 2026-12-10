@@ -26,14 +26,15 @@
     'fire-pits':FB+'fire-boulders-flames.jpg',
     'outdoor-kitchens':IMG+'outdoor-kitchen-grill-island-umbrella.jpg',
     'paver-driveways':FB+'award-driveway-aerial-2.jpg',
-    'stone-veneer':IMG+'cultured-and-veneer-stone.jpg',
+    'stone-veneer':FB+'river-rock-veneer-home.jpg',
     'ponds-waterfalls':IMG+'pondless-waterfall.jpg',
-    'fireplaces':IMG+'patio-fire-pit-dusk-pool.jpg',
+    'fireplaces':FB+'interior-stone-fireplace.jpg',
     'stone-mailboxes-columns':IMG+'stone-mailbox.jpg',
     'restoration':IMG+'stone-steps-house-entry.jpg',
     'new-construction':IMG+'stone-columns-in-front-of-house.jpg',
     'chimney-repair':IMG+'chimney.jpg',
-    'new-chimneys':IMG+'chimney.jpg'
+    'new-chimneys':FB+'chimney-under-construction.jpg',
+    'before-after':FB+'june-2026-home-makeover-1.jpg'
   };
   var SECTION_IMG={
     'services':IMG+'flagstone-patio-with-landscape.jpg',
@@ -48,6 +49,12 @@
   function decoImg(src,cls){var i=el('img',cls||'');i.src=src;i.alt='';i.setAttribute('aria-hidden','true');i.decoding='async';return i;}
   function slugOf(href){return (href||'').replace(/^https?:\/\/[^/]+/,'').replace(/^\/|\/$/g,'').split('/')[0];}
 
+  // Before & After gallery link in the main nav (after Projects)
+  (function(){
+    var nav=d.querySelector('.main-nav');if(!nav||nav.querySelector('a[href="/before-after/"]')){return;}
+    var pj=nav.querySelector('a[href="/projects/"]');var a=el('a','','Before &amp; After');a.href='/before-after/';
+    if(pj&&pj.nextSibling){nav.insertBefore(a,pj.nextSibling);}else{nav.appendChild(a);}
+  })();
   var header=d.querySelector('.site-header');
   var main=d.querySelector('main');
   var wrap=main&&main.querySelector(':scope > .wrap');
@@ -133,6 +140,7 @@
       else if(has('.steps')){type='process';}
       else if(has('details.faq')){type='faq';}
       else if(has('.town-list, .town-line')){type='towns';}
+      else if(elems.filter(function(x){return x.tagName==='FIGURE'&&/^\s*[^:]{0,40}before:/i.test((x.querySelector('figcaption')||{}).textContent||'');}).length){type='compare';}
       else if(elems.filter(function(x){return x.tagName==='P'&&x.firstElementChild&&x.firstElementChild.tagName==='STRONG'&&x.innerHTML.trim().indexOf('<strong>')===0;}).length>=3){type='pillars';}
       if(isHome&&type==='prose'&&firstH2Band){type='statement';}
       if(g.head){firstH2Band=false;}
@@ -175,7 +183,7 @@
     // tones: alternate light / stone; showcase, process are dark
     var light=true;
     bands.forEach(function(b){
-      if(b.classList.contains('band--showcase')||b.classList.contains('band--process')){b.classList.add('tone-dark');light=true;return;}
+      if(b.classList.contains('band--showcase')||b.classList.contains('band--process')||b.classList.contains('band--compare')){b.classList.add('tone-dark');light=true;return;}
       if(b.classList.contains('band--statement')||b.classList.contains('band--intro')){light=false;return;}
       if(!light){b.classList.add('tone-stone');}
       light=!light;
@@ -305,6 +313,15 @@
       i++;
     }
   }
+
+  // Compare bands (Before & After page): chapter numbers + giant word that flips
+  d.querySelectorAll('.band--compare').forEach(function(b,i){
+    var top=b.querySelector('.band-top');
+    if(top){top.insertBefore(el('span','cmp-num',(i<9?'0':'')+(i+1)+' / '+(d.querySelectorAll('.band--compare').length<10?'0':'')+d.querySelectorAll('.band--compare').length),top.firstChild);}
+    var fp=b.querySelector('.band-body > p');if(top&&fp&&b.querySelector('.band-body > .ba')&&fp.compareDocumentPosition(b.querySelector('.band-body > .ba'))&4){top.appendChild(fp);}
+    var ba=b.querySelector('.ba');
+    if(ba){var wd=el('div','cmp-word','<span class="cw-b">Before</span><span class="cw-a">After</span>');wd.setAttribute('aria-hidden','true');var sl0=ba.querySelector('.ba-slider')||ba;sl0.appendChild(wd);}
+  });
 
   // Photos not on disk yet: swap in a "photo coming soon" block.
   d.querySelectorAll('img[data-pending]').forEach(function(img){
@@ -541,14 +558,34 @@
       gsap.from(steps,{y:70,opacity:0,duration:1.3,ease:E,stagger:.15,scrollTrigger:{trigger:b.querySelector('.steps'),start:'top 80%'}});
     });
 
-    // ---- Before/after: the slider sweeps on its own when it scrolls in,
-    // then hands control to the visitor
+    // ---- Before/after.
+    // Before & After page (desktop): each pair pins full-screen and the
+    // scroll itself drags the wipe from before to after, the giant word
+    // flips, and the frame opens up. Elsewhere: an automatic sweep.
     d.querySelectorAll('.ba-slider').forEach(function(sl){
-      var o={v:100};
-      gsap.timeline({scrollTrigger:{trigger:sl,start:'top 70%'},onUpdate:function(){if(!sl.classList.contains('touched')){sl.baSet(o.v);}}})
-        .fromTo(sl,{clipPath:'inset(8% 8% 8% 8%)'},{clipPath:'inset(0% 0% 0% 0%)',duration:1.2,ease:'expo.out'},0)
-        .to(o,{v:6,duration:1.3,ease:'power2.inOut'},.3)
-        .to(o,{v:50,duration:1.1,ease:'expo.out'});
+      var band=sl.closest('.band--compare'),o={v:100};
+      var wb=band&&band.querySelector('.cw-b'),wa=band&&band.querySelector('.cw-a');
+      var tb=sl.querySelector('.ba-tag-b'),ta=sl.querySelector('.ba-tag-a');
+      function paint(){
+        if(!sl.classList.contains('touched')){sl.baSet(o.v);}
+        var p=1-o.v/100;
+        if(wb){wb.style.opacity=1-p;wb.style.transform='translateY('+(-p*40)+'%)';}
+        if(wa){wa.style.opacity=p;wa.style.transform='translateY('+((1-p)*40)+'%)';}
+        if(tb){tb.style.opacity=Math.min(1,o.v/30);} if(ta){ta.style.opacity=Math.min(1,(100-o.v)/30);}
+      }
+      if(band&&desktop){
+        gsap.timeline({scrollTrigger:{trigger:band,start:'top top',end:'+=170%',pin:true,scrub:.6,anticipatePin:1},onUpdate:paint})
+          .fromTo(sl,{clipPath:'inset(9% 14% 9% 14% round 2px)',scale:.94},{clipPath:'inset(0% 0% 0% 0% round 2px)',scale:1,duration:.5,ease:'power2.out'},0)
+          .fromTo(sl.querySelectorAll('.ba-img'),{scale:1.16},{scale:1,duration:1.6,ease:'none'},0)
+          .to(o,{v:0,duration:1.1,ease:'power1.inOut'},.35)
+          .to({},{duration:.25});
+        paint();
+      }else{
+        gsap.timeline({scrollTrigger:{trigger:sl,start:'top 70%'},onUpdate:paint})
+          .fromTo(sl,{clipPath:'inset(8% 8% 8% 8%)'},{clipPath:'inset(0% 0% 0% 0%)',duration:1.2,ease:'expo.out'},0)
+          .to(o,{v:6,duration:1.3,ease:'power2.inOut'},.3)
+          .to(o,{v:50,duration:1.1,ease:'expo.out'});
+      }
     });
 
     // ---- FAQ rows
