@@ -268,7 +268,6 @@
     if(!header){return;}
     var y=window.scrollY;
     header.classList.toggle('scrolled',y>40);
-    header.classList.toggle('hide',y>lastY&&y>600&&!(n&&n.classList.contains('open')));
     lastY=y;
   }
   window.addEventListener('scroll',onScroll,{passive:true});
@@ -449,7 +448,6 @@
       var hImg=hero.querySelector('.hero-media img');
       var hWords=splitWords(hero.querySelector('h1'));
       var tl=gsap.timeline({defaults:{ease:E}});
-      if(header){tl.from(header,{yPercent:-100,duration:1.2},0.3);}
       if(hImg){tl.fromTo(hImg,{scale:1.35,clipPath:'inset(18% 22% 18% 22%)'},{scale:1,clipPath:'inset(0% 0% 0% 0%)',duration:2,ease:'expo.inOut'},0);}
       tl.from('.hero-eyebrow',{y:30,opacity:0,duration:1.1},0.9)
         .from(hWords,{yPercent:115,duration:1.3,stagger:.06},1.0)
