@@ -1,0 +1,12 @@
+/home / 301
+/hardscapes /services/ 301
+/chimneys /services/ 301
+/cultured-veneer-stone /stone-veneer/ 301
+/water-features /ponds-waterfalls/ 301
+/ponds /ponds-waterfalls/ 301
+/waterfalls /ponds-waterfalls/ 301
+/chimneys-1 /chimney-repair/ 301
+/hardscapes-1 /flagstone-patios/ 301
+/news /blog/ 301
+/news/* /blog/ 301
+/cart / 301
