@@ -650,3 +650,9 @@ background:rgba(16,14,12,.35);-webkit-backdrop-filter:blur(6px);backdrop-filter:
 .band--showcase .card-body a.more{grid-column:1!important;grid-row:auto!important;justify-self:start;margin-top:10px}
 .showcase-progress{display:none!important}
 @media (max-width:860px){.band--showcase .cards{grid-template-columns:1fr}.band--showcase .card img,.band--showcase .photo-pending{height:62vw!important}}
+
+/* footer social icons (Dec 11 2026) */
+.footer-social{display:flex;gap:12px;margin:14px 0 4px}
+.footer-social a{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line-dark,rgba(255,255,255,.18));color:var(--on-dark,#f3efe7);transition:background .25s,color .25s,border-color .25s}
+.footer-social a:hover,.footer-social a:focus-visible{background:var(--red-hot,#c8102e);border-color:var(--red-hot,#c8102e);color:#fff}
+.footer-social svg{width:18px;height:18px}
