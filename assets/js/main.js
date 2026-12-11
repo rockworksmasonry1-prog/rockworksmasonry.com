@@ -49,12 +49,6 @@
   function decoImg(src,cls){var i=el('img',cls||'');i.src=src;i.alt='';i.setAttribute('aria-hidden','true');i.decoding='async';return i;}
   function slugOf(href){return (href||'').replace(/^https?:\/\/[^/]+/,'').replace(/^\/|\/$/g,'').split('/')[0];}
 
-  // Before & After gallery link in the main nav (after Projects)
-  (function(){
-    var nav=d.querySelector('.main-nav');if(!nav||nav.querySelector('a[href="/before-after/"]')){return;}
-    var pj=nav.querySelector('a[href="/projects/"]');var a=el('a','','Before &amp; After');a.href='/before-after/';
-    if(pj&&pj.nextSibling){nav.insertBefore(a,pj.nextSibling);}else{nav.appendChild(a);}
-  })();
   var header=d.querySelector('.site-header');
   var main=d.querySelector('main');
   var wrap=main&&main.querySelector(':scope > .wrap');
@@ -83,6 +77,7 @@
         inner.appendChild(h1);
         if(lead){inner.appendChild(lead);}
         var upd=wrap.querySelector(':scope > .page-updated');if(upd){inner.appendChild(upd);}
+        inner.appendChild(el('ul','ph-badges','<li><b>Unilock</b> Authorized Contractor</li><li><b>Best Driveway</b> Finalist &middot; Unilock Awards 2026</li><li><b>4.3&#9733;</b> on Google</li><li><b>Since 2007</b> in the Southtowns</li>'));
         ph.appendChild(inner);
         main.parentNode.insertBefore(ph,main);
         body.classList.add('has-hero');
@@ -459,11 +454,11 @@
       var hImg=hero.querySelector('.hero-media img');
       var hWords=splitWords(hero.querySelector('h1'));
       var tl=gsap.timeline({defaults:{ease:E}});
-      if(hImg){tl.fromTo(hImg,{scale:1.35,clipPath:'inset(18% 22% 18% 22%)'},{scale:1,clipPath:'inset(0% 0% 0% 0%)',duration:2,ease:'expo.inOut'},0);}
-      tl.from('.hero-eyebrow',{y:30,opacity:0,duration:1.1},0.9)
-        .from(hWords,{yPercent:115,duration:1.3,stagger:.06},1.0)
-        .from('.hero-actions > *',{y:30,opacity:0,duration:1,stagger:.1},1.4)
-        .from('.scroll-cue',{opacity:0,duration:1},1.8);
+      if(hImg){tl.fromTo(hImg,{scale:1.12},{scale:1,duration:1.8,ease:'expo.out'},0);}
+      tl.from('.hero-eyebrow',{y:20,opacity:0,duration:.8},0.1)
+        .from(hWords,{yPercent:115,duration:1,stagger:.04},0.15)
+        .from('.hero-actions > *',{y:20,opacity:0,duration:.8,stagger:.08},0.45)
+        .from('.scroll-cue',{opacity:0,duration:1},1);
       gsap.set(['.hero-eyebrow','.hero h1','.hero-actions'],{opacity:1});
       if(hImg){gsap.to(hero.querySelector('.hero-media'),{yPercent:22,ease:'none',scrollTrigger:{trigger:hero,start:'top top',end:'bottom top',scrub:true}});}
       gsap.to('.hero-inner',{y:-90,opacity:0,ease:'none',scrollTrigger:{trigger:hero,start:'top top',end:'bottom 20%',scrub:true}});
@@ -498,9 +493,8 @@
       gsap.from(sh,{x:-30,opacity:0,duration:1,ease:E,scrollTrigger:{trigger:sh,start:'top 85%'}});
       var firstP=st.querySelector('.band-body > p');
       if(firstP){
-        var sw=splitWords(firstP);
         gsap.set(st.querySelectorAll('.band-body > *'),{opacity:1});
-        gsap.fromTo(sw,{opacity:.12},{opacity:1,ease:'none',stagger:.1,scrollTrigger:{trigger:firstP,start:'top 80%',end:'bottom 45%',scrub:true}});
+        gsap.from(firstP,{y:40,opacity:0,duration:1.2,ease:E,scrollTrigger:{trigger:firstP,start:'top 85%'}});
       }
       st.querySelectorAll('.band-body > *:not(:first-child)').forEach(function(x){
         gsap.from(x,{y:40,opacity:0,duration:1.2,ease:E,scrollTrigger:{trigger:x,start:'top 88%'}});
