@@ -68,6 +68,8 @@ function fill(tpl, ctx, where) {
     return `<${tag}${attrs}>${close || ''}`;
   });
   if (/data-content/.test(out)) errors.push(`${where}: unfilled data-content slot left in output`);
+  // Internal notes must never reach visitors (or search engines).
+  if (/NEEDS JOHN|needs-john/.test(out)) errors.push(`${where}: internal "NEEDS JOHN" note left in output`);
   return out;
 }
 
@@ -99,6 +101,17 @@ function formatDate(iso) {
 }
 const ld = (o) => `<script type="application/ld+json">\n${JSON.stringify(o, null, 2)}\n</script>`;
 
+// Main nav item. An item with "groups" becomes a dropdown (mega menu) whose
+// links are real HTML, so crawlers see every service from every page.
+function navItem(l) {
+  if (!l.groups) return `      <a href="${l.href}">${l.label}</a>`;
+  const cols = l.groups.map((g) => `<div class="mega-col"><p class="mega-h">${g.label}</p>`
+    + g.links.map((x) => `<a class="mega-link" href="${x.href}"><img src="${x.img}" alt="" loading="lazy" decoding="async"><span>${x.label}</span></a>`).join('')
+    + '</div>').join('');
+  return `      <div class="nav-item has-mega"><a class="nav-top" href="${l.href}" aria-haspopup="true">${l.label}</a>`
+    + `<div class="mega">${cols}<a class="mega-all" href="${l.href}">See all services &rarr;</a></div></div>`;
+}
+
 function renderPage(p) {
   const where = p.path;
   const canonical = S.domain + p.path;
@@ -127,7 +140,7 @@ function renderPage(p) {
     phone_href: 'tel:' + S.phone_tel, email_href: 'mailto:' + S.email,
     mobile_call: 'Call ' + S.phone_display,
     jsonld: blocks.map(ld).join('\n'),
-    nav_main: nav.main.map((l) => `      <a href="${l.href}">${l.label}</a>`).join('\n'),
+    nav_main: nav.main.map(navItem).join('\n'),
     nav_footer: nav.footer.map((l) => `      <a href="${l.href}">${l.label}</a>`).join('\n'),
     breadcrumbs: p.breadcrumbs.map((c) => (c.href ? `<a href="${c.href}">${c.label}</a>` : c.label)).join(' &rsaquo; '),
     body: p.body.map((b) => {
