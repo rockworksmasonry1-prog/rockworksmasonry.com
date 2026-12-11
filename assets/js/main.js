@@ -558,14 +558,8 @@
       var track=b.querySelector('.showcase-track'),cards=b.querySelectorAll('.card');
       gsap.set(cards,{opacity:1});
       var prog=b.querySelector('.showcase-progress i');
-      if(desktop&&track){
-        var dist=function(){return Math.max(0,track.scrollWidth-b.querySelector('.inner').clientWidth);};
-        if(dist()>40){
-          gsap.to(track,{x:function(){return -dist();},ease:'none',scrollTrigger:{trigger:b,start:'top top',end:function(){return '+='+dist();},pin:true,scrub:.6,invalidateOnRefresh:true,anticipatePin:1,
-            onUpdate:function(s){if(prog){prog.style.transform='scaleX('+s.progress+')';}}}});
-        }
-      }
-      gsap.from(cards,{y:80,opacity:0,duration:1.4,ease:E,stagger:.12,scrollTrigger:{trigger:b,start:'top 75%'}});
+      // Dec 2026: no pinned sideways scroll; cards sit in a normal grid.
+      gsap.from(cards,{y:40,opacity:0,duration:1,ease:E,stagger:.1,scrollTrigger:{trigger:b,start:'top 80%'}});
     });
 
     // ---- Pillars
