@@ -1,27 +1,31 @@
+# Rock Works Masonry: search engines and AI search assistants are welcome.
+# The private /admin area is blocked for every crawler.
+
 User-agent: *
 Allow: /
+Disallow: /admin
 
-# AI search crawlers are welcome — this site wants to be found and cited
-# by AI search (ChatGPT, Perplexity, Google AI Overviews, Claude).
-User-agent: GPTBot
-Allow: /
-
+# Search engines and AI search / answer crawlers (explicitly allowed)
+User-agent: Googlebot
+User-agent: Bingbot
 User-agent: OAI-SearchBot
-Allow: /
-
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
 User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot
+User-agent: DuckDuckBot
 Allow: /
+Disallow: /admin
 
+# AI training crawlers: allowed (client decision recorded in project-manifest.json)
+User-agent: GPTBot
 User-agent: ClaudeBot
-Allow: /
-
+User-agent: Google-Extended
+User-agent: Applebot-Extended
 User-agent: CCBot
 Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Applebot-Extended
-Allow: /
+Disallow: /admin
 
 Sitemap: https://www.rockworksmasonry.com/sitemap.xml

@@ -319,3 +319,19 @@ first, or a re-run will undo the redesign.
   fireplaces and new chimneys (`SERVICE_IMG` in main.js).
 - Removed two leftover CSS rules (`.ba-before::after`, `.ba-after::after`) that
   drew a stray "AFTER" label on the slider.
+
+## Dec 10, 2026 — summit-build upgrade, Phase 1 (no visible change)
+
+- **Schema:** GeneralContractor (most specific schema.org type for a masonry
+  contractor) on every page now has address (Springville, NY 14141, no street
+  until John approves), geo, logo and image. `aggregateRating` removed from all
+  pages: Google doesn't allow markup of reviews collected on another site
+  (these were Google reviews), and no individual reviews are shown on the site.
+  Every page gets a WebPage block with `dateModified` (the page's last content
+  commit). Homepage gets WebSite (name + url, no SearchAction) and Organization
+  (logo + sameAs). There was no SearchAction to remove.
+- **Not added (needs John):** opening hours, extra sameAs profile URLs.
+- **robots.txt:** search and AI search crawlers explicitly allowed; AI training
+  crawlers allowed (decision in project-manifest.json); `/admin` disallowed.
+- **Core Web Vitals targets:** LCP < 2.5 s, INP < 200 ms, CLS < 0.1 (INP
+  replaced FID in 2024).

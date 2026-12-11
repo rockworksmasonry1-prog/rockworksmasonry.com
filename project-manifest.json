@@ -1,0 +1,27 @@
+{
+  "slug": "rockworksmasonry",
+  "brand_name": "Rock Works Masonry Inc",
+  "domain": "https://www.rockworksmasonry.com",
+  "preview_url": "https://rockworksmasonry.pages.dev",
+  "github_repo": "rockworksmasonry1-prog/rockworksmasonry.com",
+  "schema_business_type": "GeneralContractor",
+  "core_web_vitals_targets": {
+    "LCP_seconds": 2.5,
+    "INP_milliseconds": 200,
+    "CLS": 0.1,
+    "note": "INP replaced FID as a Core Web Vital in March 2024."
+  },
+  "ai_crawlers": {
+    "search_and_answer_crawlers": "allowed",
+    "training_crawlers": "allowed",
+    "training_crawlers_list": ["GPTBot", "ClaudeBot", "Google-Extended", "Applebot-Extended", "CCBot"],
+    "decision": "Default per summit-build: allowed, so AI models can know the business. Change in robots.txt if the client opts out.",
+    "decided": "2026-12-10"
+  },
+  "owner_panel": "not built — deferred; must use only GitHub and Cloudflare (no Supabase), per Elizabeth, Dec 10 2026",
+  "needs_client_input": [
+    "Business hours (openingHoursSpecification is left out until John confirms them)",
+    "Google Business Profile URL, and Bing Places / Yelp / Angi profile URLs for sameAs",
+    "Whether to publish the street address (6357 Wagner Rd); schema currently shows town and ZIP only"
+  ]
+}
