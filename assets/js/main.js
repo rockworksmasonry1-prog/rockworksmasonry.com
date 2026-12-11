@@ -360,6 +360,11 @@
   // Free-estimate form: no server backend yet (admin backend is a later
   // phase), so compose an email to Rock Works with the details filled in.
   var f=d.getElementById('estimate-form');
+  // Prefill from the cost estimator (?service=…&notes=…)
+  if(f){try{var qs=new URLSearchParams(location.search),sv=qs.get('service'),nt=qs.get('notes');
+    if(sv){var sel=d.getElementById('f-service');if(sel&&[].some.call(sel.options,function(o){return o.value===sv;})){sel.value=sv;}}
+    if(nt){var ta=d.getElementById('f-notes');if(ta&&!ta.value){ta.value=nt.slice(0,600);}}
+  }catch(err){}}
   if(f){f.addEventListener('submit',function(e){
     e.preventDefault();
     var gv=function(id){var x=d.getElementById(id);return x?x.value:'';};
