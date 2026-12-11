@@ -665,3 +665,8 @@ background:rgba(16,14,12,.35);-webkit-backdrop-filter:blur(6px);backdrop-filter:
 .footer-logo .brand-word strong{color:#fff}
 .footer-logo{display:flex!important;align-items:center;gap:16px;text-decoration:none}
 .footer-logo img.brand-mark{width:auto!important;height:72px}
+
+/* footer design credit (Dec 11 2026) */
+.copyright{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.site-credit{color:#8A8278;text-decoration:none;font-size:.8rem;letter-spacing:.04em}
+.site-credit:hover,.site-credit:focus-visible{color:#fff}
