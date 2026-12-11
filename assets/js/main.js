@@ -82,6 +82,7 @@
         if(crumbs){inner.appendChild(crumbs);}
         inner.appendChild(h1);
         if(lead){inner.appendChild(lead);}
+        var upd=wrap.querySelector(':scope > .page-updated');if(upd){inner.appendChild(upd);}
         ph.appendChild(inner);
         main.parentNode.insertBefore(ph,main);
         body.classList.add('has-hero');

@@ -31,7 +31,7 @@ Each page entry has `path`, `title`, `description`, `og_type`, `og_image`,
 `body` is a list of blocks: `h2`, `p`, `lead`, `answer`, `needs_john`, `faq`, `links`,
 `list`, `figure`, or `html`. Text values are small HTML snippets, so links stay
 `<a href="/contact/">like this</a>` and an ampersand inside an attribute is written `&amp;`.
-When you change a page's words, update its `dateModified` too.
+When you change a page's words, update its `dateModified` too: it is the visible "Last updated" date and the schema date.
 
 ## Edit, build, publish
 

@@ -91,6 +91,12 @@ function renderBlock(b) {
 }
 const unescape = (s) => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'")
   .replace(/&rsaquo;/g, '›').replace(/&mdash;/g, '—').replace(/&middot;/g, '·').replace(/&copy;/g, '©');
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+function formatDate(iso) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+  if (!m) { errors.push(`bad dateModified "${iso}" (use YYYY-MM-DD)`); return ''; }
+  return `${MONTHS[+m[2] - 1]} ${+m[3]}, ${m[1]}`;
+}
 const ld = (o) => `<script type="application/ld+json">\n${JSON.stringify(o, null, 2)}\n</script>`;
 
 function renderPage(p) {
@@ -124,7 +130,14 @@ function renderPage(p) {
     nav_main: nav.main.map((l) => `      <a href="${l.href}">${l.label}</a>`).join('\n'),
     nav_footer: nav.footer.map((l) => `      <a href="${l.href}">${l.label}</a>`).join('\n'),
     breadcrumbs: p.breadcrumbs.map((c) => (c.href ? `<a href="${c.href}">${c.label}</a>` : c.label)).join(' &rsaquo; '),
-    body: p.body.map(renderBlock).join('\n'),
+    body: p.body.map((b) => {
+      const html = renderBlock(b);
+      // Visible "Last updated" line under the intro (same date as the schema's dateModified)
+      if ('lead' in b && p.path !== '/' && p.path !== '/404.html') {
+        return html + `\n${pad(b.indent)}<p class="breadcrumbs page-updated">Last updated ${formatDate(p.dateModified)}</p>`;
+      }
+      return html;
+    }).join('\n'),
   };
   ctx.hero = p.hero ? fill(heroTpl, ctx, where + ' (hero)') : '';
   return fill(layout, ctx, where);

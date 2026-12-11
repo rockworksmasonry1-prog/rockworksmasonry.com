@@ -352,3 +352,12 @@ first, or a re-run will undo the redesign.
   re-serializes markup and would change bytes. The skill's `data-content` slot rule
   and "fail the build on an empty slot" rule are kept.
 - Cloudflare Pages settings: build command `npm run build`, output folder `dist`.
+
+## Dec 10, 2026 — "Last updated" dates (approved by Elizabeth, Option A)
+
+- Every page except the homepage and 404 shows "Last updated {date}" under the
+  intro in the page header, in the existing breadcrumb text style. build.js writes it
+  from the page's `dateModified`, so it always matches the schema date. main.js moves
+  it into the page header with the breadcrumb, H1 and intro.
+- The homepage has no date line yet (its hero has no intro paragraph); add one only
+  after a preview is approved.
