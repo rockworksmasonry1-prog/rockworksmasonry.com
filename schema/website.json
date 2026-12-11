@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://www.rockworksmasonry.com/#website",
+  "name": "Rock Works Masonry",
+  "url": "https://www.rockworksmasonry.com/",
+  "publisher": {
+    "@id": "https://www.rockworksmasonry.com/#business"
+  }
+}

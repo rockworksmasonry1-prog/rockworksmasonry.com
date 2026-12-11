@@ -1,0 +1,3058 @@
+{
+  "site": {
+    "domain": "https://www.rockworksmasonry.com",
+    "business_name": "Rock Works Masonry Inc",
+    "phone_display": "(716) 984-6848",
+    "phone_tel": "+17169846848",
+    "email": "rockworksmasonry@yahoo.com",
+    "facebook": "https://www.facebook.com/rockworksmasonry",
+    "footer_line": "Masonry &amp; hardscape contractor based in Springville, NY.",
+    "copyright": "&copy; 2026 Rock Works Masonry Inc. All rights reserved.",
+    "cta": {
+      "heading": "Get a free estimate",
+      "text": "Call or send the form — and if you can, send a photo of the job. A photo of your chimney, patio, or yard is the fastest way to start.",
+      "button": "Get a Free Estimate",
+      "button_href": "/contact/"
+    },
+    "hero_actions": {
+      "primary": "Get a Free Estimate",
+      "primary_href": "/contact/"
+    },
+    "header_button": "Free Estimate",
+    "mobile_estimate": "Free Estimate"
+  },
+  "pages": [
+    {
+      "path": "/404.html",
+      "title": "Page Not Found | Rock Works Masonry",
+      "description": "That page is not here. Find masonry and hardscape services in Springville and the Southtowns, or call (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/img/patio-fire-pit-woods-1.jpg",
+      "dateModified": "2026-12-10",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Page Not Found"
+        }
+      ],
+      "schema": [
+        "breadcrumbs"
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "That page is not here"
+        },
+        {
+          "indent": 4
+        },
+        {
+          "indent": 4,
+          "html": "<p>The page you were looking for is not on this site — it may have moved when we rebuilt the website. Try the links below, or call us.</p><p><a class=\"btn\" href=\"/\">Back to the Home Page</a> <a class=\"btn\" href=\"/contact/\">Get a Free Estimate</a></p><p>Or call <a href=\"tel:+17169846848\">(716) 984-6848</a>.</p>"
+        },
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/about/",
+      "title": "About Rock Works Masonry | Springville, NY Masonry Contractor",
+      "description": "About Rock Works Masonry — masonry and hardscape contractor in Springville, NY, in business since 2007. Unilock Awards 2026 finalist. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/img/patio-fire-pit-woods-1.jpg",
+      "dateModified": "2026-12-10",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "About"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Who owns Rock Works Masonry?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "John Andreeff. He is the owner and the mason on the job."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long have you been in business?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Since 2007. Most of our estimates come from referrals — about 95%, by our own count."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where do you work?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Springville is home, and our work is all around the Southtowns — 21 towns in all. See the full list on our <a href=\"/service-area/\">service area</a> page."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are you a Unilock Authorized Contractor?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — and our driveway work was a finalist for Best Driveway in the Unilock Awards of Excellence 2026."
+              }
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "About Rock Works Masonry"
+        },
+        {
+          "indent": 4,
+          "lead": "A Springville masonry contractor, in business since 2007, built on referrals."
+        },
+        {
+          "indent": 4
+        },
+        {
+          "p": "Rock Works Masonry Inc is a masonry and hardscape contractor based in Springville, NY, in business since 2007. The owner is John Andreeff."
+        },
+        {
+          "p": "95% of our estimates come from referrals. That is not a marketing line — it is how the business has grown since 2007: one job done right, and the next customer hearing about it from the last one."
+        },
+        {
+          "h2": "Recognized by Unilock"
+        },
+        {
+          "p": "In November 2026, our work was named a finalist for Best Driveway in the Unilock Awards of Excellence 2026 — chosen from more than 220 entries. The driveway that earned it has a maple-leaf medallion, curved paver inlays, and stone retaining walls, all designed and installed by our crew."
+        },
+        {
+          "html": "<div class=\"award-collage\">"
+        },
+        {
+          "html": "<figure class=\"ac-team\"><img src=\"/assets/facebook/award-night-team.jpg\" alt=\"Rock Works Masonry accepting the Unilock Awards of Excellence 2026 Best Driveway Finalist award at the awards night\" loading=\"lazy\"><figcaption>Awards night, November 2026 — accepting the Best Driveway Finalist award.</figcaption></figure>"
+        },
+        {
+          "html": "<figure class=\"ac-plaque\"><img src=\"/assets/facebook/award-plaque.jpg\" alt=\"Unilock Awards of Excellence 2026 Best Driveway Finalist award engraved with Rock Works Masonry\" loading=\"lazy\"><figcaption>Best Driveway — Finalist. Unilock Awards of Excellence 2026.</figcaption></figure>"
+        },
+        {
+          "html": "<figure class=\"ac-drive\"><img src=\"/assets/facebook/award-driveway-aerial-1.jpg\" alt=\"Aerial view of the Unilock Awards of Excellence 2026 Best Driveway finalist driveway by Rock Works Masonry, with a maple-leaf medallion and curved paver inlays\" loading=\"lazy\"><figcaption>The finalist driveway, from above.</figcaption></figure>"
+        },
+        {
+          "html": "</div>"
+        },
+        {
+          "h2": "What we do"
+        },
+        {
+          "p": "Our main work is high-end outdoor living: flagstone patios, fire pits and fire boulders, outdoor kitchens and pizza ovens, paver driveways, and stonework — built for Western New York winters, on proper footings and bases, with materials chosen for freeze-thaw. Alongside it, we do chimney repair and rebuilds, new chimneys, stone veneer and cultured stone, masonry restoration, new construction masonry, fireplaces, ponds and waterfalls, and stone mailboxes and columns."
+        },
+        {
+          "p": "We are a Unilock Authorized Contractor. Our driveway work was named a finalist for Best Driveway in the Unilock Awards of Excellence 2026, from more than 220 entries — and one of our pool patios was featured in the Unilock 2026 Ontario Catalog of Dreams, pages 12–13."
+        },
+        {
+          "h2": "Where we work"
+        },
+        {
+          "p": "Springville is home, and our work is all around the Southtowns — 21 towns in all. See the full list on our <a href=\"/service-area/\">service area</a> page."
+        },
+        {
+          "h2": "How we work"
+        },
+        {
+          "p": "Free on-site visit, written estimate, the build, and a final walkthrough — the same four steps on every job. We tell you honestly what your job needs, including when a repair will not hold and a rebuild is the honest answer."
+        },
+        {
+          "html": "<figure class=\"crew-shot\"><img src=\"/assets/facebook/chimney-under-construction.jpg\" alt=\"Rock Works Masonry crew building a stone chimney on a roof\" loading=\"lazy\"><figcaption>On the job: our crew laying up a stone chimney.</figcaption></figure>"
+        },
+        {
+          "needs_john": "How John started the business in 2007, and why masonry — in his own words. A sentence or two from John is enough, and it belongs here."
+        },
+        {
+          "needs_john": "Crew — who works with John, and names for the awards-night photo. More crew and truck photos are to be supplied by John."
+        },
+        {
+          "needs_john": "License and insurance — does Rock Works hold a license, and is the business insured (general liability and workers' comp)? License number, if John wants it printed."
+        },
+        {
+          "needs_john": "Warranty — does Rock Works warranty the work, and for how long? Only print what John will stand behind."
+        },
+        {
+          "needs_john": "Working hours, and whether emergency calls are taken."
+        },
+        {
+          "needs_john": "Street address — does John want the Springville address published? Public records say 6357 Wagner Rd, Springville — do not publish until he says so."
+        },
+        {
+          "h2": "Materials we use"
+        },
+        {
+          "p": "Unilock pavers (we are a Unilock Authorized Contractor), natural stone, cultured stone, brick, and block. [NEEDS JOHN: confirm the stone brands and suppliers he installs, beyond Unilock.]"
+        },
+        {
+          "p": "See our work in the <a href=\"/projects/\">project gallery</a>, or call <a href=\"tel:+17169846848\">(716) 984-6848</a> for a free estimate."
+        },
+        {},
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/before-after/",
+      "title": "Before & After Masonry and Hardscape Photos | Rock Works Masonry",
+      "description": "Before-and-after photos of real Rock Works Masonry jobs: a concrete slab turned paver patio and a Wolf Creek stone home makeover. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/facebook/june-2026-home-makeover-1.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Before &amp; After"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "ImageGallery",
+          "name": "Before & After — Rock Works Masonry",
+          "url": "https://www.rockworksmasonry.com/before-after/",
+          "description": "Before-and-after photos of real Rock Works Masonry jobs: a concrete slab turned paver patio and a Wolf Creek stone home makeover. Free estimates — (716) 984-6848.",
+          "author": {
+            "@id": "https://www.rockworksmasonry.com/#business"
+          },
+          "associatedMedia": [
+            {
+              "@type": "ImageObject",
+              "contentUrl": "https://www.rockworksmasonry.com/assets/facebook/june-2026-patio-before.jpg",
+              "caption": "Backyard before: plain concrete slab patio, grass, and a wooden picket fence, June 2026",
+              "creator": {
+                "@id": "https://www.rockworksmasonry.com/#business"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "contentUrl": "https://www.rockworksmasonry.com/assets/facebook/june-2026-patio-after.jpg",
+              "caption": "Backyard after: new paver patio with landscaping by Rock Works Masonry, same fence and same yard, June 2026",
+              "creator": {
+                "@id": "https://www.rockworksmasonry.com/#business"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "contentUrl": "https://www.rockworksmasonry.com/assets/facebook/makeover-garage-before.jpg",
+              "caption": "Home before: wood-sided house front, garage, and entry before the makeover",
+              "creator": {
+                "@id": "https://www.rockworksmasonry.com/#business"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "contentUrl": "https://www.rockworksmasonry.com/assets/facebook/june-2026-home-makeover-1.jpg",
+              "caption": "Home after: Wolf Creek Country Ledge stone and Ascend board-and-batten siding by Rock Works Masonry, June 2026",
+              "creator": {
+                "@id": "https://www.rockworksmasonry.com/#business"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "contentUrl": "https://www.rockworksmasonry.com/assets/facebook/makeover-entry-before.jpg",
+              "caption": "Entry and garage before: wood siding around the front door and garage",
+              "creator": {
+                "@id": "https://www.rockworksmasonry.com/#business"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "contentUrl": "https://www.rockworksmasonry.com/assets/facebook/makeover-garage-after.jpg",
+              "caption": "Entry and garage after: stone-faced garage and tower with board-and-batten siding by Rock Works Masonry, June 2026",
+              "creator": {
+                "@id": "https://www.rockworksmasonry.com/#business"
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Are these real Rock Works Masonry jobs?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Every before-and-after pair on this page is a Rock Works Masonry job, photographed by the crew and first posted on the Rock Works Masonry Facebook Page."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you replace a concrete patio with pavers or stone?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We replace plain concrete slabs with paver and flagstone patios, built on an excavated, compacted base so they stay level through Western New York winters. Call (716) 984-6848 for a free estimate."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you put stone on the front of an existing house?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The home makeover on this page added Wolf Creek Country Ledge stone to the garage and house front, paired with Ascend board-and-batten siding. Send a photo of your house and we will tell you what is possible."
+              }
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "Before &amp; After: Real Rock Works Masonry Jobs"
+        },
+        {
+          "indent": 4,
+          "lead": "Same house. Same yard. Drag the handle — or just keep scrolling — to see what changed."
+        },
+        {
+          "indent": 4,
+          "answer": "These are real Rock Works Masonry jobs, shown before and after: a plain concrete slab turned into a paver patio with landscaping, and a full home makeover with Wolf Creek Country Ledge stone and Ascend board-and-batten siding. Every photo was taken by our crew."
+        },
+        {},
+        {
+          "indent": 4,
+          "h2": "Concrete slab to paver patio"
+        },
+        {
+          "indent": 4,
+          "p": "A plain concrete slab, a strip of grass, and a picket fence. We replaced the slab with a new paver patio and planted shrubs and trees along the edge — same fence, same yard, a completely different backyard. June 2026."
+        },
+        {
+          "indent": 4,
+          "html": "<figure><img src=\"/assets/facebook/june-2026-patio-before.jpg\" alt=\"Backyard before: plain concrete slab patio, grass, and a wooden picket fence, June 2026\" loading=\"lazy\"><figcaption>Backyard before: plain concrete slab patio, grass, and a wooden picket fence, June 2026.</figcaption></figure><figure><img src=\"/assets/facebook/june-2026-patio-after.jpg\" alt=\"Backyard after: new paver patio with landscaping by Rock Works Masonry, same fence and same yard, June 2026\" loading=\"lazy\"><figcaption>Backyard after: new paver patio with landscaping by Rock Works Masonry, same fence and same yard, June 2026.</figcaption></figure>"
+        },
+        {
+          "indent": 4,
+          "p": "Read the <a href=\"/projects/june-2026-before-after-patio/\">full patio project</a>, or see how we build <a href=\"/flagstone-patios/\">flagstone and paver patios</a>."
+        },
+        {},
+        {
+          "indent": 4,
+          "h2": "Home makeover in Wolf Creek stone"
+        },
+        {
+          "indent": 4,
+          "p": "The whole front of the house, re-faced: Wolf Creek Country Ledge stone on the garage and house front, Ascend board-and-batten siding above it, and new landscaping. June 2026."
+        },
+        {
+          "indent": 4,
+          "html": "<figure><img src=\"/assets/facebook/makeover-garage-before.jpg\" alt=\"Home before: wood-sided house front, garage, and entry before the makeover\" loading=\"lazy\"><figcaption>Home before: wood-sided house front, garage, and entry before the makeover.</figcaption></figure><figure><img src=\"/assets/facebook/june-2026-home-makeover-1.jpg\" alt=\"Home after: Wolf Creek Country Ledge stone and Ascend board-and-batten siding by Rock Works Masonry, June 2026\" loading=\"lazy\"><figcaption>Home after: Wolf Creek Country Ledge stone and Ascend board-and-batten siding by Rock Works Masonry, June 2026.</figcaption></figure>"
+        },
+        {
+          "indent": 4,
+          "p": "See the <a href=\"/projects/june-2026-home-makeover/\">home makeover project</a> and our <a href=\"/stone-veneer/\">stone veneer</a> work."
+        },
+        {},
+        {
+          "indent": 4,
+          "h2": "Entry and garage, up close"
+        },
+        {
+          "indent": 4,
+          "p": "The same makeover from the driveway. The wood siding around the garage and tower came off; stone went on below and board-and-batten above, so the house reads as one design from the street."
+        },
+        {
+          "indent": 4,
+          "html": "<figure><img src=\"/assets/facebook/makeover-entry-before.jpg\" alt=\"Entry and garage before: wood siding around the front door and garage\" loading=\"lazy\"><figcaption>Entry and garage before: wood siding around the front door and garage.</figcaption></figure><figure><img src=\"/assets/facebook/makeover-garage-after.jpg\" alt=\"Entry and garage after: stone-faced garage and tower with board-and-batten siding by Rock Works Masonry, June 2026\" loading=\"lazy\"><figcaption>Entry and garage after: stone-faced garage and tower with board-and-batten siding by Rock Works Masonry, June 2026.</figcaption></figure>"
+        },
+        {
+          "indent": 4,
+          "p": "Thinking about your own house? <a href=\"/contact/\">Send us a photo</a> — it is the fastest way to get a real answer."
+        },
+        {},
+        {
+          "indent": 4
+        }
+      ]
+    },
+    {
+      "path": "/blog/chimney-rebuild-cost-western-ny/",
+      "title": "How Much Does a Chimney Rebuild Cost in Western NY? | Rock Works Masonry",
+      "description": "What a chimney rebuild costs in Western New York — partial vs full rebuilds, and the factors that move the price. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/img/patio-fire-pit-woods-1.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Guides",
+          "href": "/blog/"
+        },
+        {
+          "label": "How Much Does a Chimney Rebuild Cost in Western NY?"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does a chimney rebuild cost in Western NY?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on whether it is a partial or a full rebuild, the height, the material, and the flue liner. We do not publish a range until John sets his real numbers. Call (716) 984-6848 for a free on-site visit and a written estimate."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is a partial rebuild enough for my chimney?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "If the brick is failing above the roof but solid below it, usually yes. If the brick is spalling from top to bottom or the chimney leans, a full rebuild is the honest answer."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does a chimney rebuild take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "[NEEDS JOHN: typical timeline for chimney rebuilds.] We give you a real schedule in writing before we start."
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "How Much Does a Chimney Rebuild Cost in Western NY?",
+          "author": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "datePublished": "2026-12-10",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://www.rockworksmasonry.com/blog/chimney-rebuild-cost-western-ny/"
+          }
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "How Much Does a Chimney Rebuild Cost in Western NY?"
+        },
+        {
+          "indent": 4,
+          "lead": "A chimney rebuild is one of the bigger masonry jobs a homeowner faces — and the price depends on more than the height of the chimney. Here is what actually drives the cost, and how to tell a partial rebuild from a full one."
+        },
+        {
+          "indent": 4,
+          "html": "<div class=\"answer\"><p><strong>Short answer:</strong> There is no single price for a chimney rebuild in Western New York — a partial rebuild from the roofline up and a full rebuild from the ground up are very different jobs. The cost depends on the height, the brick or stone, whether the flue liner needs replacing, and how hard the chimney is to reach. We do not publish a price range until John sets his real numbers; the exact number comes from a free on-site visit.</p></div><figure><img src=\"/assets/img/chimney.jpg\" alt=\"Stone chimney on a home in Western New York\" loading=\"lazy\"><figcaption>New stone chimney on a home under construction in Western New York.</figcaption></figure>"
+        },
+        {
+          "h2": "Partial rebuild vs. full rebuild"
+        },
+        {
+          "p": "A partial rebuild takes the chimney down to where the brick is still sound — usually the roofline — and rebuilds it up from there. A full rebuild takes it down to the ground and starts over. The difference is not just height: a full rebuild means a new footing, more brick, more scaffolding, and more days on site."
+        },
+        {
+          "p": "How do you tell which one you need? If the brick is failing above the roof but solid below it, a partial rebuild is usually enough. If the mortar is gone all the way through, the brick is spalling from top to bottom, or the chimney leans, a full rebuild is the honest answer."
+        },
+        {
+          "h2": "What moves the price"
+        },
+        {
+          "html": "<ul>"
+        },
+        {
+          "html": "<li><strong>Height and size.</strong> Taller chimneys need more brick, more mortar, and more scaffolding — and scaffolding on a steep roof costs more than on a shallow one.</li>"
+        },
+        {
+          "html": "<li><strong>Brick or stone.</strong> Standard brick costs less than stone or a specialty brick that has to be matched to the house.</li>"
+        },
+        {
+          "html": "<li><strong>The flue liner.</strong> A cracked or collapsed liner has to be replaced as part of the rebuild, and that is a real part of the cost.</li>"
+        },
+        {
+          "html": "<li><strong>The crown and cap.</strong> A proper crown with a drip edge and a cap are part of a rebuild done right — not extras.</li>"
+        },
+        {
+          "html": "<li><strong>Access.</strong> A chimney that is easy to reach costs less to rebuild than one that needs full scaffolding.</li>"
+        },
+        {
+          "html": "</ul>"
+        },
+        {
+          "h2": "What a rebuild should include"
+        },
+        {
+          "p": "A rebuild done right includes the footing (for a full rebuild), the brick or stone, the mortar matched to the house, a crown with a proper slope and drip edge, a cap, the flue liner checked and replaced if needed, and flashing stepped into the brick and sealed to the roof. If a quote does not mention the crown, the liner, and the flashing, ask about them — those are the parts that fail first when they are skipped."
+        },
+        {
+          "h2": "The cheaper alternative — and when it is not enough"
+        },
+        {
+          "p": "Tuckpointing (repointing) costs far less than a rebuild, and it is the right answer when the brick is still solid and only the mortar joints have failed. But tuckpointing a chimney whose brick is spalling is money spent twice: the repair will not hold, and the rebuild will still be needed. A mason who tells you that before you spend anything is saving you money, not losing a sale."
+        },
+        {
+          "html": "<div class=\"needs-john\"><p><strong>NEEDS JOHN — not yet confirmed:</strong> Real chimney rebuild price ranges — John to supply before any price is published on this page.</p></div><p><strong>Related:</strong> <a href=\"/new-chimneys/\">New chimneys & chimney rebuilds</a> — or call <a href=\"tel:+17169846848\">(716) 984-6848</a> for a free estimate.</p><h2>Questions homeowners ask</h2>"
+        },
+        {
+          "faq": [
+            {
+              "q": "How much does a chimney rebuild cost in Western NY?",
+              "a": "<p>It depends on whether it is a partial or a full rebuild, the height, the material, and the flue liner. We do not publish a range until John sets his real numbers. Call (716) 984-6848 for a free on-site visit and a written estimate.</p>"
+            },
+            {
+              "q": "Is a partial rebuild enough for my chimney?",
+              "a": "<p>If the brick is failing above the roof but solid below it, usually yes. If the brick is spalling from top to bottom or the chimney leans, a full rebuild is the honest answer.</p>"
+            },
+            {
+              "q": "How long does a chimney rebuild take?",
+              "a": "<p>[NEEDS JOHN: typical timeline for chimney rebuilds.] We give you a real schedule in writing before we start.</p>"
+            }
+          ]
+        },
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/blog/flagstone-patio-cost-western-ny/",
+      "title": "How Much Does a Flagstone Patio Cost in Western NY? | Rock Works Masonry",
+      "description": "What a flagstone patio costs in Western New York — size, stone, base work, and the extras that move the price. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/img/patio-fire-pit-woods-1.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Guides",
+          "href": "/blog/"
+        },
+        {
+          "label": "How Much Does a Flagstone Patio Cost in Western NY?"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does a flagstone patio cost in Western NY?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on the size, the stone, and how much base work the ground needs. We do not publish a range until John sets his real numbers. Call (716) 984-6848 for a free on-site visit and a written estimate."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Flagstone or pavers — which costs more?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on the stone and the pattern. Flagstone and pavers are usually in the same range; the size of the patio and the base work matter more than the choice between them."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will my patio heave in winter?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A patio laid on a proper compacted base, graded to drain, should stay level through freeze-thaw winters. A patio laid on dirt or thin sand will heave."
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "How Much Does a Flagstone Patio Cost in Western NY?",
+          "author": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "datePublished": "2026-12-10",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://www.rockworksmasonry.com/blog/flagstone-patio-cost-western-ny/"
+          }
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "How Much Does a Flagstone Patio Cost in Western NY?"
+        },
+        {
+          "indent": 4,
+          "lead": "A flagstone patio can be a simple square out the back door or a full backyard with a fire pit, seating walls, and steps. The price follows the size, the stone, and what is underneath it."
+        },
+        {
+          "indent": 4,
+          "html": "<div class=\"answer\"><p><strong>Short answer:</strong> A flagstone patio in Western New York costs more or less depending on its size, the stone chosen, how much excavation and base work the ground needs, and what is built in with it — a fire pit, seating walls, steps, or an outdoor kitchen. We do not publish a price range until John sets his real numbers; the exact number comes from a free on-site visit.</p></div><figure><img src=\"/assets/img/flagstone-patio-pergola.jpg\" alt=\"Flagstone patio under a wooden pergola in a fenced yard\" loading=\"lazy\"><figcaption>Flagstone patio under a wooden pergola in a fenced yard.</figcaption></figure>"
+        },
+        {
+          "h2": "Size is the biggest factor"
+        },
+        {
+          "p": "Patios are priced by the square foot, so the size of the patio is the first number in any estimate. A small patio for two chairs costs a fraction of a patio big enough for a table, a grill, and a fire pit — and the difference is mostly stone and base, not labor."
+        },
+        {
+          "h2": "The stone you choose"
+        },
+        {
+          "p": "Flagstone gives a natural, irregular look; pavers give a cleaner, more uniform pattern. Within flagstone, the type and the thickness matter — thicker stone costs more and lasts longer underfoot. The choice is mostly about the look you want, and we will show you both before you decide."
+        },
+        {
+          "h2": "What is underneath it"
+        },
+        {
+          "p": "This is the part of the price that is hardest to see and easiest to skip — and the part that decides whether the patio stays level. A patio needs excavation to the right depth, compacted stone for a base, and grading so water runs away from the house. A flat yard needs less of this work than a slope. A yard with clay soil needs more than a yard with good drainage."
+        },
+        {
+          "h2": "What is built in with it"
+        },
+        {
+          "p": "A fire pit, seating walls, steps, lighting, or an outdoor kitchen all add to the price — and building them in with the patio costs less than adding them later, because the crew, the base, and the stone are already there."
+        },
+        {
+          "h2": "The quote that is too cheap"
+        },
+        {
+          "p": "If one quote is far below the others, ask what is missing. The usual answer is the base: no excavation to the right depth, no compacted stone, no edge restraint, no drainage. That patio looks finished on day one and heaves in the first winter — and fixing it costs more than building it right the first time."
+        },
+        {
+          "html": "<div class=\"needs-john\"><p><strong>NEEDS JOHN — not yet confirmed:</strong> Real flagstone patio price ranges — John to supply before any price is published on this page.</p></div><p><strong>Related:</strong> <a href=\"/flagstone-patios/\">Flagstone patios & hardscapes</a> — or call <a href=\"tel:+17169846848\">(716) 984-6848</a> for a free estimate.</p><h2>Questions homeowners ask</h2>"
+        },
+        {
+          "faq": [
+            {
+              "q": "How much does a flagstone patio cost in Western NY?",
+              "a": "<p>It depends on the size, the stone, and how much base work the ground needs. We do not publish a range until John sets his real numbers. Call (716) 984-6848 for a free on-site visit and a written estimate.</p>"
+            },
+            {
+              "q": "Flagstone or pavers — which costs more?",
+              "a": "<p>It depends on the stone and the pattern. Flagstone and pavers are usually in the same range; the size of the patio and the base work matter more than the choice between them.</p>"
+            },
+            {
+              "q": "Will my patio heave in winter?",
+              "a": "<p>A patio laid on a proper compacted base, graded to drain, should stay level through freeze-thaw winters. A patio laid on dirt or thin sand will heave.</p>"
+            }
+          ]
+        },
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/blog/how-to-choose-a-mason-western-ny/",
+      "title": "How to Choose a Mason in Western New York | Rock Works Masonry",
+      "description": "How to choose a mason in Western New York — the questions to ask, the warning signs, and what a good estimate looks like. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/img/patio-fire-pit-woods-1.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Guides",
+          "href": "/blog/"
+        },
+        {
+          "label": "How to Choose a Mason in Western New York"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do I choose a mason in Western New York?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ask about the base and footing, the mortar, the drainage, and the warranty — and look at their recent work nearby. A good mason answers plainly and shows you jobs in your area."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should I get more than one estimate?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — two or three, in writing. Compare what is included, not just the number at the bottom. A cheap estimate that skips the base is the most expensive one you will ever get."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Rock Works Masonry licensed and insured?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "[NEEDS JOHN: license and insurance details — John to confirm.]"
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "How to Choose a Mason in Western New York",
+          "author": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "datePublished": "2026-12-10",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://www.rockworksmasonry.com/blog/how-to-choose-a-mason-western-ny/"
+          }
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "How to Choose a Mason in Western New York"
+        },
+        {
+          "indent": 4,
+          "lead": "A mason is not a commodity. The difference between a wall that lasts forty years and a wall that fails in three winters is the person who built it — and you can tell which one you are talking to before you hire them, if you know what to ask."
+        },
+        {
+          "indent": 4,
+          "answer": "Choose a mason by asking about the base and the footing, the mortar, the drainage, and the warranty — and by looking at their recent work in person. A good mason answers those questions plainly and shows you jobs nearby. A bad one talks only about price."
+        },
+        {
+          "h2": "Ask about the base"
+        },
+        {
+          "p": "Every masonry failure in Western New York starts underneath: a footing too shallow, a base that was not compacted, no drainage. Ask the mason: how deep is the footing, what is the base made of, and where does the water go? If the answer is vague, the base will be too."
+        },
+        {
+          "h2": "Ask about the mortar"
+        },
+        {
+          "p": "On older homes, the mortar has to match the brick — soft lime mortar on soft old brick. Ask what mortar will be used and why. A mason who does not ask what mortar your house was built with is not thinking about your house."
+        },
+        {
+          "h2": "Ask about drainage"
+        },
+        {
+          "p": "For patios, veneer, retaining walls, and water features, ask where the water goes. A good answer names the drainage plane, the weep holes, the pipe, or the grading. A bad answer is \"it will be fine.\""
+        },
+        {
+          "h2": "Ask to see recent work — nearby"
+        },
+        {
+          "p": "A mason's recent work should be within driving distance, and you should be able to see it. Ask for two or three jobs from the last year or two, in your area, and go look at them. A wall that has stood through two winters tells you more than any brochure."
+        },
+        {
+          "h2": "Ask for a written estimate — and read it"
+        },
+        {
+          "p": "A written estimate should say what is included and what is not: the materials, the base and footing, the drainage, the cleanup, and the warranty. If the estimate is one line and one number, you do not have an estimate — you have a guess."
+        },
+        {
+          "h2": "Warning signs"
+        },
+        {
+          "html": "<ul>"
+        },
+        {
+          "html": "<li>A price far below the others, with no explanation of what is missing.</li>"
+        },
+        {
+          "html": "<li>No interest in looking at the job in person before pricing it.</li>"
+        },
+        {
+          "html": "<li>No recent local work you can see.</li>"
+        },
+        {
+          "html": "<li>Pressure to decide today, or a deposit demanded before anything is in writing.</li>"
+        },
+        {
+          "html": "<li>No answer — or an annoyed answer — when you ask about the base, the mortar, or the warranty.</li>"
+        },
+        {
+          "html": "</ul>"
+        },
+        {
+          "h2": "What about license and insurance?"
+        },
+        {
+          "p": "Ask. A mason should be able to tell you whether he holds a license and whether the business is insured — general liability and workers' compensation. [NEEDS JOHN: Rock Works' license and insurance details, to be printed once confirmed.]"
+        },
+        {
+          "html": "<div class=\"needs-john\"><p><strong>NEEDS JOHN — not yet confirmed:</strong> Rock Works' license and insurance details — John to confirm before they are printed.</p></div><p><strong>Related:</strong> <a href=\"/about/\">About Rock Works Masonry</a> — or call <a href=\"tel:+17169846848\">(716) 984-6848</a> for a free estimate.</p><h2>Questions homeowners ask</h2>"
+        },
+        {
+          "faq": [
+            {
+              "q": "How do I choose a mason in Western New York?",
+              "a": "<p>Ask about the base and footing, the mortar, the drainage, and the warranty — and look at their recent work nearby. A good mason answers plainly and shows you jobs in your area.</p>"
+            },
+            {
+              "q": "Should I get more than one estimate?",
+              "a": "<p>Yes — two or three, in writing. Compare what is included, not just the number at the bottom. A cheap estimate that skips the base is the most expensive one you will ever get.</p>"
+            },
+            {
+              "q": "Is Rock Works Masonry licensed and insured?",
+              "a": "<p>[NEEDS JOHN: license and insurance details — John to confirm.]</p>"
+            }
+          ]
+        },
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/blog/",
+      "title": "Guides & Answers | Rock Works Masonry, Springville NY",
+      "description": "Masonry and hardscape guides for Western New York homeowners — costs, repairs, and how to choose a mason. From Rock Works Masonry, Springville NY.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/img/patio-fire-pit-woods-1.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Guides"
+        }
+      ],
+      "schema": [
+        "breadcrumbs"
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "Guides for Homeowners"
+        },
+        {
+          "indent": 4,
+          "lead": "Real answers to the questions homeowners actually ask — what things cost, what can go wrong, and how to tell a good job from a bad one. No filler, no fluff."
+        },
+        {
+          "indent": 4,
+          "html": "<div class=\"cards\"><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/blog/chimney-rebuild-cost-western-ny/\">How Much Does a Chimney Rebuild Cost in Western NY?</a></h3><p>What a chimney rebuild costs in Western New York — partial vs full rebuilds, and the factors that move the price. Free estimates — (716) 984-6848.</p><a class=\"more\" href=\"/blog/chimney-rebuild-cost-western-ny/\">Read the guide &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/blog/tuckpointing-vs-rebuilding/\">Tuckpointing vs. Rebuilding: How to Tell Which Your Chimney Needs</a></h3><p>Tuckpointing or rebuilding? How to tell what your chimney needs, what each job involves, and when a repair will not hold. Free estimates — (716) 984-6848.</p><a class=\"more\" href=\"/blog/tuckpointing-vs-rebuilding/\">Read the guide &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/blog/retaining-walls-fail-wny-winters/\">Why Retaining Walls Fail in WNY Winters</a></h3><p>Why retaining walls fail in Western New York winters — freeze-thaw, drainage, frost heave, and the base mistakes that cause them. Free estimates — (716) 984-6848.</p><a class=\"more\" href=\"/blog/retaining-walls-fail-wny-winters/\">Read the guide &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/blog/retaining-wall-permit-orchard-park/\">Do I Need a Permit for a Retaining Wall in Orchard Park?</a></h3><p>Do you need a permit for a retaining wall in Orchard Park, NY? What the rules usually cover, and how to find out for your job. Free estimates — (716) 984-6848.</p><a class=\"more\" href=\"/blog/retaining-wall-permit-orchard-park/\">Read the guide &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/blog/stone-veneer-cost-western-ny/\">How Much Does Stone Veneer Cost in Western NY?</a></h3><p>What stone veneer costs in Western New York — facade vs full home, natural vs cultured stone, and the factors that move the price. Free estimates — (716) 984-6848.</p><a class=\"more\" href=\"/blog/stone-veneer-cost-western-ny/\">Read the guide &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/blog/flagstone-patio-cost-western-ny/\">How Much Does a Flagstone Patio Cost in Western NY?</a></h3><p>What a flagstone patio costs in Western New York — size, stone, base work, and the extras that move the price. Free estimates — (716) 984-6848.</p><a class=\"more\" href=\"/blog/flagstone-patio-cost-western-ny/\">Read the guide &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/blog/wood-vs-gas-fire-pit/\">Wood Fire Pit vs. Gas Fire Pit: Which Is Right for Your Backyard?</a></h3><p>Wood or gas fire pit? The real differences — cost, smoke, heat, upkeep, and what fits your backyard. Free estimates — (716) 984-6848.</p><a class=\"more\" href=\"/blog/wood-vs-gas-fire-pit/\">Read the guide &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/blog/what-is-pondless-waterfall/\">What Is a Pondless Waterfall — and Is It Right for Your Yard?</a></h3><p>What a pondless waterfall is, how it works, what it costs to run, and whether it fits your yard. Free estimates — (716) 984-6848.</p><a class=\"more\" href=\"/blog/what-is-pondless-waterfall/\">Read the guide &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/blog/how-to-choose-a-mason-western-ny/\">How to Choose a Mason in Western New York</a></h3><p>How to choose a mason in Western New York — the questions to ask, the warning signs, and what a good estimate looks like. Free estimates — (716) 984-6848.</p><a class=\"more\" href=\"/blog/how-to-choose-a-mason-western-ny/\">Read the guide &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/blog/stone-mailbox-vs-regular-mailbox/\">Stone Mailbox vs. Regular Mailbox: Why Stone Holds Up in WNY Winters</a></h3><p>Stone mailbox vs. regular mailbox in Western New York — what winter does to each, and why stone lasts. Free estimates — (716) 984-6848.</p><a class=\"more\" href=\"/blog/stone-mailbox-vs-regular-mailbox/\">Read the guide &rarr;</a></div></div></div>"
+        },
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/blog/retaining-wall-permit-orchard-park/",
+      "title": "Do I Need a Permit for a Retaining Wall in Orchard Park? | Rock Works Masonry",
+      "description": "Do you need a permit for a retaining wall in Orchard Park, NY? What the rules usually cover, and how to find out for your job. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/img/patio-fire-pit-woods-1.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Guides",
+          "href": "/blog/"
+        },
+        {
+          "label": "Do I Need a Permit for a Retaining Wall in Orchard Park?"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do I need a permit for a retaining wall in Orchard Park?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on the wall's height, location, and what it supports. Check with the Town of Orchard Park building department, or ask us — we will tell you what your town requires before we start."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How tall can a retaining wall be without a permit?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "That threshold is set by the town, and it varies. [NEEDS JOHN: confirm the threshold with the Town of Orchard Park.] Do not rely on a number from another town or another website."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Rock Works handle the permit paperwork?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "[NEEDS JOHN: confirm whether Rock Works handles permits.]"
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Do I Need a Permit for a Retaining Wall in Orchard Park?",
+          "author": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "datePublished": "2026-12-10",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://www.rockworksmasonry.com/blog/retaining-wall-permit-orchard-park/"
+          }
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "Do I Need a Permit for a Retaining Wall in Orchard Park?"
+        },
+        {
+          "indent": 4,
+          "lead": "Short answer: it depends on the wall — its height, where it sits, and whether it holds back a slope or a structure. Here is how to find out for your job, and what to ask before you build."
+        },
+        {
+          "indent": 4,
+          "answer": "Whether a retaining wall needs a permit in Orchard Park depends on the wall's height, its location, and what it supports. Taller walls, walls near a property line, and walls that hold back a slope or a structure are the ones that usually need one. The only way to know for your job is to check with the Town of Orchard Park building department — or ask us, and we will tell you what your town requires before we start."
+        },
+        {
+          "h2": "What usually triggers a permit"
+        },
+        {
+          "p": "Across Western New York towns, the walls that usually need a permit are the taller ones, walls near property lines or sidewalks, walls that support a driveway or a structure, and walls built as part of a larger project that already needs a permit. Short garden walls, well away from lines and structures, usually do not. But \"usually\" is doing a lot of work in that sentence — the rules are set by the town, and they change."
+        },
+        {
+          "h2": "What to ask the town"
+        },
+        {
+          "html": "<ul>"
+        },
+        {
+          "html": "<li>Does this wall need a permit at this height and in this location?</li>"
+        },
+        {
+          "html": "<li>Is there a setback from the property line?</li>"
+        },
+        {
+          "html": "<li>Does the wall need an engineered design?</li>"
+        },
+        {
+          "html": "<li>What inspections are required, and when?</li>"
+        },
+        {
+          "html": "</ul>"
+        },
+        {
+          "p": "The Town of Orchard Park building department can answer all four in one call. Bring the wall's height, its length, and where it sits on the property."
+        },
+        {
+          "h2": "What happens if you build without one"
+        },
+        {
+          "p": "An unpermitted wall can cause problems when you sell the house — a buyer's inspection, a survey, or a title search can flag it. It can also cause problems with a neighbor if the wall affects drainage onto their property. A permit costs time up front; an unpermitted wall costs more later."
+        },
+        {
+          "h2": "Does Rock Works handle permits?"
+        },
+        {
+          "p": "[NEEDS JOHN: confirm whether Rock Works handles permit paperwork, and which jobs need permits in which towns.]"
+        },
+        {
+          "html": "<div class=\"needs-john\"><p><strong>NEEDS JOHN — not yet confirmed:</strong> Permit rules for retaining walls in Orchard Park and the other 20 towns, and whether Rock Works handles the paperwork — John to confirm. Do not publish specific height thresholds or rules until verified with the town.</p></div><p><strong>Related:</strong> <a href=\"/flagstone-patios/\">Flagstone patios & hardscapes</a> — or call <a href=\"tel:+17169846848\">(716) 984-6848</a> for a free estimate.</p><h2>Questions homeowners ask</h2>"
+        },
+        {
+          "faq": [
+            {
+              "q": "Do I need a permit for a retaining wall in Orchard Park?",
+              "a": "<p>It depends on the wall's height, location, and what it supports. Check with the Town of Orchard Park building department, or ask us — we will tell you what your town requires before we start.</p>"
+            },
+            {
+              "q": "How tall can a retaining wall be without a permit?",
+              "a": "<p>That threshold is set by the town, and it varies. [NEEDS JOHN: confirm the threshold with the Town of Orchard Park.] Do not rely on a number from another town or another website.</p>"
+            },
+            {
+              "q": "Does Rock Works handle the permit paperwork?",
+              "a": "<p>[NEEDS JOHN: confirm whether Rock Works handles permits.]</p>"
+            }
+          ]
+        },
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/blog/retaining-walls-fail-wny-winters/",
+      "title": "Why Retaining Walls Fail in WNY Winters | Rock Works Masonry",
+      "description": "Why retaining walls fail in Western New York winters — freeze-thaw, drainage, frost heave, and the base mistakes that cause them. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/img/patio-fire-pit-woods-1.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Guides",
+          "href": "/blog/"
+        },
+        {
+          "label": "Why Retaining Walls Fail in WNY Winters"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Why is my retaining wall leaning?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Water trapped behind the wall freezes and pushes it forward, or the base was too shallow and heaved in the frost. A forward lean means the wall is moving, and it will keep moving until it is fixed."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can a leaning retaining wall be repaired?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sometimes — if it is caught early and the base is still sound. A wall that has bulged badly or fallen over usually has to be rebuilt from the ground up."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long should a retaining wall last?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A wall built on a proper footing, with drainage and batter, should last decades. A wall built without drainage or on a shallow base can fail within a few winters."
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Why Retaining Walls Fail in WNY Winters",
+          "author": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "datePublished": "2026-12-10",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://www.rockworksmasonry.com/blog/retaining-walls-fail-wny-winters/"
+          }
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "Why Retaining Walls Fail in WNY Winters"
+        },
+        {
+          "indent": 4,
+          "lead": "A retaining wall that leans, bulges, or falls over did not fail all at once. It failed the day it was built — and winter just finished the job."
+        },
+        {
+          "indent": 4,
+          "answer": "Retaining walls fail in Western New York winters for three reasons: water trapped behind the wall freezes and pushes it forward, a shallow base heaves in the frost, and the wall was built without drainage. A wall with a proper base, drainage, and batter — a slight lean back into the hill — stands for decades."
+        },
+        {
+          "h2": "Freeze-thaw: the main killer"
+        },
+        {
+          "p": "Water gets behind a retaining wall in the fall — from rain, from snowmelt, from the soil itself. When it freezes, it expands by about nine percent, and it pushes against the wall with enormous force. Every freeze-thaw cycle does it again. A wall with no drainage behind it is holding back not just soil, but ice."
+        },
+        {
+          "h2": "The base: too shallow, too soft, or missing"
+        },
+        {
+          "p": "A retaining wall needs a footing below the frost line, on compacted stone — the same rule as a chimney or a patio. A wall set on dirt, or on a shallow trench of gravel, heaves in the first hard winter. Once the base moves, the wall above it never sits right again, and every course after that is a little more out of line than the one before."
+        },
+        {
+          "h2": "No drainage, no wall"
+        },
+        {
+          "p": "Behind every retaining wall that lasts, there is drainage: a perforated pipe at the base, gravel backfill that lets water through, and weep holes or gaps that let it out. Behind every wall that fails, there is usually clay backfill and no pipe — water with nowhere to go, pressing on the wall all winter."
+        },
+        {
+          "h2": "The lean that tells you it is failing"
+        },
+        {
+          "p": "A retaining wall should lean back into the hill slightly — that is called batter, and it is built in on purpose. A wall that leans forward, bulges in the middle, or has courses that step out of line is failing. A forward lean of even an inch is a warning: the wall is moving, and it will keep moving until it is rebuilt."
+        },
+        {
+          "h2": "What a wall built right looks like"
+        },
+        {
+          "html": "<ul>"
+        },
+        {
+          "html": "<li>Footing below the frost line, on compacted stone.</li>"
+        },
+        {
+          "html": "<li>Drainage pipe at the base, gravel backfill, and weep holes.</li>"
+        },
+        {
+          "html": "<li>Batter — a slight lean back into the hill.</li>"
+        },
+        {
+          "html": "<li>Stone or block rated for retaining walls, laid with the right setback per course.</li>"
+        },
+        {
+          "html": "<li>A cap that sheds water, so the top of the wall does not soak up rain and snow.</li>"
+        },
+        {
+          "html": "</ul>"
+        },
+        {
+          "p": "If your wall is leaning, bulging, or shedding courses, get it looked at before the next winter. A wall that is caught early can sometimes be repaired; a wall that has fallen over has to be rebuilt from the ground up."
+        },
+        {
+          "html": "<div class=\"needs-john\"><p><strong>NEEDS JOHN — not yet confirmed:</strong> Typical retaining wall price ranges — John to supply.</p></div><p><strong>Related:</strong> <a href=\"/flagstone-patios/\">Flagstone patios & hardscapes</a> — or call <a href=\"tel:+17169846848\">(716) 984-6848</a> for a free estimate.</p><h2>Questions homeowners ask</h2>"
+        },
+        {
+          "faq": [
+            {
+              "q": "Why is my retaining wall leaning?",
+              "a": "<p>Water trapped behind the wall freezes and pushes it forward, or the base was too shallow and heaved in the frost. A forward lean means the wall is moving, and it will keep moving until it is fixed.</p>"
+            },
+            {
+              "q": "Can a leaning retaining wall be repaired?",
+              "a": "<p>Sometimes — if it is caught early and the base is still sound. A wall that has bulged badly or fallen over usually has to be rebuilt from the ground up.</p>"
+            },
+            {
+              "q": "How long should a retaining wall last?",
+              "a": "<p>A wall built on a proper footing, with drainage and batter, should last decades. A wall built without drainage or on a shallow base can fail within a few winters.</p>"
+            }
+          ]
+        },
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/blog/stone-mailbox-vs-regular-mailbox/",
+      "title": "Stone Mailbox vs. Regular Mailbox: Why Stone Holds Up in WNY Winters | Rock Works Masonry",
+      "description": "Stone mailbox vs. regular mailbox in Western New York — what winter does to each, and why stone lasts. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/img/patio-fire-pit-woods-1.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Guides",
+          "href": "/blog/"
+        },
+        {
+          "label": "Stone Mailbox vs. Regular Mailbox: Why Stone Holds Up in WNY Winters"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does a stone mailbox cost in Western NY?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on the height, the stone, and whether it is a single mailbox or a pair of entry columns. We do not publish a range until John sets his real numbers. Call (716) 984-6848 for a free on-site visit and a written estimate."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will a stone mailbox survive winter?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — if it is built on a proper footing below the frost line. That is the difference between a stone mailbox that stands straight for decades and one that leans after the first winter."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you match the stone on my house?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — we match the stone and the mortar to the house, the chimney, or the entry."
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Stone Mailbox vs. Regular Mailbox: Why Stone Holds Up in WNY Winters",
+          "author": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "datePublished": "2026-12-10",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://www.rockworksmasonry.com/blog/stone-mailbox-vs-regular-mailbox/"
+          }
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "Stone Mailbox vs. Regular Mailbox: Why Stone Holds Up in WNY Winters"
+        },
+        {
+          "indent": 4,
+          "lead": "Every homeowner in Western New York has replaced a mailbox. Most have replaced more than one. Here is why the next one should be stone."
+        },
+        {
+          "indent": 4,
+          "html": "<div class=\"answer\"><p><strong>Short answer:</strong> A regular mailbox — wood post, metal box — lasts a few winters in Western New York before it leans, rusts, or gets hit. A stone mailbox, built on a proper footing below the frost line, stands straight for decades and makes the front of the house look finished. It costs more once, and then it is done.</p></div><figure><img src=\"/assets/img/stone-mailbox.jpg\" alt=\"Custom stone mailbox built by Rock Works Masonry\" loading=\"lazy\"><figcaption>Custom stone mailbox built by Rock Works Masonry.</figcaption></figure>"
+        },
+        {
+          "h2": "What winter does to a regular mailbox"
+        },
+        {
+          "p": "A wood post rots at the ground line, where it is wet all winter. A metal post rusts. Both lean a little more every year, because the ground freezes, expands, and heaves the post — and the post never quite comes back to where it was. Add a plow throwing heavy snow at it all winter, and a regular mailbox is on borrowed time from the day it goes in."
+        },
+        {
+          "h2": "What winter does to a stone mailbox"
+        },
+        {
+          "p": "Nothing, if it is built right. A stone column on a proper footing, below the frost line, does not heave, does not rot, and does not rust. Snow, ice, and road salt wash off it. The mailbox box itself is set level, with a door that closes properly and keeps the mail dry."
+        },
+        {
+          "h2": "The car test"
+        },
+        {
+          "p": "There are instances when an automobile damages a mailbox — a car that leaves the road, or a plow that gets too close. A regular mailbox is destroyed. A stone mailbox takes the hit and keeps standing, and the damage — if there is any — is to a few stones, not the whole mailbox."
+        },
+        {
+          "h2": "What it does for the house"
+        },
+        {
+          "p": "A stone mailbox is the first thing people see when they pull up. Paired with stone columns at the entry, it makes the whole front of the house look finished — and it can be built to match the stone on the house, the chimney, or the entry, so the property reads as one design instead of a collection of parts."
+        },
+        {
+          "h2": "What a stone mailbox costs"
+        },
+        {
+          "p": "More than a wood post and a metal box — and far less than replacing that post and box every few years, forever. [NEEDS JOHN: real stone mailbox price ranges — John to supply.]"
+        },
+        {
+          "html": "<div class=\"needs-john\"><p><strong>NEEDS JOHN — not yet confirmed:</strong> Real stone mailbox price ranges — John to supply before any price is published on this page.</p></div><p><strong>Related:</strong> <a href=\"/stone-mailboxes-columns/\">Stone mailboxes & columns</a> — or call <a href=\"tel:+17169846848\">(716) 984-6848</a> for a free estimate.</p><h2>Questions homeowners ask</h2>"
+        },
+        {
+          "faq": [
+            {
+              "q": "How much does a stone mailbox cost in Western NY?",
+              "a": "<p>It depends on the height, the stone, and whether it is a single mailbox or a pair of entry columns. We do not publish a range until John sets his real numbers. Call (716) 984-6848 for a free on-site visit and a written estimate.</p>"
+            },
+            {
+              "q": "Will a stone mailbox survive winter?",
+              "a": "<p>Yes — if it is built on a proper footing below the frost line. That is the difference between a stone mailbox that stands straight for decades and one that leans after the first winter.</p>"
+            },
+            {
+              "q": "Can you match the stone on my house?",
+              "a": "<p>Yes — we match the stone and the mortar to the house, the chimney, or the entry.</p>"
+            }
+          ]
+        },
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/blog/stone-veneer-cost-western-ny/",
+      "title": "How Much Does Stone Veneer Cost in Western NY? | Rock Works Masonry",
+      "description": "What stone veneer costs in Western New York — facade vs full home, natural vs cultured stone, and the factors that move the price. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/img/patio-fire-pit-woods-1.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Guides",
+          "href": "/blog/"
+        },
+        {
+          "label": "How Much Does Stone Veneer Cost in Western NY?"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does stone veneer cost in Western NY?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on how much wall you are covering, natural versus cultured stone, and how much prep the wall needs. We do not publish a range until John sets his real numbers. Call (716) 984-6848 for a free on-site visit and a written estimate."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is cultured stone as good as natural stone?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For most homes, yes — cultured stone is lighter, more consistent in color, and usually costs less. Natural stone is heavier and every piece is different. Both last when they are installed with proper drainage."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will stone veneer fall off in winter?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It can, if it was installed without drainage. Installed with a drainage plane, weep screeds, and proper flashing, veneer stays on the wall through freeze-thaw winters."
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "How Much Does Stone Veneer Cost in Western NY?",
+          "author": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "datePublished": "2026-12-10",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://www.rockworksmasonry.com/blog/stone-veneer-cost-western-ny/"
+          }
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "How Much Does Stone Veneer Cost in Western NY?"
+        },
+        {
+          "indent": 4,
+          "lead": "Stone veneer can cost a little or a lot — the difference is how much wall you are covering, what stone you choose, and what is behind the wall already. Here is what drives the price."
+        },
+        {
+          "indent": 4,
+          "html": "<div class=\"answer\"><p><strong>Short answer:</strong> Stone veneer pricing in Western New York depends on how much wall you are covering, whether you choose natural or cultured stone, and how much preparation the wall behind it needs. A front facade costs far less than a full home. We do not publish a price range until John sets his real numbers; the exact number comes from a free on-site visit.</p></div><figure><img src=\"/assets/img/cultured-and-veneer-stone.jpg\" alt=\"Cultured stone veneer on a home in Western New York\" loading=\"lazy\"><figcaption>Cultured stone veneer on a home in Western New York.</figcaption></figure>"
+        },
+        {
+          "h2": "Facade vs. full home"
+        },
+        {
+          "p": "The biggest single factor is square footage. A front facade — the face of the house you see from the street — is the most common veneer job, and it costs a fraction of wrapping the whole house. A full-home veneer is a much bigger job: more stone, more days, more scaffolding, and more detail work around every window and corner."
+        },
+        {
+          "h2": "Natural stone vs. cultured stone"
+        },
+        {
+          "p": "Natural stone is cut from real rock — every piece is different, and it is heavier, which means the wall has to carry it. Cultured stone is manufactured to look like natural stone; it is lighter, comes in more consistent colors, and usually costs less. Both can look right. The choice is about the look you want and what your wall can carry."
+        },
+        {
+          "h2": "What the wall behind it needs"
+        },
+        {
+          "p": "Veneer goes on a prepared wall — and the preparation is a real part of the cost. A wall that is sound and dry needs less work than one that needs repair, a drainage plane, or new flashing. The preparation is also the part that decides whether the veneer stays on the wall: water trapped behind stone freezes, expands, and pushes the stone off."
+        },
+        {
+          "h2": "Details that move the price"
+        },
+        {
+          "html": "<ul>"
+        },
+        {
+          "html": "<li><strong>Corners and openings.</strong> A plain wall is faster than a wall full of windows, doors, and corners — every opening needs flashing and careful cutting.</li>"
+        },
+        {
+          "html": "<li><strong>The profile.</strong> Some stone profiles lay faster than others; irregular stone takes longer than uniform stone.</li>"
+        },
+        {
+          "html": "<li><strong>Matching existing stone.</strong> Matching an existing wall takes more time in selection and layout than starting fresh.</li>"
+        },
+        {
+          "html": "</ul>"
+        },
+        {
+          "h2": "What a veneer quote should include"
+        },
+        {
+          "p": "The stone, the preparation of the wall, the drainage plane and flashing, the mortar, and the cleanup. If a quote does not mention drainage and flashing, ask about them — they are the parts that decide whether the veneer lasts."
+        },
+        {
+          "html": "<div class=\"needs-john\"><p><strong>NEEDS JOHN — not yet confirmed:</strong> Real stone veneer price ranges — John to supply before any price is published on this page.</p></div><p><strong>Related:</strong> <a href=\"/stone-veneer/\">Stone veneer & cultured stone</a> — or call <a href=\"tel:+17169846848\">(716) 984-6848</a> for a free estimate.</p><h2>Questions homeowners ask</h2>"
+        },
+        {
+          "faq": [
+            {
+              "q": "How much does stone veneer cost in Western NY?",
+              "a": "<p>It depends on how much wall you are covering, natural versus cultured stone, and how much prep the wall needs. We do not publish a range until John sets his real numbers. Call (716) 984-6848 for a free on-site visit and a written estimate.</p>"
+            },
+            {
+              "q": "Is cultured stone as good as natural stone?",
+              "a": "<p>For most homes, yes — cultured stone is lighter, more consistent in color, and usually costs less. Natural stone is heavier and every piece is different. Both last when they are installed with proper drainage.</p>"
+            },
+            {
+              "q": "Will stone veneer fall off in winter?",
+              "a": "<p>It can, if it was installed without drainage. Installed with a drainage plane, weep screeds, and proper flashing, veneer stays on the wall through freeze-thaw winters.</p>"
+            }
+          ]
+        },
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/blog/tuckpointing-vs-rebuilding/",
+      "title": "Tuckpointing vs. Rebuilding: How to Tell Which Your Chimney Needs | Rock Works Masonry",
+      "description": "Tuckpointing or rebuilding? How to tell what your chimney needs, what each job involves, and when a repair will not hold. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/img/patio-fire-pit-woods-1.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Guides",
+          "href": "/blog/"
+        },
+        {
+          "label": "Tuckpointing vs. Rebuilding: How to Tell Which Your Chimney Needs"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do I know if my chimney needs tuckpointing or a rebuild?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "If the mortar joints are failing but the brick is solid, tuckpointing is usually enough. If the brick is spalling, the chimney leans, or the flue is cracked through, it needs a rebuild."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does tuckpointing last?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Done with the right mortar, tuckpointing lasts many years — the exact life depends on the chimney and the weather it faces. A repair that uses the wrong mortar can fail within a few winters."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I tuckpoint a chimney myself?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Small patches are possible, but matching the mortar and cutting joints without damaging the brick is skilled work — and working on a roof is dangerous. A free on-site visit will tell you what the chimney actually needs before you spend anything."
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Tuckpointing vs. Rebuilding: How to Tell Which Your Chimney Needs",
+          "author": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "datePublished": "2026-12-10",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://www.rockworksmasonry.com/blog/tuckpointing-vs-rebuilding/"
+          }
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "Tuckpointing vs. Rebuilding: How to Tell Which Your Chimney Needs"
+        },
+        {
+          "indent": 4,
+          "lead": "A homeowner with a failing chimney faces one question first: is this a repair, or a rebuild? Get it wrong in either direction and you pay twice — once for the wrong job, and once for the right one."
+        },
+        {
+          "indent": 4,
+          "answer": "Tuckpointing is right when the mortar joints are failing but the brick is still solid. A rebuild is right when the brick itself is failing — spalling, crumbling, or leaning — or the flue liner is cracked through. The test is simple: if the brick is sound, repoint it; if the brick is gone, rebuild it."
+        },
+        {
+          "h2": "What tuckpointing actually is"
+        },
+        {
+          "p": "Tuckpointing (also called repointing) means cutting out the failed mortar from the joints and packing in new mortar, matched to the existing joints in strength, color, and profile. The brick stays. Only the joints are renewed. Done right, it buys a chimney many more years — and it costs far less than a rebuild."
+        },
+        {
+          "h2": "How to test your chimney yourself"
+        },
+        {
+          "html": "<ul>"
+        },
+        {
+          "html": "<li><strong>The key test.</strong> Run a key or a screwdriver along a mortar joint. If the mortar crumbles or falls out, the joints are failing. If the mortar is hard and the joint is full, the mortar is probably fine.</li>"
+        },
+        {
+          "html": "<li><strong>The brick test.</strong> Look at the face of the brick. If it is flaking, chipping, or falling off in pieces, the brick is spalling — and repointing will not save it, because the brick itself is breaking down.</li>"
+        },
+        {
+          "html": "<li><strong>The lean test.</strong> Stand back and look at the chimney against the roofline. If it leans, even slightly, that is a structural problem, not a mortar problem.</li>"
+        },
+        {
+          "html": "<li><strong>The inside test.</strong> Look for water stains on the ceiling near the fireplace, rust on the damper, or bits of flue tile in the firebox. Those point to the crown, the flashing, or the liner — not the joints.</li>"
+        },
+        {
+          "html": "</ul>"
+        },
+        {
+          "h2": "When tuckpointing is the wrong answer"
+        },
+        {
+          "p": "If the brick is spalling across a large area, the mortar is gone all the way through, or the chimney leans, tuckpointing is a coat of paint on a rotten wall. It will look fixed for a season, and then the same problems will come back — because the brick underneath is still failing. A mason who recommends a rebuild in that situation is not upselling you; he is the one telling you the truth."
+        },
+        {
+          "h2": "The mortar matters more than most people think"
+        },
+        {
+          "p": "Old chimneys were built with soft lime mortar that flexes with the brick. Patching them with hard modern cement traps moisture inside the brick, and the brick face pops off. The mortar has to be matched to the chimney — in strength, not just in color. If a mason does not ask what mortar your chimney was built with, ask him."
+        },
+        {
+          "html": "<div class=\"needs-john\"><p><strong>NEEDS JOHN — not yet confirmed:</strong> Typical tuckpointing and rebuild price ranges — John to supply.</p></div><p><strong>Related:</strong> <a href=\"/chimney-repair/\">Chimney repair</a> — or call <a href=\"tel:+17169846848\">(716) 984-6848</a> for a free estimate.</p><h2>Questions homeowners ask</h2>"
+        },
+        {
+          "faq": [
+            {
+              "q": "How do I know if my chimney needs tuckpointing or a rebuild?",
+              "a": "<p>If the mortar joints are failing but the brick is solid, tuckpointing is usually enough. If the brick is spalling, the chimney leans, or the flue is cracked through, it needs a rebuild.</p>"
+            },
+            {
+              "q": "How long does tuckpointing last?",
+              "a": "<p>Done with the right mortar, tuckpointing lasts many years — the exact life depends on the chimney and the weather it faces. A repair that uses the wrong mortar can fail within a few winters.</p>"
+            },
+            {
+              "q": "Can I tuckpoint a chimney myself?",
+              "a": "<p>Small patches are possible, but matching the mortar and cutting joints without damaging the brick is skilled work — and working on a roof is dangerous. A free on-site visit will tell you what the chimney actually needs before you spend anything.</p>"
+            }
+          ]
+        },
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/blog/what-is-pondless-waterfall/",
+      "title": "What Is a Pondless Waterfall — and Is It Right for Your Yard? | Rock Works Masonry",
+      "description": "What a pondless waterfall is, how it works, what it costs to run, and whether it fits your yard. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/img/patio-fire-pit-woods-1.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Guides",
+          "href": "/blog/"
+        },
+        {
+          "label": "What Is a Pondless Waterfall — and Is It Right for Your Yard?"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is a pondless waterfall?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A waterfall without a pond. Water falls over natural stone into a hidden reservoir under the gravel, and a pump sends it back to the top. You get the sound and the look of a waterfall, with far less upkeep than a pond."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need a pond or a pondless waterfall?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "If you want fish and plants, you want a pond. If you want the sound of moving water with less upkeep and no safety worry, a pondless waterfall is the better choice."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I winterize a pondless waterfall?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The pump comes out, the lines drain, and the feature sits through winter. In spring, the pump goes back in and it is running again in an afternoon."
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "What Is a Pondless Waterfall — and Is It Right for Your Yard?",
+          "author": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "datePublished": "2026-12-10",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://www.rockworksmasonry.com/blog/what-is-pondless-waterfall/"
+          }
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "What Is a Pondless Waterfall — and Is It Right for Your Yard?"
+        },
+        {
+          "indent": 4,
+          "lead": "You have probably seen one without knowing what it was called: a waterfall over natural stone, with no pond at the bottom. The water just disappears — and that is the whole point."
+        },
+        {
+          "indent": 4,
+          "html": "<div class=\"answer\"><p><strong>Short answer:</strong> A pondless waterfall is a waterfall without a pond. Water falls over natural stone into a hidden reservoir under the gravel, and a pump sends it back to the top. You get the sound and the look of moving water, with far less upkeep than a pond — and no open water, which makes it safer for kids and pets.</p></div><figure><img src=\"/assets/img/pondless-waterfall.jpg\" alt=\"Pondless waterfall of natural stone beside a flagstone patio\" loading=\"lazy\"><figcaption>Pondless waterfall of natural stone beside a flagstone patio.</figcaption></figure>"
+        },
+        {
+          "h2": "How it works"
+        },
+        {
+          "p": "At the top, a pump pushes water up to the head of the falls. The water runs down over natural stone, in steps, the way water runs over rock in a stream. At the bottom, instead of a pond, there is a reservoir — a basin hidden under gravel — that catches the water and holds the pump. The water disappears into the gravel and comes back up again. From where you sit, all you see and hear is the waterfall."
+        },
+        {
+          "h2": "Why homeowners choose it over a pond"
+        },
+        {
+          "html": "<ul>"
+        },
+        {
+          "html": "<li><strong>Less upkeep.</strong> No pond to clean, no algae to fight, no fish to feed.</li>"
+        },
+        {
+          "html": "<li><strong>Safer.</strong> No open water, so no worry about kids or pets.</li>"
+        },
+        {
+          "html": "<li><strong>Smaller yards.</strong> A pondless waterfall fits where a pond would not — a corner of a patio, a slope, a narrow bed.</li>"
+        },
+        {
+          "html": "<li><strong>Winter is easy.</strong> A pondless waterfall shuts down for winter in an afternoon; a pond needs a winter plan for the fish and the plumbing.</li>"
+        },
+        {
+          "html": "</ul>"
+        },
+        {
+          "h2": "What it is not"
+        },
+        {
+          "p": "A pondless waterfall is not a pond, and it will not have fish or water plants. If you want fish, you want a pond. If you want the sound of moving water, a pondless waterfall is the better choice — and it is what most of our customers choose."
+        },
+        {
+          "h2": "What makes one look real"
+        },
+        {
+          "p": "Stone placed the way water actually flows — in steps, with the right sizes in the right places — and a pump sized to the feature, so the water moves at the right speed. A waterfall with too little water looks like a leak; a waterfall with too much looks like a faucet. Getting the flow right is the craft, and it is why the stone and the pump are chosen together, not separately."
+        },
+        {
+          "h2": "Winter in Western New York"
+        },
+        {
+          "p": "A pondless waterfall is built for this climate: the pump comes out for winter, the lines drain, and the stone sits through the freeze without damage. In spring, the pump goes back in and the waterfall is running again in an afternoon."
+        },
+        {
+          "html": "<div class=\"needs-john\"><p><strong>NEEDS JOHN — not yet confirmed:</strong> Typical pondless waterfall price ranges — John to supply.</p></div><p><strong>Related:</strong> <a href=\"/ponds-waterfalls/\">Ponds & waterfalls</a> — or call <a href=\"tel:+17169846848\">(716) 984-6848</a> for a free estimate.</p><h2>Questions homeowners ask</h2>"
+        },
+        {
+          "faq": [
+            {
+              "q": "What is a pondless waterfall?",
+              "a": "<p>A waterfall without a pond. Water falls over natural stone into a hidden reservoir under the gravel, and a pump sends it back to the top. You get the sound and the look of a waterfall, with far less upkeep than a pond.</p>"
+            },
+            {
+              "q": "Do I need a pond or a pondless waterfall?",
+              "a": "<p>If you want fish and plants, you want a pond. If you want the sound of moving water with less upkeep and no safety worry, a pondless waterfall is the better choice.</p>"
+            },
+            {
+              "q": "How do I winterize a pondless waterfall?",
+              "a": "<p>The pump comes out, the lines drain, and the feature sits through winter. In spring, the pump goes back in and it is running again in an afternoon.</p>"
+            }
+          ]
+        },
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/blog/wood-vs-gas-fire-pit/",
+      "title": "Wood Fire Pit vs. Gas Fire Pit: Which Is Right for Your Backyard? | Rock Works Masonry",
+      "description": "Wood or gas fire pit? The real differences — cost, smoke, heat, upkeep, and what fits your backyard. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/img/patio-fire-pit-woods-1.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Guides",
+          "href": "/blog/"
+        },
+        {
+          "label": "Wood Fire Pit vs. Gas Fire Pit: Which Is Right for Your Backyard?"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Wood or gas fire pit — which is better?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Wood gives you a real fire and costs less to build. Gas gives you instant on and off, no smoke, and no wood to store, but costs more up front. The right choice is the one that matches how you use your backyard."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I convert a wood fire pit to gas later?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Usually yes, if the pit was built with a gas conversion in mind — a line has to be run, and the burner has to fit the pit. Ask us when we build it, and we can plan for it."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do gas fire pits need a permit?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on the town, and gas work has its own requirements. [NEEDS JOHN: confirm permit rules per town.]"
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Wood Fire Pit vs. Gas Fire Pit: Which Is Right for Your Backyard?",
+          "author": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Rock Works Masonry Inc"
+          },
+          "datePublished": "2026-12-10",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://www.rockworksmasonry.com/blog/wood-vs-gas-fire-pit/"
+          }
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "Wood Fire Pit vs. Gas Fire Pit: Which Is Right for Your Backyard?"
+        },
+        {
+          "indent": 4,
+          "lead": "The choice between a wood fire pit and a gas fire pit is not about which one is better. It is about how you use your backyard — and being honest about it before you spend the money."
+        },
+        {
+          "indent": 4,
+          "html": "<div class=\"answer\"><p><strong>Short answer:</strong> A wood fire pit gives you a real fire — crackle, smell, and heat you can feel — and costs less to build. A gas fire pit gives you instant on and off, no smoke, and no wood to store, but costs more up front because of the gas line and burner. The right choice is the one that matches how you actually spend summer evenings.</p></div><figure><img src=\"/assets/img/stone-gas-fire-pit.jpg\" alt=\"Stone gas fire pit built by Rock Works Masonry\" loading=\"lazy\"><figcaption>Stone gas fire pit built by Rock Works Masonry.</figcaption></figure>"
+        },
+        {
+          "h2": "Wood: the real fire"
+        },
+        {
+          "p": "Wood is what most people picture when they picture a fire pit: a real fire, with crackle and smell and heat you can feel on your face. It costs less to build — no gas line, no burner, no controls. The trade-offs are the work: you need dry wood stored somewhere, you have to light it and tend it, it smokes, and you have ash to clean out."
+        },
+        {
+          "h2": "Gas: the easy fire"
+        },
+        {
+          "p": "Gas is a switch. You turn it on, the fire is there; you turn it off, it is gone. No smoke, no sparks, no wood to buy and store, no ash. The trade-offs are the cost — a gas line run at the right depth, with a shutoff and a burner sized to the pit — and the feel: a gas flame is cleaner and quieter than a wood fire, and some people miss the crackle."
+        },
+        {
+          "h2": "What they cost to run"
+        },
+        {
+          "p": "Wood costs whatever firewood costs in your area, and you use as much as you burn. Gas costs whatever your gas rate is, and a fire pit burner uses a noticeable amount on a long evening. Neither is free to run; gas is usually more convenient and wood is usually cheaper per fire, but the numbers depend on how often you use it."
+        },
+        {
+          "h2": "What fits your yard"
+        },
+        {
+          "html": "<ul>"
+        },
+        {
+          "html": "<li><strong>Wood</strong> fits a yard with room to store wood, and a homeowner who enjoys tending a fire.</li>"
+        },
+        {
+          "html": "<li><strong>Gas</strong> fits a patio where you want to flip a switch after dinner, a yard with neighbors close by (no smoke), and a household that will use the pit often precisely because it is easy.</li>"
+        },
+        {
+          "html": "<li><strong>A fire boulder</strong> — a single natural stone with a gas flame — fits a patio where a full fire pit would be too much, or where you want two gathering spots instead of one.</li>"
+        },
+        {
+          "html": "</ul>"
+        },
+        {
+          "h2": "The build matters more than the fuel"
+        },
+        {
+          "p": "Whichever you choose, the pit has to be built right: a proper base so it stays level, stone that can take the heat, and — for gas — a line run at the right depth with a shutoff. A cheap fire pit fails the same way whether it burns wood or gas: from underneath, in the first winter."
+        },
+        {
+          "html": "<div class=\"needs-john\"><p><strong>NEEDS JOHN — not yet confirmed:</strong> Typical wood vs. gas fire pit price ranges — John to supply.</p></div><p><strong>Related:</strong> <a href=\"/fire-pits/\">Fire pits & fire boulders</a> — or call <a href=\"tel:+17169846848\">(716) 984-6848</a> for a free estimate.</p><h2>Questions homeowners ask</h2>"
+        },
+        {
+          "faq": [
+            {
+              "q": "Wood or gas fire pit — which is better?",
+              "a": "<p>Wood gives you a real fire and costs less to build. Gas gives you instant on and off, no smoke, and no wood to store, but costs more up front. The right choice is the one that matches how you use your backyard.</p>"
+            },
+            {
+              "q": "Can I convert a wood fire pit to gas later?",
+              "a": "<p>Usually yes, if the pit was built with a gas conversion in mind — a line has to be run, and the burner has to fit the pit. Ask us when we build it, and we can plan for it.</p>"
+            },
+            {
+              "q": "Do gas fire pits need a permit?",
+              "a": "<p>It depends on the town, and gas work has its own requirements. [NEEDS JOHN: confirm permit rules per town.]</p>"
+            }
+          ]
+        },
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/contact/",
+      "title": "Contact & Free Estimate | Rock Works Masonry, Springville NY",
+      "description": "Get a free estimate from Rock Works Masonry, Springville NY — call (716) 984-6848 or send the form. Masonry and hardscape across the Southtowns.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/img/patio-fire-pit-woods-1.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Contact"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How fast will you call back?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "[NEEDS JOHN: response time. Only promise what John will do.] Call (716) 984-6848 if you need an answer today."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should I send a photo?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — a photo of your chimney, patio, or yard is the fastest way to start. Attach it to the email that opens when you send the form, or text it to (716) 984-6848."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is the estimate really free?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The on-site visit and the written estimate are free, with no obligation."
+              }
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "Get a Free Estimate"
+        },
+        {
+          "indent": 4,
+          "lead": "Tell us about the job. We will come look at it in person and give you the price in writing."
+        },
+        {
+          "indent": 4
+        },
+        {
+          "p": "Call, or send the form. If you can, send a photo of the job — a photo of your chimney, patio, or yard is the fastest way to start."
+        },
+        {
+          "html": "<p><strong>Phone:</strong> <a href=\"tel:+17169846848\">(716) 984-6848</a> — click to call.<br>"
+        },
+        {
+          "html": "<strong>Email:</strong> <a href=\"mailto:rockworksmasonry@yahoo.com\">rockworksmasonry@yahoo.com</a><br>"
+        },
+        {
+          "html": "<strong>Facebook:</strong> <a href=\"https://www.facebook.com/rockworksmasonry\">Rock Works Masonry, Inc.</a></p>"
+        },
+        {
+          "needs_john": "Working hours — John to confirm."
+        },
+        {
+          "needs_john": "Response time — how fast does Rock Works call back? Only promise what John will do, e.g. 'we call back within one business day'."
+        },
+        {
+          "needs_john": "Street address — publish only what John confirms. A map goes on this page only once the address is confirmed."
+        },
+        {
+          "html": "<form class=\"est\" id=\"estimate-form\">"
+        },
+        {
+          "indent": 2,
+          "html": "<div class=\"row\">"
+        },
+        {
+          "indent": 4,
+          "html": "<div><label for=\"f-name\">Your name</label><input id=\"f-name\" name=\"name\" required autocomplete=\"name\"></div>"
+        },
+        {
+          "indent": 4,
+          "html": "<div><label for=\"f-phone\">Your phone</label><input id=\"f-phone\" name=\"phone\" type=\"tel\" required autocomplete=\"tel\"></div>"
+        },
+        {
+          "indent": 2,
+          "html": "</div>"
+        },
+        {
+          "indent": 2,
+          "html": "<div class=\"row\">"
+        },
+        {
+          "indent": 4,
+          "html": "<div><label for=\"f-town\">Your town</label><select id=\"f-town\" name=\"town\"><option value=\"Springville\">Springville, NY</option><option value=\"Hamburg\">Hamburg, NY</option><option value=\"Orchard Park\">Orchard Park, NY</option><option value=\"East Aurora\">East Aurora, NY</option><option value=\"Colden\">Colden, NY</option><option value=\"Boston\">Boston, NY</option><option value=\"Eden\">Eden, NY</option><option value=\"Concord\">Concord, NY</option><option value=\"Holland\">Holland, NY</option><option value=\"Sardinia\">Sardinia, NY</option><option value=\"Ellicottville\">Ellicottville, NY</option><option value=\"Franklinville\">Franklinville, NY</option><option value=\"Machias\">Machias, NY</option><option value=\"Delevan\">Delevan, NY</option><option value=\"Yorkshire\">Yorkshire, NY</option><option value=\"Great Valley\">Great Valley, NY</option><option value=\"Little Valley\">Little Valley, NY</option><option value=\"Salamanca\">Salamanca, NY</option><option value=\"Cattaraugus\">Cattaraugus, NY</option><option value=\"Ashford\">Ashford, NY</option><option value=\"Arcade\">Arcade, NY</option></select></div>"
+        },
+        {
+          "indent": 4,
+          "html": "<div><label for=\"f-service\">Service needed</label><select id=\"f-service\" name=\"service\"><option value=\"Chimney Repair\">Chimney Repair</option><option value=\"New Chimneys & Rebuilds\">New Chimneys & Rebuilds</option><option value=\"Stone Veneer & Cultured Stone\">Stone Veneer & Cultured Stone</option><option value=\"Masonry Restoration\">Masonry Restoration</option><option value=\"New Construction Masonry\">New Construction Masonry</option><option value=\"Fireplaces\">Fireplaces</option><option value=\"Flagstone Patios & Hardscapes\">Flagstone Patios & Hardscapes</option><option value=\"Fire Pits & Fire Boulders\">Fire Pits & Fire Boulders</option><option value=\"Outdoor Kitchens & Pizza Ovens\">Outdoor Kitchens & Pizza Ovens</option><option value=\"Ponds & Waterfalls\">Ponds & Waterfalls</option><option value=\"Stone Mailboxes & Columns\">Stone Mailboxes & Columns</option><option value=\"Paver Driveways\">Paver Driveways</option></select></div>"
+        },
+        {
+          "indent": 2,
+          "html": "</div>"
+        },
+        {
+          "indent": 2,
+          "html": "<label for=\"f-notes\">Tell us about the job</label>"
+        },
+        {
+          "indent": 2,
+          "html": "<textarea id=\"f-notes\" name=\"notes\" rows=\"5\" placeholder=\"What do you need done? Where is it — chimney, patio, backyard? Anything else we should know?\"></textarea>"
+        },
+        {
+          "indent": 2,
+          "html": "<label for=\"f-photo\">Photo of the job (optional)</label>"
+        },
+        {
+          "indent": 2,
+          "html": "<input id=\"f-photo\" name=\"photo\" type=\"file\" accept=\"image/*\">"
+        },
+        {
+          "indent": 2,
+          "html": "<p class=\"form-note\">Photos cannot be sent through this form yet — attach them to the email that opens when you send it, or text them to (716) 984-6848.</p>"
+        },
+        {
+          "indent": 2,
+          "html": "<button class=\"btn\" type=\"submit\">Send My Free Estimate Request</button>"
+        },
+        {
+          "indent": 2,
+          "html": "<p class=\"form-note\" id=\"form-sent\" style=\"display:none\">Your email is opening now — press send in your email app, and attach your photos there. Or just call us at <a href=\"tel:+17169846848\">(716) 984-6848</a>.</p>"
+        },
+        {
+          "html": "</form>"
+        },
+        {
+          "h2": "Service area"
+        },
+        {
+          "p": "We serve 21 towns in the Southtowns and the Ellicottville area. See the full list on our <a href=\"/service-area/\">service area</a> page."
+        },
+        {},
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/",
+      "title": "Rock Works Masonry | Masonry & Hardscape Contractor in Springville, NY",
+      "description": "Masonry and hardscape contractor in Springville, NY — patios, fire pits, outdoor kitchens, paver driveways, chimneys. Unilock Awards 2026 finalist. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/img/patio-fire-pit-woods-1.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What does Rock Works Masonry do?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We are a masonry and hardscape contractor based in Springville, NY. Our main work is high-end outdoor living — flagstone patios, fire pits, outdoor kitchens, paver driveways, and stonework — plus chimney repair and rebuilds, stone veneer, fireplaces, ponds and waterfalls, and stone mailboxes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does a job cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on the size, the materials, and what the ground and the existing structure need. We do not publish price ranges until John sets his real numbers — the exact number comes from a free on-site visit and a written estimate."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I get an estimate?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Call (716) 984-6848 or send the free-estimate form. If you can, send a photo of the job — a photo of your chimney, patio, or yard is the fastest way to start."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are you the company that won the Unilock award?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We were a finalist for Best Driveway in the Unilock Awards of Excellence 2026, from more than 220 entries — and one of our pool patios was featured in the Unilock 2026 Ontario Catalog of Dreams. We are a Unilock Authorized Contractor."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you warranty your work?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Warranty terms are set by John. [NEEDS JOHN: warranty length and terms.] Ask us when you call — we will give you the answer in plain words."
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "HowTo",
+          "name": "How getting masonry work done with Rock Works Masonry works",
+          "step": [
+            {
+              "@type": "HowToStep",
+              "position": 1,
+              "name": "Free on-site visit",
+              "text": "We come out, look at the job in person, and talk through what you want."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 2,
+              "name": "Written estimate",
+              "text": "You get the price in writing — what is included, and what is not."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 3,
+              "name": "The build",
+              "text": "John and his crew build it, with the base, drainage, and materials done right for Western New York winters."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 4,
+              "name": "Final walkthrough",
+              "text": "We walk the finished job with you before we call it done."
+            }
+          ]
+        }
+      ],
+      "hero": {
+        "image": {
+          "src": "/assets/facebook/award-driveway-aerial-1.jpg",
+          "alt": "Aerial view of the Unilock Awards of Excellence 2026 Best Driveway finalist driveway by Rock Works Masonry, with a circular maple-leaf medallion and curved paver inlays"
+        },
+        "eyebrow": "Unilock Awards of Excellence 2026 &mdash; Best Driveway Finalist",
+        "h1": "Masonry & Hardscape Contractor in Springville, NY"
+      },
+      "body": [
+        {
+          "indent": 4
+        },
+        {
+          "indent": 4
+        },
+        {
+          "indent": 4
+        },
+        {
+          "html": "<div class=\"trust\"><ul>"
+        },
+        {
+          "html": "<li><span>&#9733;</span> Unilock Awards of Excellence 2026 — Best Driveway Finalist</li>"
+        },
+        {
+          "html": "<li><span>&#9733;</span> Featured in the Unilock 2026 Ontario Catalog of Dreams</li>"
+        },
+        {
+          "html": "<li><span>&#9733;</span> Unilock Authorized Contractor</li>"
+        },
+        {
+          "html": "<li><span>&#9733;</span> In business since <span data-count=\"2007\">2007</span></li>"
+        },
+        {
+          "html": "<li><span>&#9733;</span> <span data-count=\"4.3\" data-decimals=\"1\">4.3</span> stars from <span data-count=\"4\">4</span> Google reviews (verified Dec 3, 2026 — re-verify at launch)</li>"
+        },
+        {
+          "html": "</ul></div>"
+        },
+        {
+          "needs_john": "License and insurance details, warranty terms, and working hours — John to confirm before these are printed anywhere on the site."
+        },
+        {
+          "needs_john": "Google review count must be re-verified on live Google Maps on launch day and updated if it has changed."
+        },
+        {
+          "h2": "Outdoor living, built to last"
+        },
+        {
+          "p": "Rock Works Masonry is a mason contractor based in Springville, providing brick, block, and stone work — and high-end outdoor living — for homeowners. We design and install patios, fire pits, outdoor kitchens, and driveways that get used every summer, and chimneys, veneer, and fireplaces that stand up to every winter."
+        },
+        {
+          "p": "95% of our estimates come from referrals. That is the whole business, really: do the job right, and the next customer hears about it from the last one."
+        },
+        {
+          "h2": "What we build"
+        },
+        {
+          "html": "<div class=\"cards\"><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/flagstone-patios/\">Flagstone Patios & Hardscapes</a></h3><p>Flagstone patios, walkways, and full backyard hardscape.</p><a class=\"more\" href=\"/flagstone-patios/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/fire-pits/\">Fire Pits & Fire Boulders</a></h3><p>Custom stone fire pits and natural fire boulders.</p><a class=\"more\" href=\"/fire-pits/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/outdoor-kitchens/\">Outdoor Kitchens & Pizza Ovens</a></h3><p>Built-in grills, countertops, bars, and pizza ovens.</p><a class=\"more\" href=\"/outdoor-kitchens/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/paver-driveways/\">Paver Driveways</a></h3><p>Unilock paver driveways with medallions and inlays.</p><a class=\"more\" href=\"/paver-driveways/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/stone-veneer/\">Stone Veneer & Cultured Stone</a></h3><p>Veneer facades and cultured stone, styled for your home.</p><a class=\"more\" href=\"/stone-veneer/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/ponds-waterfalls/\">Ponds & Waterfalls</a></h3><p>Ponds, waterfalls, and pondless waterfalls.</p><a class=\"more\" href=\"/ponds-waterfalls/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/fireplaces/\">Fireplaces</a></h3><p>Indoor and outdoor fireplaces, refacing, and stone surrounds.</p><a class=\"more\" href=\"/fireplaces/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/stone-mailboxes-columns/\">Stone Mailboxes & Columns</a></h3><p>Custom stone mailboxes and entry columns built for WNY winters.</p><a class=\"more\" href=\"/stone-mailboxes-columns/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/restoration/\">Masonry Restoration</a></h3><p>Repairing older brick and stone so it lasts another generation.</p><a class=\"more\" href=\"/restoration/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/new-construction/\">New Construction Masonry</a></h3><p>Brick, block, and stone for new homes and additions.</p><a class=\"more\" href=\"/new-construction/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/chimney-repair/\">Chimney Repair</a></h3><p>Tuckpointing, crowns, caps, flashing, liners, and leak diagnosis.</p><a class=\"more\" href=\"/chimney-repair/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/new-chimneys/\">New Chimneys & Rebuilds</a></h3><p>Full and partial chimney rebuilds and brand-new chimneys.</p><a class=\"more\" href=\"/new-chimneys/\">Learn more &rarr;</a></div></div></div>"
+        },
+        {
+          "h2": "Featured work"
+        },
+        {
+          "p": "Three jobs that say what we do better than any paragraph can."
+        },
+        {
+          "html": "<div class=\"cards\">"
+        },
+        {
+          "html": "<div class=\"card\"><img src=\"/assets/facebook/award-driveway-aerial-1.jpg\" alt=\"Aerial view of the Unilock Awards of Excellence 2026 Best Driveway finalist driveway by Rock Works Masonry, with a circular maple-leaf medallion and curved paver inlays\" loading=\"lazy\" data-pending=\"1\"><div class=\"card-body\"><h3><a href=\"/projects/unilock-award-driveway/\">Unilock Awards finalist driveway</a></h3><p>Best Driveway finalist, Unilock Awards of Excellence 2026 — gray pavers, a maple-leaf medallion, curved inlays, and stone retaining walls.</p><a class=\"more\" href=\"/projects/unilock-award-driveway/\">See the project &rarr;</a></div></div>"
+        },
+        {
+          "html": "<div class=\"card\"><img src=\"/assets/facebook/catalog-pool-patio.jpg\" alt=\"Pool patio with paver deck and stone outdoor kitchen featured in the Unilock 2026 Ontario Catalog of Dreams, pages 12-13\" loading=\"lazy\" data-pending=\"1\"><div class=\"card-body\"><h3><a href=\"/projects/catalog-pool-patio/\">Catalog of Dreams pool patio</a></h3><p>A pool patio with a paver deck and stone outdoor kitchen — featured in the Unilock 2026 Ontario Catalog of Dreams, pages 12–13.</p><a class=\"more\" href=\"/projects/catalog-pool-patio/\">See the project &rarr;</a></div></div>"
+        },
+        {
+          "html": "<div class=\"card\"><img src=\"/assets/facebook/hamburg-unilock-job.jpg\" alt=\"Unilock paver project installed and designed by Rock Works Masonry in Hamburg, NY\" loading=\"lazy\" data-pending=\"1\"><div class=\"card-body\"><h3><a href=\"/projects/hamburg-unilock-job/\">Hamburg Unilock job</a></h3><p>A Hamburg homeowner job, featured by Unilock in February 2026: \"Rock Works installed and designed this project!\"</p><a class=\"more\" href=\"/projects/hamburg-unilock-job/\">See the project &rarr;</a></div></div>"
+        },
+        {
+          "html": "</div>"
+        },
+        {
+          "h2": "Why homeowners call Rock Works"
+        },
+        {
+          "p": "<strong>We are local, and we stay local.</strong> Springville is home, and that is where our customers are and where our reputation lives."
+        },
+        {
+          "p": "<strong>We build for this climate.</strong> Footings below the frost line, bases that are excavated and compacted, drainage that moves water away from the house, and materials chosen for freeze-thaw winters. A patio or a chimney built right the first time is the cheapest one you will ever own."
+        },
+        {
+          "p": "<strong>We tell you the truth about your job.</strong> If a repair will hold, we say so. If it will not, we say that too — and we price the real fix instead of selling you a repair that was never going to last."
+        },
+        {
+          "p": "<strong>Most of our work comes from referrals.</strong> 95% of our estimates come from referrals — because the last customer told the next one."
+        },
+        {
+          "h2": "What our customers say"
+        },
+        {
+          "p": "We have 4 Google reviews at 4.3 stars (verified Dec 3, 2026). That is a small number, and we show it honestly — because the way to more reviews is to ask every happy customer, and that is what we are doing now."
+        },
+        {
+          "p": "On Facebook, Nick Vicaretti recommended Rock Works Masonry in 2013, and our recent posts draw comments like \"John and his guys did great work\" and \"The John's do amazing work.\""
+        },
+        {
+          "needs_john": "Customer list of the 15–20 happiest recent customers, to ask for Google reviews — John to supply. The review count above must be re-verified on live Google Maps at launch."
+        },
+        {},
+        {
+          "h2": "How it works"
+        },
+        {
+          "p": "The same four steps on every job, so you know what happens next."
+        },
+        {
+          "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free on-site visit</b>We come out, look at the job in person, and talk through what you want.</div><div class=\"step\"><span class=\"num\">2</span><b>Written estimate</b>You get the price in writing — what is included, and what is not.</div><div class=\"step\"><span class=\"num\">3</span><b>The build</b>John and his crew build it, with the base, drainage, and materials done right for Western New York winters.</div><div class=\"step\"><span class=\"num\">4</span><b>Final walkthrough</b>We walk the finished job with you before we call it done.</div></div>"
+        },
+        {
+          "h2": "Questions homeowners ask"
+        },
+        {
+          "faq": [
+            {
+              "q": "What does Rock Works Masonry do?",
+              "a": "<p>We are a masonry and hardscape contractor based in Springville, NY. Our main work is high-end outdoor living — flagstone patios, fire pits, outdoor kitchens, paver driveways, and stonework — plus chimney repair and rebuilds, stone veneer, fireplaces, ponds and waterfalls, and stone mailboxes.</p>"
+            },
+            {
+              "q": "How much does a job cost?",
+              "a": "<p>It depends on the size, the materials, and what the ground and the existing structure need. We do not publish price ranges until John sets his real numbers — the exact number comes from a free on-site visit and a written estimate.</p>"
+            },
+            {
+              "q": "How do I get an estimate?",
+              "a": "<p>Call (716) 984-6848 or send the free-estimate form. If you can, send a photo of the job — a photo of your chimney, patio, or yard is the fastest way to start.</p>"
+            },
+            {
+              "q": "Are you the company that won the Unilock award?",
+              "a": "<p>We were a finalist for Best Driveway in the Unilock Awards of Excellence 2026, from more than 220 entries — and one of our pool patios was featured in the Unilock 2026 Ontario Catalog of Dreams. We are a Unilock Authorized Contractor.</p>"
+            },
+            {
+              "q": "Do you warranty your work?",
+              "a": "<p>Warranty terms are set by John. [NEEDS JOHN: warranty length and terms.] Ask us when you call — we will give you the answer in plain words.</p>"
+            }
+          ]
+        },
+        {},
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/projects/catalog-pool-patio/",
+      "title": "Pool Patio in Unilock Catalog of Dreams | Rock Works Masonry",
+      "description": "Our pool patio was featured in the Unilock 2026 Ontario Catalog of Dreams, pages 12-13. Rock Works Masonry, Springville NY — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/facebook/catalog-pool-patio.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Projects",
+          "href": "/projects/"
+        },
+        {
+          "label": "Catalog of Dreams Pool Patio"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the Unilock Catalog of Dreams?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It is Unilock's annual catalog of featured contractor projects. Our pool patio appears on pages 12–13 of the 2026 Ontario edition."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where is this pool patio?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "[NEEDS JOHN: town and location of the catalog pool patio.]"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you build pool patios?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — paver pool decks, stone outdoor kitchens, steps, and retaining walls around pools. Call (716) 984-6848 for a free estimate."
+              }
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "Featured in the Unilock 2026 Ontario Catalog of Dreams"
+        },
+        {
+          "indent": 4,
+          "lead": "A manufacturer put our work in their catalog. Our pool patio — paver deck, stone outdoor kitchen and grill island — is featured on pages 12–13 of the Unilock 2026 Ontario Catalog of Dreams."
+        },
+        {
+          "indent": 4,
+          "html": "<div class=\"answer\"><p><strong>Short answer:</strong> Rock Works Masonry's pool patio, with a paver deck and a stone outdoor kitchen and grill island, was featured in the Unilock 2026 Ontario Catalog of Dreams, pages 12–13, announced on our Facebook Page on January 15, 2026.</p></div><figure><img src=\"/assets/facebook/catalog-pool-patio.jpg\" alt=\"Pool patio with paver deck and stone outdoor kitchen featured in the Unilock 2026 Ontario Catalog of Dreams, pages 12-13\" loading=\"lazy\" data-pending=\"1\"><figcaption>Pool patio with paver deck and stone outdoor kitchen featured in the Unilock 2026 Ontario Catalog of Dreams.</figcaption></figure>"
+        },
+        {
+          "h2": "About this project"
+        },
+        {
+          "p": "A pool patio has to do two jobs at once: it has to look good, and it has to stand up to water, bare feet, and Western New York winters. This one pairs a Unilock paver deck with a stone outdoor kitchen and grill island, steps, and landscaping."
+        },
+        {
+          "html": "<div class=\"needs-john\"><p><strong>NEEDS JOHN — not yet confirmed:</strong> Catalog pool patio town, scope, and completion date — John to confirm before this page is finished.</p></div><p>See our <a href=\"/outdoor-kitchens/\">outdoor kitchens</a> and <a href=\"/flagstone-patios/\">patios and hardscapes</a> pages, and the <a href=\"/projects/\">project gallery</a> for more work.</p>"
+        },
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/projects/hamburg-unilock-job/",
+      "title": "Hamburg Unilock Paver Project | Rock Works Masonry",
+      "description": "Unilock paver project in Hamburg, NY, installed and designed by Rock Works Masonry and featured by Unilock. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/facebook/hamburg-unilock-job.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Projects",
+          "href": "/projects/"
+        },
+        {
+          "label": "Hamburg Unilock Job"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Where is this project?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Hamburg, NY — a homeowner job for Tony Staub, featured by Unilock in February 2026."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What did Rock Works do on this job?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We installed and designed the Unilock paver project. [NEEDS JOHN: confirm the full scope and materials.]"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you do Unilock work in Hamburg?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — we are a Unilock Authorized Contractor and work across Hamburg and the Southtowns. Call (716) 984-6848 for a free estimate."
+              }
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "Hamburg Unilock Job — Featured by Unilock"
+        },
+        {
+          "indent": 4,
+          "lead": "A Hamburg homeowner job, featured by Unilock in February 2026. Unilock shared the project with our line: \"Rock Works installed and designed this project!\""
+        },
+        {
+          "indent": 4,
+          "html": "<div class=\"answer\"><p><strong>Short answer:</strong> Rock Works Masonry installed and designed this Unilock paver project for a homeowner in Hamburg, NY — Tony Staub. Unilock featured the job in February 2026, and shared it again on July 30, 2026.</p></div><figure><img src=\"/assets/facebook/hamburg-unilock-job.jpg\" alt=\"Unilock paver project installed and designed by Rock Works Masonry in Hamburg, NY\" loading=\"lazy\" data-pending=\"1\"><figcaption>Unilock paver project installed and designed by Rock Works Masonry in Hamburg, NY.</figcaption></figure>"
+        },
+        {
+          "h2": "About this project"
+        },
+        {
+          "p": "This is the Hamburg job that shows what we do best: a Unilock paver design, installed by our own crew, in a Southtowns backyard. It is also the job that taught us something — when Unilock featured it in February 2026, it brought us no new business, because we had no real Facebook or Instagram presence for anyone to find or tag. This new website, and the social work that goes with it, fixes that."
+        },
+        {
+          "html": "<div class=\"needs-john\"><p><strong>NEEDS JOHN — not yet confirmed:</strong> Hamburg Unilock job scope and materials — John to confirm. Also confirm the large pickleball project for Tony Staub in Hamburg, and whether drone footage exists for it.</p></div><p>See our <a href=\"/hamburg-ny/\">Hamburg page</a>, our <a href=\"/paver-driveways/\">paver driveways</a> page, and the <a href=\"/projects/\">project gallery</a>.</p>"
+        },
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/projects/",
+      "title": "Our Projects | Rock Works Masonry, Springville NY",
+      "description": "Recent masonry and hardscape projects by Rock Works Masonry — award-winning driveways, pool patios, outdoor kitchens, and patios. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/img/patio-fire-pit-woods-1.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Projects"
+        }
+      ],
+      "schema": [
+        "breadcrumbs"
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "Recent Projects"
+        },
+        {
+          "indent": 4,
+          "lead": "Named jobs, with town, scope, and date — not a wall of anonymous photos. Every project below is a real Rock Works Masonry job."
+        },
+        {
+          "indent": 4
+        },
+        {
+          "html": "<div class=\"cards\">"
+        },
+        {
+          "html": "<div class=\"card\"><img src=\"/assets/facebook/june-2026-home-makeover-1.jpg\" alt=\"Before-and-after gallery: home makeover with Wolf Creek stone by Rock Works Masonry\" loading=\"lazy\"><div class=\"card-body\"><h3><a href=\"/before-after/\">Before &amp; after gallery</a></h3><p>Drag-to-compare photos of real jobs: a concrete slab turned paver patio, and a Wolf Creek stone home makeover.</p><a class=\"more\" href=\"/before-after/\">See the transformations &rarr;</a></div></div>"
+        },
+        {
+          "html": "<div class=\"card\"><img src=\"/assets/facebook/award-driveway-aerial-1.jpg\" alt=\"Aerial view of the Unilock Awards of Excellence 2026 Best Driveway finalist driveway by Rock Works Masonry\" loading=\"lazy\" data-pending=\"1\"><div class=\"card-body\"><h3><a href=\"/projects/unilock-award-driveway/\">Unilock Awards finalist driveway</a></h3><p>Best Driveway finalist, Unilock Awards of Excellence 2026. [NEEDS JOHN: town, size, materials, date.]</p><a class=\"more\" href=\"/projects/unilock-award-driveway/\">See the project &rarr;</a></div></div>"
+        },
+        {
+          "html": "<div class=\"card\"><img src=\"/assets/facebook/catalog-pool-patio.jpg\" alt=\"Pool patio with paver deck and stone outdoor kitchen featured in the Unilock 2026 Ontario Catalog of Dreams\" loading=\"lazy\" data-pending=\"1\"><div class=\"card-body\"><h3><a href=\"/projects/catalog-pool-patio/\">Catalog of Dreams pool patio</a></h3><p>Pool patio with paver deck and stone outdoor kitchen, featured in the Unilock 2026 Ontario Catalog of Dreams, pages 12–13.</p><a class=\"more\" href=\"/projects/catalog-pool-patio/\">See the project &rarr;</a></div></div>"
+        },
+        {
+          "html": "<div class=\"card\"><img src=\"/assets/facebook/hamburg-unilock-job.jpg\" alt=\"Unilock paver project installed and designed by Rock Works Masonry in Hamburg, NY\" loading=\"lazy\" data-pending=\"1\"><div class=\"card-body\"><h3><a href=\"/projects/hamburg-unilock-job/\">Hamburg Unilock job</a></h3><p>Hamburg homeowner job for Tony Staub, featured by Unilock in February 2026.</p><a class=\"more\" href=\"/projects/hamburg-unilock-job/\">See the project &rarr;</a></div></div>"
+        },
+        {
+          "html": "<div class=\"card\"><img src=\"/assets/facebook/june-2026-home-makeover-1.jpg\" alt=\"Home makeover with Wolf Creek Country Ledge stone and Ascend board-and-batten siding by Rock Works Masonry, June 2026\" loading=\"lazy\" data-pending=\"1\"><div class=\"card-body\"><h3><a href=\"/projects/june-2026-home-makeover/\">June 2026 home makeover</a></h3><p>Wolf Creek Country Ledge stone with Ascend board-and-batten siding. [NEEDS JOHN: town, scope.]</p><a class=\"more\" href=\"/projects/june-2026-home-makeover/\">See the project &rarr;</a></div></div>"
+        },
+        {
+          "html": "<div class=\"card\"><img src=\"/assets/facebook/june-2026-patio-after.jpg\" alt=\"Backyard after: new paver patio with landscaping by Rock Works Masonry, June 2026\" loading=\"lazy\" data-pending=\"1\"><div class=\"card-body\"><h3><a href=\"/projects/june-2026-before-after-patio/\">June 2026 before-and-after patio</a></h3><p>Plain concrete slab to a new paver patio with landscaping. [NEEDS JOHN: town, scope.]</p><a class=\"more\" href=\"/projects/june-2026-before-after-patio/\">See the project &rarr;</a></div></div>"
+        },
+        {
+          "html": "</div>"
+        },
+        {},
+        {
+          "h2": "More of our work"
+        },
+        {
+          "p": "Real jobs, photographed as they were finished. Every photo below is a Rock Works Masonry job — no stock photos, no other contractor's work."
+        },
+        {
+          "html": "<div class=\"photo-grid\">"
+        },
+        {
+          "html": "<img src=\"/assets/img/flagstone-patio.jpg\" alt=\"Flagstone patio built by Rock Works Masonry\" loading=\"lazy\">"
+        },
+        {
+          "html": "<img src=\"/assets/img/flagstone-patio-walkway.jpg\" alt=\"Flagstone patio walkway\" loading=\"lazy\">"
+        },
+        {
+          "html": "<img src=\"/assets/img/flagstone-sidewalk.jpg\" alt=\"Flagstone sidewalk\" loading=\"lazy\">"
+        },
+        {
+          "html": "<img src=\"/assets/img/flagstone-sidewalk-2.jpg\" alt=\"Flagstone sidewalk built by Rock Works Masonry\" loading=\"lazy\">"
+        },
+        {
+          "html": "<img src=\"/assets/img/stone-fire-pit.jpg\" alt=\"Stone fire pit built by Rock Works Masonry\" loading=\"lazy\">"
+        },
+        {
+          "html": "<img src=\"/assets/img/round-fire-pit-stamped-concrete.jpg\" alt=\"Round stone fire pit on a stamped-concrete patio beside a home\" loading=\"lazy\">"
+        },
+        {
+          "html": "<img src=\"/assets/img/outdoor-kitchen-with-fridge.jpg\" alt=\"Outdoor kitchen with a built-in grill and fridge\" loading=\"lazy\">"
+        },
+        {
+          "html": "<img src=\"/assets/img/pool-raised-stone-spa.jpg\" alt=\"Backyard pool with a raised circular stone spa and stone coping\" loading=\"lazy\">"
+        },
+        {
+          "html": "<img src=\"/assets/img/flagstone-patio-with-landscape.jpg\" alt=\"Flagstone patio with landscaping\" loading=\"lazy\">"
+        },
+        {
+          "html": "<img src=\"/assets/img/stone-columns-in-front-of-house.jpg\" alt=\"Stone columns in front of a home\" loading=\"lazy\">"
+        },
+        {
+          "html": "</div>"
+        },
+        {
+          "needs_john": "Town, scope, and date for each launch project — John to confirm. Homeowner permission to show each job — John to confirm."
+        },
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/projects/june-2026-before-after-patio/",
+      "title": "Before & After Patio Transformation | Rock Works Masonry",
+      "description": "June 2026 backyard transformation by Rock Works Masonry — from a plain concrete slab to a new paver patio with landscaping. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/facebook/june-2026-patio-after.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Projects",
+          "href": "/projects/"
+        },
+        {
+          "label": "June 2026 Before-and-After Patio"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Where is this patio?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "[NEEDS JOHN: town of the June 2026 before-and-after patio.]"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What was done?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A plain concrete slab patio was replaced with a new paver patio and landscaping."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you replace my concrete patio?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — we replace concrete slabs with flagstone and paver patios, built on a proper base. Call (716) 984-6848 for a free estimate, and send a photo of your yard if you can."
+              }
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "June 2026 Backyard Transformation — Before & After"
+        },
+        {
+          "indent": 4,
+          "lead": "Before: a plain concrete slab patio, grass, and a wooden picket fence. After: a new paver patio with landscaped shrubs and trees. Same fence, same yard — a different backyard."
+        },
+        {
+          "indent": 4,
+          "html": "<div class=\"answer\"><p><strong>Short answer:</strong> In June 2026, Rock Works Masonry transformed a backyard from a plain concrete slab patio into a new paver patio with landscaping — the before-and-after pair that shows what a patio does to a yard.</p></div><figure><img src=\"/assets/facebook/june-2026-patio-before.jpg\" alt=\"Backyard before: plain concrete slab patio before Rock Works Masonry rebuilt it, June 2026\" loading=\"lazy\" data-pending=\"1\"><figcaption>Backyard before: plain concrete slab patio before Rock Works Masonry rebuilt it, June 2026.</figcaption></figure><figure><img src=\"/assets/facebook/june-2026-patio-after.jpg\" alt=\"Backyard after: new paver patio with landscaping by Rock Works Masonry, June 2026\" loading=\"lazy\" data-pending=\"1\"><figcaption>Backyard after: new paver patio with landscaping by Rock Works Masonry, June 2026.</figcaption></figure><div class=\"needs-john\"><p><strong>NEEDS JOHN — not yet confirmed:</strong> June 2026 before-and-after patio town and scope — John to confirm before this page is finished.</p></div><p>See our <a href=\"/flagstone-patios/\">flagstone patios and hardscapes</a> page and the <a href=\"/projects/\">project gallery</a> for more work.</p>"
+        },
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/projects/june-2026-home-makeover/",
+      "title": "Home Makeover with Wolf Creek Stone | Rock Works Masonry",
+      "description": "June 2026 home makeover by Rock Works Masonry — Wolf Creek Country Ledge stone and Ascend board-and-batten siding. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/facebook/june-2026-home-makeover-1.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Projects",
+          "href": "/projects/"
+        },
+        {
+          "label": "June 2026 Home Makeover"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Where is this home?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "[NEEDS JOHN: town of the June 2026 home makeover.]"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What stone was used?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Wolf Creek Country Ledge stone, with Ascend board-and-batten siding."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you do full home makeovers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — stone veneer facades and full-home stone, with walkways, steps, and landscaping to match. Call (716) 984-6848 for a free estimate."
+              }
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "June 2026 Home Makeover — Wolf Creek Stone"
+        },
+        {
+          "indent": 4,
+          "lead": "A full home makeover in June 2026: Wolf Creek Country Ledge stone with Ascend board-and-batten siding, a stone walkway and steps, and landscaping — the front of the house, transformed."
+        },
+        {
+          "indent": 4,
+          "html": "<div class=\"answer\"><p><strong>Short answer:</strong> In June 2026, Rock Works Masonry completed a home makeover using Wolf Creek Country Ledge stone with Ascend board-and-batten siding — a stone-faced garage and house front, a stone walkway and steps, a large boulder, and landscaping.</p></div><figure><img src=\"/assets/facebook/june-2026-home-makeover-1.jpg\" alt=\"Home makeover with Wolf Creek Country Ledge stone and Ascend board-and-batten siding by Rock Works Masonry, June 2026\" loading=\"lazy\" data-pending=\"1\"><figcaption>Home makeover with Wolf Creek Country Ledge stone and Ascend board-and-batten siding by Rock Works Masonry, June 2026.</figcaption></figure><div class=\"needs-john\"><p><strong>NEEDS JOHN — not yet confirmed:</strong> June 2026 home makeover town and scope — John to confirm before this page is finished.</p></div><p>See our <a href=\"/stone-veneer/\">stone veneer</a> page and the <a href=\"/projects/\">project gallery</a> for more work.</p>"
+        },
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/projects/unilock-award-driveway/",
+      "title": "Unilock Awards 2026 Best Driveway Finalist | Rock Works Masonry",
+      "description": "Unilock Awards of Excellence 2026 Best Driveway finalist by Rock Works Masonry — paver driveway with medallion and inlays. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/facebook/award-driveway-aerial-1.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Projects",
+          "href": "/projects/"
+        },
+        {
+          "label": "Unilock Awards Finalist Driveway"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the Unilock Awards of Excellence?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It is Unilock's annual awards program for contractors, judged across nine regional categories. Our driveway was a finalist for Best Driveway in 2026, from more than 220 entries."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where is this driveway?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "[NEEDS JOHN: town and location of the award driveway.]"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you build paver driveways?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — Unilock paver driveways with medallions, circular inlays, and stone retaining-wall edges. See our paver driveways page or call (716) 984-6848 for a free estimate."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does a paver driveway cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on size, paver, and pattern. We do not publish a range until John sets his real numbers. Call (716) 984-6848 for a free on-site visit and a written estimate."
+              }
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "Unilock Awards of Excellence 2026 — Best Driveway Finalist"
+        },
+        {
+          "indent": 4,
+          "lead": "Our driveway was selected as a finalist for Best Driveway in the Unilock Awards of Excellence 2026 — from more than 220 entries across nine regional award categories."
+        },
+        {
+          "indent": 4,
+          "html": "<div class=\"answer\"><p><strong>Short answer:</strong> Rock Works Masonry's paver driveway was named a finalist for Best Driveway in the Unilock Awards of Excellence 2026, announced November 16, 2026. The driveway pairs gray Unilock pavers with a circular maple-leaf medallion, curved inlays, and stone retaining walls.</p></div><figure><img src=\"/assets/facebook/award-driveway-aerial-1.jpg\" alt=\"Aerial view of the Unilock Awards of Excellence 2026 Best Driveway finalist driveway by Rock Works Masonry, with a circular maple-leaf medallion and curved paver inlays\" loading=\"lazy\" data-pending=\"1\"><figcaption>Aerial view of the award-finalist driveway — gray pavers, circular maple-leaf medallion, curved inlays, stone retaining walls.</figcaption></figure><figure><img src=\"/assets/facebook/award-plaque.jpg\" alt=\"Unilock Awards of Excellence 2026 Best Driveway Finalist plaque awarded to Rock Works Masonry\" loading=\"lazy\" data-pending=\"1\"><figcaption>Unilock Awards of Excellence 2026 Best Driveway Finalist plaque awarded to Rock Works Masonry.</figcaption></figure>"
+        },
+        {
+          "h2": "About this project"
+        },
+        {
+          "p": "The award post drew 62 reactions, 25 comments, and 5 shares on our Facebook Page — including \"Congratulations. Rock Works Masonary are true Artists and their craftsmanship and attention to detail...\" from a customer."
+        },
+        {
+          "p": "As a Unilock Authorized Contractor, we design and install Unilock paver driveways, patios, and outdoor living spaces across the Southtowns and the Ellicottville area."
+        },
+        {
+          "html": "<div class=\"needs-john\"><p><strong>NEEDS JOHN — not yet confirmed:</strong> Award driveway town, size, materials, and completion date — John to confirm before this page is finished.</p></div><p>See our <a href=\"/paver-driveways/\">paver driveways</a> page for how we build driveways, and the <a href=\"/projects/\">project gallery</a> for more work.</p>"
+        },
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/service-area/",
+      "title": "Service Area | Rock Works Masonry — Southtowns & Ellicottville",
+      "description": "Rock Works Masonry serves 21 towns in the Southtowns and Ellicottville area — Springville, Hamburg, Orchard Park, East Aurora, Ellicottville and more. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/img/patio-fire-pit-woods-1.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Service Area"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do you serve my town?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "If your town is on the list above, yes. If it is nearby and not listed, call (716) 984-6848 and ask — we will tell you honestly whether we can get to you."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I get an estimate?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Call (716) 984-6848 or send the free-estimate form. A photo of the job is the fastest way to start."
+              }
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "Where We Work: The Southtowns & the Ellicottville Area"
+        },
+        {
+          "indent": 4,
+          "lead": "21 towns, from Springville to Ellicottville — all south of Buffalo, all within reach of the shop."
+        },
+        {
+          "indent": 4
+        },
+        {
+          "p": "Rock Works Masonry is based in Springville, and our work is all around the Southtowns — patios, fire pits, outdoor kitchens, paver driveways, chimneys, and stonework for homeowners across 21 towns."
+        },
+        {
+          "html": "<p class=\"town-line\"><a href=\"/springville-ny/\">Springville</a> <span class=\"sep\">&middot;</span> <a href=\"/hamburg-ny/\">Hamburg</a> <span class=\"sep\">&middot;</span> <a href=\"/orchard-park-ny/\">Orchard Park</a> <span class=\"sep\">&middot;</span> <a href=\"/east-aurora-ny/\">East Aurora</a> <span class=\"sep\">&middot;</span> <a href=\"/colden-ny/\">Colden</a> <span class=\"sep\">&middot;</span> <a href=\"/boston-ny/\">Boston</a> <span class=\"sep\">&middot;</span> <a href=\"/eden-ny/\">Eden</a> <span class=\"sep\">&middot;</span> <a href=\"/concord-ny/\">Concord</a> <span class=\"sep\">&middot;</span> <a href=\"/holland-ny/\">Holland</a> <span class=\"sep\">&middot;</span> <a href=\"/sardinia-ny/\">Sardinia</a> <span class=\"sep\">&middot;</span> <a href=\"/ellicottville-ny/\">Ellicottville</a> <span class=\"sep\">&middot;</span> <a href=\"/franklinville-ny/\">Franklinville</a> <span class=\"sep\">&middot;</span> <a href=\"/machias-ny/\">Machias</a> <span class=\"sep\">&middot;</span> <a href=\"/delevan-ny/\">Delevan</a> <span class=\"sep\">&middot;</span> <a href=\"/yorkshire-ny/\">Yorkshire</a> <span class=\"sep\">&middot;</span> <a href=\"/great-valley-ny/\">Great Valley</a> <span class=\"sep\">&middot;</span> <a href=\"/little-valley-ny/\">Little Valley</a> <span class=\"sep\">&middot;</span> <a href=\"/salamanca-ny/\">Salamanca</a> <span class=\"sep\">&middot;</span> <a href=\"/cattaraugus-ny/\">Cattaraugus</a> <span class=\"sep\">&middot;</span> <a href=\"/ashford-ny/\">Ashford</a> <span class=\"sep\">&middot;</span> <a href=\"/arcade-ny/\">Arcade</a></p>"
+        },
+        {
+          "p": "Every town above has its own page, with the services we do there, what the local housing stock needs, and answers to the questions homeowners in that town ask."
+        },
+        {
+          "needs_john": "Streets, neighborhoods, and specific jobs done in each town — John to confirm, so each town page names real streets and real jobs instead of staying general."
+        },
+        {
+          "needs_john": "Confirm the full town list with John — Hamburg, Orchard Park, East Aurora, Springville, Ellicottville and the 16 other towns above are the launch list."
+        },
+        {
+          "h2": "Questions homeowners ask"
+        },
+        {
+          "faq": [
+            {
+              "q": "Do you serve my town?",
+              "a": "<p>If your town is on the list above, yes. If it is nearby and not listed, call (716) 984-6848 and ask — we will tell you honestly whether we can get to you.</p>"
+            },
+            {
+              "q": "How do I get an estimate?",
+              "a": "<p>Call (716) 984-6848 or send the free-estimate form. A photo of the job is the fastest way to start.</p>"
+            }
+          ]
+        },
+        {},
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    },
+    {
+      "path": "/services/",
+      "title": "Our Services | Rock Works Masonry, Springville NY",
+      "description": "Masonry and hardscape services in Springville and the Southtowns — patios, fire pits, outdoor kitchens, driveways, chimneys, veneer. Free estimates — (716) 984-6848.",
+      "og_type": "website",
+      "og_image": "https://www.rockworksmasonry.com/assets/img/stone-steps-house-entry.jpg",
+      "dateModified": "2026-12-09",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Services"
+        }
+      ],
+      "schema": [
+        "breadcrumbs",
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do I get an estimate?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Call (716) 984-6848 or send the free-estimate form. A photo of the job — your chimney, patio, or yard — is the fastest way to start."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where do you work?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Springville, Hamburg, Orchard Park, East Aurora, Ellicottville, and 16 more towns across the Southtowns. See the full list on our <a href=\"/service-area/\">service area</a> page."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does a job cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on the size, the materials, and what the ground and the existing structure need. We do not publish price ranges until John sets his real numbers — the exact number comes from a free on-site visit."
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "HowTo",
+          "name": "How getting masonry work done with Rock Works Masonry works",
+          "step": [
+            {
+              "@type": "HowToStep",
+              "position": 1,
+              "name": "Free on-site visit",
+              "text": "We come out, look at the job in person, and talk through what you want."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 2,
+              "name": "Written estimate",
+              "text": "You get the price in writing — what is included, and what is not."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 3,
+              "name": "The build",
+              "text": "John and his crew build it, with the base, drainage, and materials done right for Western New York winters."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 4,
+              "name": "Final walkthrough",
+              "text": "We walk the finished job with you before we call it done."
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "indent": 4,
+          "h1": "Masonry & Hardscape Services in the Southtowns"
+        },
+        {
+          "indent": 4,
+          "lead": "High-end outdoor living leads what we do — patios, fire pits, outdoor kitchens, and paver driveways — with chimney work, stone veneer, fireplaces, and restoration alongside it. Every service page below tells you what the job involves, what can go wrong, and what it takes to do it right."
+        },
+        {
+          "indent": 4,
+          "html": "<div class=\"cards\"><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/flagstone-patios/\">Flagstone Patios & Hardscapes</a></h3><p>Flagstone patios, walkways, and full backyard hardscape.</p><a class=\"more\" href=\"/flagstone-patios/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/fire-pits/\">Fire Pits & Fire Boulders</a></h3><p>Custom stone fire pits and natural fire boulders.</p><a class=\"more\" href=\"/fire-pits/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/outdoor-kitchens/\">Outdoor Kitchens & Pizza Ovens</a></h3><p>Built-in grills, countertops, bars, and pizza ovens.</p><a class=\"more\" href=\"/outdoor-kitchens/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/paver-driveways/\">Paver Driveways</a></h3><p>Unilock paver driveways with medallions and inlays.</p><a class=\"more\" href=\"/paver-driveways/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/stone-veneer/\">Stone Veneer & Cultured Stone</a></h3><p>Veneer facades and cultured stone, styled for your home.</p><a class=\"more\" href=\"/stone-veneer/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/ponds-waterfalls/\">Ponds & Waterfalls</a></h3><p>Ponds, waterfalls, and pondless waterfalls.</p><a class=\"more\" href=\"/ponds-waterfalls/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/fireplaces/\">Fireplaces</a></h3><p>Indoor and outdoor fireplaces, refacing, and stone surrounds.</p><a class=\"more\" href=\"/fireplaces/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/stone-mailboxes-columns/\">Stone Mailboxes & Columns</a></h3><p>Custom stone mailboxes and entry columns built for WNY winters.</p><a class=\"more\" href=\"/stone-mailboxes-columns/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/restoration/\">Masonry Restoration</a></h3><p>Repairing older brick and stone so it lasts another generation.</p><a class=\"more\" href=\"/restoration/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/new-construction/\">New Construction Masonry</a></h3><p>Brick, block, and stone for new homes and additions.</p><a class=\"more\" href=\"/new-construction/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/chimney-repair/\">Chimney Repair</a></h3><p>Tuckpointing, crowns, caps, flashing, liners, and leak diagnosis.</p><a class=\"more\" href=\"/chimney-repair/\">Learn more &rarr;</a></div></div><div class=\"card\"><div class=\"card-body\"><h3><a href=\"/new-chimneys/\">New Chimneys & Rebuilds</a></h3><p>Full and partial chimney rebuilds and brand-new chimneys.</p><a class=\"more\" href=\"/new-chimneys/\">Learn more &rarr;</a></div></div></div><div class=\"needs-john\"><p><strong>NEEDS JOHN — not yet confirmed:</strong> Real price ranges per service — John to supply before any service page is finished.</p></div>"
+        },
+        {
+          "h2": "How it works"
+        },
+        {
+          "p": "The same four steps on every job, so you know what happens next."
+        },
+        {
+          "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free on-site visit</b>We come out, look at the job in person, and talk through what you want.</div><div class=\"step\"><span class=\"num\">2</span><b>Written estimate</b>You get the price in writing — what is included, and what is not.</div><div class=\"step\"><span class=\"num\">3</span><b>The build</b>John and his crew build it, with the base, drainage, and materials done right for Western New York winters.</div><div class=\"step\"><span class=\"num\">4</span><b>Final walkthrough</b>We walk the finished job with you before we call it done.</div></div>"
+        },
+        {
+          "indent": 4
+        },
+        {}
+      ]
+    }
+  ]
+}

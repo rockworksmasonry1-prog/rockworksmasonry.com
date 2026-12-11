@@ -335,3 +335,20 @@ first, or a re-run will undo the redesign.
   crawlers allowed (decision in project-manifest.json); `/admin` disallowed.
 - **Core Web Vitals targets:** LCP < 2.5 s, INP < 200 ms, CLS < 0.1 (INP
   replaced FID in 2024).
+
+## Dec 10, 2026 — summit-build upgrade, Phase 2 (build-time rendering, no visible change)
+
+- The 57 hand-generated HTML pages were converted into `content/*.json` +
+  `schema/*.json`, and `build.js` (Node, no dependencies) renders them back into
+  `dist/`. The old `build.py` on Roxy's machine is retired: edit the JSON instead.
+- Proof of no change: before committing, every generated page was compared with the
+  previous HTML. All 57 were byte-identical except three invisible additions:
+  `twitter:title/description/image` tags, a Search Console placeholder comment, and
+  the "Before & After" header link now in the raw HTML (main.js already added it in
+  the same place, and skips it when it's present).
+- `sitemap.xml` is generated with `lastmod` from each page's `dateModified`.
+- Deliberate deviation from the skill: templates are filled by exact string
+  replacement instead of linkedom/node-html-parser, because an HTML parser
+  re-serializes markup and would change bytes. The skill's `data-content` slot rule
+  and "fail the build on an empty slot" rule are kept.
+- Cloudflare Pages settings: build command `npm run build`, output folder `dist`.

@@ -1,0 +1,11 @@
+{
+  "name": "rockworksmasonry",
+  "private": true,
+  "description": "Rock Works Masonry website: build.js renders content/*.json into static HTML in dist/",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

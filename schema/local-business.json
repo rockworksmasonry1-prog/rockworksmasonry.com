@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  "@id": "https://www.rockworksmasonry.com/#business",
+  "name": "Rock Works Masonry Inc",
+  "alternateName": "Rock Works Masonry",
+  "description": "Rock Works Masonry Inc is a masonry and hardscape contractor based in Springville, NY. Services include chimney repair and rebuilds, stone veneer, fireplaces, flagstone patios, fire pits, outdoor kitchens, paver driveways, ponds and waterfalls, and stone mailboxes.",
+  "url": "https://www.rockworksmasonry.com/",
+  "telephone": "+17169846848",
+  "email": "rockworksmasonry@yahoo.com",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Springville",
+    "addressRegion": "NY",
+    "postalCode": "14141",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 42.5084,
+    "longitude": -78.6673
+  },
+  "logo": "https://www.rockworksmasonry.com/assets/logo.webp",
+  "image": "https://www.rockworksmasonry.com/assets/facebook/award-driveway-aerial-1.jpg",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Springville"
+    },
+    {
+      "@type": "City",
+      "name": "Hamburg"
+    },
+    {
+      "@type": "City",
+      "name": "Orchard Park"
+    },
+    {
+      "@type": "City",
+      "name": "East Aurora"
+    },
+    {
+      "@type": "City",
+      "name": "Colden"
+    },
+    {
+      "@type": "City",
+      "name": "Boston"
+    },
+    {
+      "@type": "City",
+      "name": "Eden"
+    },
+    {
+      "@type": "City",
+      "name": "Concord"
+    },
+    {
+      "@type": "City",
+      "name": "Holland"
+    },
+    {
+      "@type": "City",
+      "name": "Sardinia"
+    },
+    {
+      "@type": "City",
+      "name": "Ellicottville"
+    },
+    {
+      "@type": "City",
+      "name": "Franklinville"
+    },
+    {
+      "@type": "City",
+      "name": "Machias"
+    },
+    {
+      "@type": "City",
+      "name": "Delevan"
+    },
+    {
+      "@type": "City",
+      "name": "Yorkshire"
+    },
+    {
+      "@type": "City",
+      "name": "Great Valley"
+    },
+    {
+      "@type": "City",
+      "name": "Little Valley"
+    },
+    {
+      "@type": "City",
+      "name": "Salamanca"
+    },
+    {
+      "@type": "City",
+      "name": "Cattaraugus"
+    },
+    {
+      "@type": "City",
+      "name": "Ashford"
+    },
+    {
+      "@type": "City",
+      "name": "Arcade"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/rockworksmasonry"
+  ]
+}
