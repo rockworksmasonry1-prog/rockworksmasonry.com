@@ -2,27 +2,96 @@
   "main": [
     {
       "label": "Services",
-      "href": "/services/"
+      "href": "/services/",
+      "groups": [
+        {
+          "label": "Outdoor Living",
+          "links": [
+            {
+              "label": "Flagstone Patios & Hardscapes",
+              "href": "/flagstone-patios/",
+              "img": "/assets/img/flagstone-patio-with-fire-pit.jpg"
+            },
+            {
+              "label": "Fire Pits & Fire Boulders",
+              "href": "/fire-pits/",
+              "img": "/assets/facebook/fire-boulders-flames.jpg"
+            },
+            {
+              "label": "Outdoor Kitchens & Pizza Ovens",
+              "href": "/outdoor-kitchens/",
+              "img": "/assets/img/outdoor-kitchen-grill-island-umbrella.jpg"
+            },
+            {
+              "label": "Paver Driveways",
+              "href": "/paver-driveways/",
+              "img": "/assets/facebook/award-driveway-aerial-2.jpg"
+            },
+            {
+              "label": "Ponds & Waterfalls",
+              "href": "/ponds-waterfalls/",
+              "img": "/assets/img/pondless-waterfall.jpg"
+            }
+          ]
+        },
+        {
+          "label": "Chimneys & Fireplaces",
+          "links": [
+            {
+              "label": "Chimney Repair",
+              "href": "/chimney-repair/",
+              "img": "/assets/img/chimney.jpg"
+            },
+            {
+              "label": "New Chimneys & Rebuilds",
+              "href": "/new-chimneys/",
+              "img": "/assets/facebook/chimney-under-construction.jpg"
+            },
+            {
+              "label": "Fireplaces",
+              "href": "/fireplaces/",
+              "img": "/assets/facebook/interior-stone-fireplace.jpg"
+            }
+          ]
+        },
+        {
+          "label": "Stone & Restoration",
+          "links": [
+            {
+              "label": "Stone Veneer & Cultured Stone",
+              "href": "/stone-veneer/",
+              "img": "/assets/facebook/river-rock-veneer-home.jpg"
+            },
+            {
+              "label": "Stone Mailboxes & Columns",
+              "href": "/stone-mailboxes-columns/",
+              "img": "/assets/img/stone-mailbox.jpg"
+            },
+            {
+              "label": "Masonry Restoration",
+              "href": "/restoration/",
+              "img": "/assets/img/stone-steps-house-entry.jpg"
+            },
+            {
+              "label": "New Construction Masonry",
+              "href": "/new-construction/",
+              "img": "/assets/img/stone-columns-in-front-of-house.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Our Work",
+      "href": "/projects/"
     },
     {
       "label": "Service Area",
       "href": "/service-area/"
     },
     {
-      "label": "Projects",
-      "href": "/projects/"
-    },
-    {
-      "label": "Before &amp; After",
-      "href": "/before-after/"
-    },
-    {
       "label": "About",
       "href": "/about/"
-    },
-    {
-      "label": "Guides",
-      "href": "/blog/"
     },
     {
       "label": "Contact",
@@ -33,6 +102,22 @@
     {
       "label": "Services",
       "href": "/services/"
+    },
+    {
+      "label": "Our Work",
+      "href": "/projects/"
+    },
+    {
+      "label": "Before &amp; After",
+      "href": "/before-after/"
+    },
+    {
+      "label": "Service Area",
+      "href": "/service-area/"
+    },
+    {
+      "label": "Guides",
+      "href": "/blog/"
     },
     {
       "label": "About",
