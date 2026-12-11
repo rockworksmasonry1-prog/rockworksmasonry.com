@@ -639,3 +639,14 @@ background:rgba(16,14,12,.35);-webkit-backdrop-filter:blur(6px);backdrop-filter:
 .photo-strip figure{margin:0}
 .photo-strip img{width:100%;height:280px;object-fit:cover;border-radius:4px}
 .photo-strip figcaption{font-size:.86rem;color:var(--muted);margin-top:10px;padding-left:12px;border-left:2px solid var(--red)}
+
+/* Featured work: plain grid, no sideways scroll (Dec 11 2026) */
+.band--showcase .showcase-viewport{overflow:visible!important;margin:0!important;padding:0!important;scroll-snap-type:none!important}
+.band--showcase .cards{display:grid!important;grid-template-columns:repeat(3,1fr);width:auto!important;gap:clamp(18px,2vw,28px)}
+.band--showcase .card{width:auto!important}
+.band--showcase .card img,.band--showcase .photo-pending{height:clamp(220px,22vw,340px)!important}
+.band--showcase .card-body{grid-template-columns:1fr!important}
+.band--showcase .card-body h3{font-size:clamp(1.3rem,1.7vw,1.7rem)}
+.band--showcase .card-body a.more{grid-column:1!important;grid-row:auto!important;justify-self:start;margin-top:10px}
+.showcase-progress{display:none!important}
+@media (max-width:860px){.band--showcase .cards{grid-template-columns:1fr}.band--showcase .card img,.band--showcase .photo-pending{height:62vw!important}}
