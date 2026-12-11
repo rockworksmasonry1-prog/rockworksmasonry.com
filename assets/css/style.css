@@ -656,3 +656,12 @@ background:rgba(16,14,12,.35);-webkit-backdrop-filter:blur(6px);backdrop-filter:
 .footer-social a{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line-dark,rgba(255,255,255,.18));color:var(--on-dark,#f3efe7);transition:background .25s,color .25s,border-color .25s}
 .footer-social a:hover,.footer-social a:focus-visible{background:var(--red-hot,#c8102e);border-color:var(--red-hot,#c8102e);color:#fff}
 .footer-social svg{width:18px;height:18px}
+
+/* footer logo: see-through, matches header (Dec 11 2026) */
+.footer-logo{background:none!important;padding:0!important;border-radius:0;box-shadow:none;margin:0;align-self:start}
+.footer-logo .brand-mark{height:72px}
+.footer-logo .brand-word strong{font-size:1.35rem}
+.footer-logo .brand-word{display:block!important}
+.footer-logo .brand-word strong{color:#fff}
+.footer-logo{display:flex!important;align-items:center;gap:16px;text-decoration:none}
+.footer-logo img.brand-mark{width:auto!important;height:72px}
