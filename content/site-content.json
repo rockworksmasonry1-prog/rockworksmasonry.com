@@ -2630,6 +2630,86 @@
                 "@type": "Answer",
                 "text": "Call (716) 984-6848 or send the free-estimate form. A photo of the job is the fastest way to start."
               }
+            },
+            {
+              "@type": "Question",
+              "name": "Is the estimate free if I live outside Springville?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Estimates are free in every town we serve. Springville jobs are closest to the shop, so towns farther out can take a little longer to schedule — call early and send a photo if you can."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you work outside Erie County?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Along with the Southtowns of Erie County, we work in northern Cattaraugus County — Ellicottville, Great Valley, Salamanca, Little Valley, Franklinville, and the towns around them — plus Arcade in Wyoming County."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who issues building permits in my town?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Each town and village has its own building department, and they enforce the New York State Uniform Code. If you live inside a village, such as East Aurora, Hamburg, Orchard Park, Springville, or Ellicottville, the village office handles it. Outside a village, it is the town. We check with the right office before we start."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need a permit for a patio, wall, or fire pit?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Usually not for a patio, walkway, or wood fire pit on your own property. Retaining walls over about 4 feet, work in a drainage easement, and anything that changes how water leaves your lot can need one. New York State Fire Code asks that open fires be at least 25 feet from structures. Rules vary by town and village, so we confirm before any work starts."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do Southtowns winters change how you build?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Lake-effect snow, deep frost, and freeze-thaw cycles are hard on masonry. That is why we put the money into what you do not see — a properly excavated and compacted base, drainage that moves water away, and footings below the frost line. A patio laid on dirt or thin sand is the most common failure we fix."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is the ground different from town to town?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It can be. Heavy clay holds water and heaves, hillside lots in the hill towns need walls and drainage planned together, and older village homes often have settled ground and old brick. We look at your soil, slope, and drainage on the site visit and build for what is actually there."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How far ahead should I call?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For spring or summer work, call in late winter or early spring. Those seasons book up first, and calling early gives you the best choice of dates and time to plan the job properly. Chimney repairs are easier to schedule in late summer and fall, before heating season."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you work in winter?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Some work, yes. Small chimney repairs can be done on dry days above freezing, and masonry can be laid in cold weather with heated enclosures and the right mortar. When it is too cold for mortar to cure properly, we say so and schedule for spring instead."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I see work you have done near me?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Our Work and Before & After pages show recent jobs, and each town page covers the work we do there. Ask when you call and we will tell you about jobs near you."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you warranty your work?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty."
+              }
             }
           ]
         }
@@ -2667,6 +2747,46 @@
             {
               "q": "How do I get an estimate?",
               "a": "<p>Call (716) 984-6848 or send the free-estimate form. A photo of the job is the fastest way to start.</p>"
+            },
+            {
+              "q": "Is the estimate free if I live outside Springville?",
+              "a": "<p>Yes. Estimates are free in every town we serve. Springville jobs are closest to the shop, so towns farther out can take a little longer to schedule — call early and send a photo if you can.</p>"
+            },
+            {
+              "q": "Do you work outside Erie County?",
+              "a": "<p>Yes. Along with the Southtowns of Erie County, we work in northern Cattaraugus County — Ellicottville, Great Valley, Salamanca, Little Valley, Franklinville, and the towns around them — plus Arcade in Wyoming County.</p>"
+            },
+            {
+              "q": "Who issues building permits in my town?",
+              "a": "<p>Each town and village has its own building department, and they enforce the New York State Uniform Code. If you live inside a village, such as East Aurora, Hamburg, Orchard Park, Springville, or Ellicottville, the village office handles it. Outside a village, it is the town. We check with the right office before we start.</p>"
+            },
+            {
+              "q": "Do I need a permit for a patio, wall, or fire pit?",
+              "a": "<p>Usually not for a patio, walkway, or wood fire pit on your own property. Retaining walls over about 4 feet, work in a drainage easement, and anything that changes how water leaves your lot can need one. New York State Fire Code asks that open fires be at least 25 feet from structures. Rules vary by town and village, so we confirm before any work starts.</p>"
+            },
+            {
+              "q": "Do Southtowns winters change how you build?",
+              "a": "<p>Yes. Lake-effect snow, deep frost, and freeze-thaw cycles are hard on masonry. That is why we put the money into what you do not see — a properly excavated and compacted base, drainage that moves water away, and footings below the frost line. A patio laid on dirt or thin sand is the most common failure we fix.</p>"
+            },
+            {
+              "q": "Is the ground different from town to town?",
+              "a": "<p>It can be. Heavy clay holds water and heaves, hillside lots in the hill towns need walls and drainage planned together, and older village homes often have settled ground and old brick. We look at your soil, slope, and drainage on the site visit and build for what is actually there.</p>"
+            },
+            {
+              "q": "How far ahead should I call?",
+              "a": "<p>For spring or summer work, call in late winter or early spring. Those seasons book up first, and calling early gives you the best choice of dates and time to plan the job properly. Chimney repairs are easier to schedule in late summer and fall, before heating season.</p>"
+            },
+            {
+              "q": "Do you work in winter?",
+              "a": "<p>Some work, yes. Small chimney repairs can be done on dry days above freezing, and masonry can be laid in cold weather with heated enclosures and the right mortar. When it is too cold for mortar to cure properly, we say so and schedule for spring instead.</p>"
+            },
+            {
+              "q": "Can I see work you have done near me?",
+              "a": "<p>Yes. Our Work and Before &amp; After pages show recent jobs, and each town page covers the work we do there. Ask when you call and we will tell you about jobs near you.</p>"
+            },
+            {
+              "q": "Do you warranty your work?",
+              "a": "<p>Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty.</p>"
             }
           ]
         },
