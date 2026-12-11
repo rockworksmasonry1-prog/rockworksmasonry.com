@@ -670,3 +670,17 @@ background:rgba(16,14,12,.35);-webkit-backdrop-filter:blur(6px);backdrop-filter:
 .copyright{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
 .site-credit{color:#8A8278;text-decoration:none;font-size:.8rem;letter-spacing:.04em}
 .site-credit:hover,.site-credit:focus-visible{color:#fff}
+
+/* contact card (Dec 11 2026) */
+.contact-card{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:28px 0 36px}
+.cc-row{display:flex;align-items:flex-start;gap:14px;padding:18px 20px;background:#fff;border:1px solid var(--line,rgba(0,0,0,.08));border-radius:var(--radius,6px);text-decoration:none;color:var(--ink);transition:border-color .25s,box-shadow .25s,transform .25s}
+.cc-row:hover,.cc-row:focus-visible{border-color:var(--red,#a6192e);box-shadow:0 14px 30px -18px rgba(16,14,12,.35);transform:translateY(-2px)}
+.cc-icon{flex:0 0 40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--char,#151311);color:#fff;transition:background .25s}
+.cc-row:hover .cc-icon{background:var(--red,#a6192e)}
+.cc-icon svg{width:18px;height:18px}
+.cc-text{display:flex;flex-direction:column;min-width:0}
+.cc-label{font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted,#7a7268)}
+.cc-value{font-weight:600;font-size:1rem;margin-top:3px;overflow-wrap:anywhere}
+.cc-sub{font-size:.82rem;color:var(--muted,#7a7268);margin-top:4px;line-height:1.35}
+@media (max-width:640px){.contact-card{grid-template-columns:1fr}}
+@media (max-width:640px){.cc-row{padding:16px}.cc-value{font-size:.92rem}.cc-icon{flex-basis:36px;height:36px}}
