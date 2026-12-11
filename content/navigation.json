@@ -116,6 +116,10 @@
       "href": "/service-area/"
     },
     {
+      "label": "Cost Estimator",
+      "href": "/cost-estimator/"
+    },
+    {
       "label": "Guides",
       "href": "/blog/"
     },
