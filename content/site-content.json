@@ -6,6 +6,7 @@
     "phone_tel": "+17169846848",
     "email": "rockworksmasonry@yahoo.com",
     "facebook": "https://www.facebook.com/rockworksmasonry",
+    "google_reviews": "https://www.google.com/search?kgmid=/g/11h0p_trw&q=Rock+Works+Masonry+Inc",
     "footer_line": "Masonry &amp; hardscape contractor based in Springville, NY.",
     "copyright": "&copy; 2026 Rock Works Masonry Inc. All rights reserved.",
     "cta": {
@@ -1908,7 +1909,10 @@
           "html": "<strong>Email:</strong> <a href=\"mailto:rockworksmasonry@yahoo.com\">rockworksmasonry@yahoo.com</a><br>"
         },
         {
-          "html": "<strong>Facebook:</strong> <a href=\"https://www.facebook.com/rockworksmasonry\">Rock Works Masonry, Inc.</a></p>"
+          "html": "<strong>Facebook:</strong> <a href=\"https://www.facebook.com/rockworksmasonry\" target=\"_blank\" rel=\"noopener\">Rock Works Masonry, Inc.</a><br>"
+        },
+        {
+          "html": "<strong>Google:</strong> <a href=\"https://www.google.com/search?kgmid=/g/11h0p_trw&q=Rock+Works+Masonry+Inc\" target=\"_blank\" rel=\"noopener\">Read our Google reviews</a> — and if we have worked for you, we would be grateful for a review there.</p>"
         },
         {
           "html": "<form class=\"est\" id=\"estimate-form\">"
