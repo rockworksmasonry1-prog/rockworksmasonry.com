@@ -123,14 +123,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How much does a flagstone patio cost in Western NY?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Most flagstone and paver patios in Western New York run about $20 to $40 per square foot installed, with the base included. A typical 12-by-16-foot patio lands around $4,000 to $8,000; seating walls, steps, a fire pit, lighting, or a sloped yard add to that. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Will my patio heave in winter?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -147,26 +139,10 @@
           },
           {
             "@type": "Question",
-            "name": "How long does a patio take to build?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Most patios take 3 to 7 working days on site. A large patio with walls, steps, or lighting can take 2 to 3 weeks. We give you a real schedule in writing before we start."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Do I need a permit for a patio?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "In most Southtowns towns a patio on your own property does not need a building permit. Retaining walls over about 4 feet, work in a drainage easement, and anything that changes how water leaves your lot can. We check with your town before we start."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you warranty patio work?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty."
             }
           },
           {
@@ -267,19 +243,28 @@
         "html": "<ul class=\"checklist\"><li>A backyard nobody uses — no place to sit, no place to eat outside, no reason to go out there.</li><li>A concrete slab that is cracked, heaved, or stained, and looks worse every year.</li><li>Grass that turns to mud every time it rains, right where you want to sit.</li><li>A deck that is rotting, or a patio that was never built in the first place.</li><li>A slope or an awkward yard that needs steps, walls, or terracing to be usable at all.</li></ul>"
       },
       {
-        "h2": "Why cheap work fails in Western New York"
+        "h2": "Why patios heave in Western New York"
       },
       {
         "html": "<p>A patio in Western New York lives or dies on what is underneath it. Stone laid on dirt, or on a thin layer of sand over clay, heaves in the first winter — the ground freezes, expands, and lifts the stone, and every spring the patio is a little more uneven than the fall before.</p><p>The cheap bid skips the base: no excavation to the right depth, no compacted stone, no edge restraint, and no drainage. It looks finished on day one. By the second spring, the stones rock underfoot and the joints are full of weeds.</p><p>Water is the other killer. A patio that holds water against the house, or that drains toward the foundation instead of away from it, causes problems far beyond the patio. Grading and drainage are part of the patio, not an extra.</p>"
       },
       {
-        "h2": "How Rock Works builds it"
+        "h2": "How we build a patio that stays level"
       },
       {
-        "html": "<p>We design with you — the size, the shape, the stone, and how the patio connects to the house, the yard, and anything else going in: a fire pit, an outdoor kitchen, steps, or a seating wall. A patio that is designed as part of the yard works better than a patio dropped into it.</p><p>The base is excavated to the right depth, filled with compacted stone, and graded so water runs away from the house. The flagstone is laid tight, level, and jointed properly, with edge restraint so the patio does not spread over time.</p><p>Walkways and sidewalks get the same treatment — a natural look from the door to the driveway, built on the same kind of base, so they stay level instead of heaving every winter.</p><p>Along with flagstone patios, we also build flagstone walkways and sidewalks, paver patios, block walls and foundations, and the seating walls and steps that tie a hardscape together.</p>"
+        "html": "<p>We design with you — the size, the shape, the stone, and how the patio connects to the house, the yard, and anything else going in: <a href=\"/fire-pits/\">a fire pit</a>, <a href=\"/outdoor-kitchens/\">an outdoor kitchen</a>, steps, or a seating wall. A patio that is designed as part of the yard works better than a patio dropped into it.</p><p>The base is excavated to the right depth, filled with compacted stone, and graded so water runs away from the house. The flagstone is laid tight, level, and jointed properly, with edge restraint so the patio does not spread over time.</p><p>Walkways and sidewalks get the same treatment — a natural look from the door to the driveway, built on the same kind of base, so they stay level instead of heaving every winter.</p><p>Along with flagstone patios, we also build flagstone walkways and sidewalks, <a href=\"/paver-driveways/\">paver patios</a>, block walls and foundations, and the seating walls and steps that tie a hardscape together.</p>"
       },
       {
-        "h2": "What it costs"
+        "h2": "Flagstone, pavers, or both?"
+      },
+      {
+        "p": "The stone on top is the part you choose. The base underneath is the same on every one of them."
+      },
+      {
+        "html": "<div class=\"opt-grid\"><div class=\"opt\"><p class=\"opt-tag\">Natural look</p><h3>Dry-laid flagstone</h3><p>Irregular natural stone fitted on a compacted base. You can use it the day we finish, and one stone can be lifted and reset without touching the rest.</p></div><div class=\"opt\"><p class=\"opt-tag\">Clean, solid joints</p><h3>Mortared flagstone</h3><p>Flagstone set in mortar for a smooth, tidy surface with no weeds in the joints. It needs a few days to cure before furniture goes on.</p></div><div class=\"opt\"><p class=\"opt-tag\">Uniform pattern</p><h3>Pavers</h3><p>Unilock concrete pavers in the pattern and color you pick. Even, easy to shovel, and a single damaged paver can be swapped out.</p></div><div class=\"opt\"><p class=\"opt-tag\">Ties the yard together</p><h3>Walls, steps & walkways</h3><p>Seating walls, steps down a slope, and flagstone walkways from the driveway to the door, built on the same kind of base as the patio.</p></div></div>"
+      },
+      {
+        "h2": "What a patio costs in the Southtowns"
       },
       {
         "p": "Most flagstone and paver patios in Western New York run about $20 to $40 per square foot installed, with the base included. A typical 12-by-16-foot patio lands around $4,000 to $8,000; seating walls, steps, a fire pit, lighting, or a sloped yard add to that. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
@@ -296,48 +281,34 @@
         ]
       },
       {
-        "p": "The exact number comes from a free on-site visit — call <a href=\"tel:+17169846848\">(716) 984-6848</a> and we will come look at it in person."
+        "html": "<p class=\"cost-cta\"><a class=\"btn\" href=\"/cost-estimator/?project=patio\">Estimate your patio</a><a class=\"cost-call\" href=\"tel:+17169846848\">or call (716) 984-6848</a></p>"
       },
       {
-        "h2": "How long it takes"
+        "h2": "How long a patio takes"
       },
       {
         "p": "Most patios take 3 to 7 working days on site. A large patio with walls, steps, or lighting can take 2 to 3 weeks. Spring and summer book up first, so the earlier you call, the better your choice of dates."
       },
       {
-        "h2": "Recent work"
+        "h2": "From first visit to finished patio"
+      },
+      {
+        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free visit and measure</b>We walk the yard, check the slope and where water goes, and talk through how you want to use the space.</div><div class=\"step\"><span class=\"num\">2</span><b>Design and written estimate</b>Size, shape, stone, and any walls, steps, or fire pit, with the price, scope, and our workmanship warranty in writing.</div><div class=\"step\"><span class=\"num\">3</span><b>Dig, base, and stone</b>We excavate, build and compact the base graded away from the house, lay and joint the stone, and set the edge restraint.</div><div class=\"step\"><span class=\"num\">4</span><b>Walkthrough and winter care</b>We walk the finished patio with you and go over snow and ice care, so it looks the same in five years.</div></div>"
+      },
+      {
+        "h2": "Patios and walkways we have built"
       },
       {
         "html": "<p>See the patio above, and more of our flagstone work in the <a href=\"/projects/\">project gallery</a> — including a June 2026 backyard transformation from a plain concrete slab to a new paver patio.</p><figure><img src=\"/assets/img/flagstone-patio-with-fire-pit.jpg\" alt=\"Flagstone patio with a stone fire pit\" loading=\"lazy\"><figcaption>Flagstone patio with a stone fire pit.</figcaption></figure>"
       },
-      {},
-      {
-        "h2": "Photos of our work"
-      },
-      {
-        "p": "Flagstone Patios & Hardscapes by Rock Works Masonry — real jobs, photographed by our crew."
-      },
       {
         "html": "<div class=\"photo-strip\"><figure><img src=\"/assets/img/flagstone-patio.jpg\" alt=\"Flagstone patio built by Rock Works Masonry\" loading=\"lazy\"><figcaption>Flagstone patio built by Rock Works Masonry.</figcaption></figure><figure><img src=\"/assets/img/flagstone-walkway-house.jpg\" alt=\"Flagstone walkway leading to the front of a house\" loading=\"lazy\"><figcaption>Flagstone walkway leading to the front of a house.</figcaption></figure><figure><img src=\"/assets/img/flagstone-patio-with-landscape.jpg\" alt=\"Flagstone patio framed by new landscaping\" loading=\"lazy\"><figcaption>Flagstone patio framed by new landscaping.</figcaption></figure><figure><img src=\"/assets/img/stone-steps-house-entry.jpg\" alt=\"Stone steps at a house entry\" loading=\"lazy\"><figcaption>Stone steps at a house entry.</figcaption></figure></div>"
-      },
-      {
-        "h2": "How it works"
-      },
-      {
-        "p": "The same four steps on every job, so you know what happens next."
-      },
-      {
-        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free on-site visit</b>We come out, look at the job in person, and talk through what you want.</div><div class=\"step\"><span class=\"num\">2</span><b>Written estimate</b>You get the price in writing — what is included, and what is not.</div><div class=\"step\"><span class=\"num\">3</span><b>The build</b>John and his crew build it, with the base, drainage, and materials done right for Western New York winters.</div><div class=\"step\"><span class=\"num\">4</span><b>Final walkthrough</b>We walk the finished job with you before we call it done.</div></div>"
       },
       {
         "h2": "Questions homeowners ask"
       },
       {
         "faq": [
-          {
-            "q": "How much does a flagstone patio cost in Western NY?",
-            "a": "<p>Most flagstone and paver patios in Western New York run about $20 to $40 per square foot installed, with the base included. A typical 12-by-16-foot patio lands around $4,000 to $8,000; seating walls, steps, a fire pit, lighting, or a sloped yard add to that. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number. <a href=\"/cost-estimator/?project=patio\">Try our cost estimator &rarr;</a></p>"
-          },
           {
             "q": "Will my patio heave in winter?",
             "a": "<p>A patio laid on a proper compacted base, graded to drain, should stay level through freeze-thaw winters. A patio laid on dirt or thin sand will heave — that is the most common patio failure in Western New York, and it is why the base matters more than the stone on top.</p>"
@@ -347,16 +318,8 @@
             "a": "<p>Flagstone gives a natural, irregular look; pavers give a cleaner, more uniform pattern. Both last when they are laid on a proper base. The choice is mostly about the look you want — we will show you both and talk through what fits your yard.</p>"
           },
           {
-            "q": "How long does a patio take to build?",
-            "a": "<p>Most patios take 3 to 7 working days on site. A large patio with walls, steps, or lighting can take 2 to 3 weeks. We give you a real schedule in writing before we start.</p>"
-          },
-          {
             "q": "Do I need a permit for a patio?",
             "a": "<p>In most Southtowns towns a patio on your own property does not need a building permit. Retaining walls over about 4 feet, work in a drainage easement, and anything that changes how water leaves your lot can. We check with your town before we start.</p>"
-          },
-          {
-            "q": "Do you warranty patio work?",
-            "a": "<p>Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty.</p>"
           },
           {
             "q": "Can I use salt or a snowblower on my patio?",
@@ -375,6 +338,24 @@
             "a": "<p>Yes. We design the patio around what is already there, with the grade and drainage worked out so water runs away from the pool and the house.</p>"
           }
         ]
+      },
+      {
+        "h2": "Related services"
+      },
+      {
+        "html": "<div class=\"rel-grid\"><a class=\"rel\" href=\"/fire-pits/\"><img src=\"/assets/facebook/fire-boulders-flames.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Fire Pits & Fire Boulders</b><span>Custom stone fire pits and natural fire boulders.</span></span></a><a class=\"rel\" href=\"/outdoor-kitchens/\"><img src=\"/assets/img/outdoor-kitchen-grill-island-umbrella.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Outdoor Kitchens & Pizza Ovens</b><span>Built-in grills, countertops, bars, and pizza ovens.</span></span></a><a class=\"rel\" href=\"/paver-driveways/\"><img src=\"/assets/facebook/award-driveway-aerial-2.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Paver Driveways</b><span>Unilock paver driveways with medallions and inlays.</span></span></a></div>"
+      },
+      {
+        "h2": "Guides and tools"
+      },
+      {
+        "html": "<ul class=\"guide-list\"><li><a href=\"/cost-estimator/?project=patio\">Cost estimator: typical patio prices in a minute</a></li><li><a href=\"/blog/flagstone-patio-cost-western-ny/\">How Much Does a Flagstone Patio Cost in Western NY?</a></li><li><a href=\"/blog/retaining-walls-fail-wny-winters/\">Why Retaining Walls Fail in WNY Winters</a></li><li><a href=\"/blog/retaining-wall-permit-orchard-park/\">Do I Need a Permit for a Retaining Wall in Orchard Park?</a></li><li><a href=\"/blog/how-to-choose-a-mason-western-ny/\">How to Choose a Mason in Western New York</a></li></ul>"
+      },
+      {
+        "h2": "Where we work"
+      },
+      {
+        "html": "<p>We build patios, walkways, and hardscapes across Erie County and northern Cattaraugus County. Pick your town for local permits, ground, and timing:</p><p class=\"town-line\"><a href=\"/springville-ny/\">Springville</a> <span class=\"sep\">&middot;</span> <a href=\"/east-aurora-ny/\">East Aurora</a> <span class=\"sep\">&middot;</span> <a href=\"/orchard-park-ny/\">Orchard Park</a> <span class=\"sep\">&middot;</span> <a href=\"/hamburg-ny/\">Hamburg</a> <span class=\"sep\">&middot;</span> <a href=\"/colden-ny/\">Colden</a> <span class=\"sep\">&middot;</span> <a href=\"/boston-ny/\">Boston</a> <span class=\"sep\">&middot;</span> <a href=\"/ellicottville-ny/\">Ellicottville</a> <span class=\"sep\">&middot;</span> <a href=\"/service-area/\">All towns we serve</a></p>"
       },
       {},
       {
@@ -507,14 +488,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How much does a custom fire pit cost in Western NY?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A built-in wood-burning stone fire pit typically runs $1,500 to $5,000. A gas fire pit or fire boulder usually runs $3,000 to $8,000 or more, plus the gas line, which a licensed plumber runs and connects. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Wood or gas fire pit — which is better?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -531,26 +504,10 @@
           },
           {
             "@type": "Question",
-            "name": "How long does a fire pit take to build?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A fire pit on its own usually takes 1 to 3 days. Built into a new patio, it goes in with the patio job. A gas fire pit also needs a day for the plumber to run and connect the line. We give you a real schedule in writing before we start."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Do I need a permit for a fire pit?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "A wood fire pit usually does not need a building permit, but most towns follow the New York State fire code for outdoor fires: keep it at least 25 feet from the house and other structures. A gas fire pit needs its gas line installed by a licensed plumber, and that part may need a permit. We check with your town before we start."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you warranty fire pit work?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty."
             }
           },
           {
@@ -651,19 +608,28 @@
         "html": "<ul class=\"checklist\"><li>A backyard that empties out after dinner, because there is nothing to gather around.</li><li>Summer evenings that end early — a fire keeps the night going and the bugs down.</li><li>A patio that feels unfinished, with a dead space in the middle of it.</li><li>A fire pit from a store that rusted, tipped, or fell apart after two seasons.</li><li>A yard where a full fire pit feels like too much, but a fire boulder — a single natural stone with a flame — would be just right.</li></ul>"
       },
       {
-        "h2": "Why cheap work fails in Western New York"
+        "h2": "Why fire pits crack and tilt in Western New York"
       },
       {
-        "html": "<p>A fire pit fails in Western New York the same way a patio does: from underneath. A pit set on dirt or shallow sand heaves and tilts in the first winter, and the stones shift until the ring is no longer level — which is not just ugly, it is unsafe.</p><p>Heat is the other problem. A fire pit built with the wrong stone, or without a proper firebrick or steel liner, cracks from thermal shock — hot on the inside, freezing on the outside, over and over. The stone has to be able to take the heat, and the build has to let it expand.</p><p>Gas fire pits have their own failure: a gas line run without proper depth, protection, or shutoff. That is not a shortcut anyone should take, and it is not a job for a handyman.</p>"
+        "html": "<p>A fire pit fails in Western New York the same way a <a href=\"/flagstone-patios/\">patio</a> does: from underneath. A pit set on dirt or shallow sand heaves and tilts in the first winter, and the stones shift until the ring is no longer level — which is not just ugly, it is unsafe.</p><p>Heat is the other problem. A fire pit built with the wrong stone, or without a proper firebrick or steel liner, cracks from thermal shock — hot on the inside, freezing on the outside, over and over. The stone has to be able to take the heat, and the build has to let it expand.</p><p>Gas fire pits have their own failure: a gas line run without proper depth, protection, or shutoff. That is not a shortcut anyone should take, and it is not a job for a handyman.</p>"
       },
       {
-        "h2": "How Rock Works builds it"
+        "h2": "How we build a fire pit that stays level and safe"
       },
       {
-        "html": "<p>We build the fire pit into the patio or the yard on a proper base — excavated, compacted, and drained — so it stays level year after year. The ring is laid in stone matched to the patio or the house, with a firebrick or steel liner inside to take the heat.</p><p>Wood-burning pits get a proper firebox depth and airflow, so the fire burns well instead of smoking. Gas pits get a proper gas line, run at the right depth with a shutoff, and a burner sized to the pit.</p><p>A fire boulder is the alternative: a single natural stone with a gas flame, set into the patio or the yard. One boulder makes a quiet statement; two on a patio, instead of one fire pit, give you two gathering spots instead of one.</p><p>Seating walls, steps, and lighting go in with the fire pit when you want them — a fire pit with nowhere to sit is a fire pit nobody uses.</p>"
+        "html": "<p>We build the fire pit into the <a href=\"/flagstone-patios/\">patio</a> or the yard on a proper base — excavated, compacted, and drained — so it stays level year after year. The ring is laid in stone matched to the patio or the house, with a firebrick or steel liner inside to take the heat.</p><p>Wood-burning pits get a proper firebox depth and airflow, so the fire burns well instead of smoking. Gas pits get a proper gas line, run at the right depth with a shutoff, and a burner sized to the pit.</p><p>A fire boulder is the alternative: a single natural stone with a gas flame, set into the patio or the yard. One boulder makes a quiet statement; two on a patio, instead of one fire pit, give you two gathering spots instead of one.</p><p>Seating walls, steps, and lighting go in with the fire pit when you want them — a fire pit with nowhere to sit is a fire pit nobody uses.</p>"
       },
       {
-        "h2": "What it costs"
+        "h2": "Wood, gas, or a fire boulder?"
+      },
+      {
+        "p": "Three ways to put fire in the yard. Here is how they compare."
+      },
+      {
+        "html": "<div class=\"opt-grid\"><div class=\"opt\"><p class=\"opt-tag\">$1,500 – $5,000</p><h3>Wood-burning fire pit</h3><p>A stone ring with a fire brick or steel liner. Real crackle and heat. Keep it at least 25 feet from the house under the state fire code.</p></div><div class=\"opt\"><p class=\"opt-tag\">$3,000 – $8,000+</p><h3>Gas fire pit</h3><p>Instant on and off, no smoke, no wood to store. The gas line is run and connected by a licensed plumber, priced separately.</p></div><div class=\"opt\"><p class=\"opt-tag\">Gas, natural stone</p><h3>Fire boulder</h3><p>A single natural boulder with a gas flame. It takes less room than a pit and looks like part of the landscape. Two boulders give you two gathering spots.</p></div><div class=\"opt\"><p class=\"opt-tag\">Best value</p><h3>Built into a patio</h3><p>A fire pit set into a new flagstone or paver patio shares the dig and the base, so it costs less than adding one later.</p></div></div>"
+      },
+      {
+        "h2": "What a fire pit costs in the Southtowns"
       },
       {
         "p": "A built-in wood-burning stone fire pit typically runs $1,500 to $5,000. A gas fire pit or fire boulder usually runs $3,000 to $8,000 or more, plus the gas line, which a licensed plumber runs and connects. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
@@ -680,48 +646,34 @@
         ]
       },
       {
-        "p": "The exact number comes from a free on-site visit — call <a href=\"tel:+17169846848\">(716) 984-6848</a> and we will come look at it in person."
+        "html": "<p class=\"cost-cta\"><a class=\"btn\" href=\"/cost-estimator/?project=firepit\">Estimate your fire pit</a><a class=\"cost-call\" href=\"tel:+17169846848\">or call (716) 984-6848</a></p>"
       },
       {
-        "h2": "How long it takes"
+        "h2": "How long a fire pit takes"
       },
       {
         "p": "A fire pit on its own usually takes 1 to 3 days. Built into a new patio, it goes in with the patio job. A gas fire pit also needs a day for the plumber to run and connect the line. Spring and summer book up first, so the earlier you call, the better your choice of dates."
       },
       {
-        "h2": "Recent work"
+        "h2": "From first visit to first fire"
+      },
+      {
+        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free visit and placement</b>We pick the spot together: distance from the house, the wind, the view, and where the seating goes.</div><div class=\"step\"><span class=\"num\">2</span><b>Wood or gas, and the estimate</b>You get the price, scope, and our workmanship warranty in writing. For gas, we line up the licensed plumber.</div><div class=\"step\"><span class=\"num\">3</span><b>Base, liner, and stone</b>A compacted, drained base so it stays level, a liner to take the heat, and stone matched to the patio or the house.</div><div class=\"step\"><span class=\"num\">4</span><b>First fire and walkthrough</b>We go over how to use it, cover it, and care for it through the winter.</div></div>"
+      },
+      {
+        "h2": "Fire pits and fire boulders we have built"
       },
       {
         "html": "<p>See the fire pit above, and more in the <a href=\"/projects/\">project gallery</a> — including a natural fire boulder with a tall flame, and the \"Backyard Paradise\" job with a custom fire boulder, flagstone patio, and outdoor bar and grill.</p><figure><img src=\"/assets/img/fire-boulder-flame-closeup.jpg\" alt=\"Close-up of a natural stone fire boulder with a tall flame\" loading=\"lazy\"><figcaption>Close-up of a natural stone fire boulder with a tall flame.</figcaption></figure>"
       },
-      {},
-      {
-        "h2": "Photos of our work"
-      },
-      {
-        "p": "Fire Pits & Fire Boulders by Rock Works Masonry — real jobs, photographed by our crew."
-      },
       {
         "html": "<div class=\"photo-strip\"><figure><img src=\"/assets/img/stone-fire-pit.jpg\" alt=\"Stone fire pit built by Rock Works Masonry\" loading=\"lazy\"><figcaption>Stone fire pit built by Rock Works Masonry.</figcaption></figure><figure><img src=\"/assets/img/stone-gas-fire-pit.jpg\" alt=\"Gas fire pit in stone\" loading=\"lazy\"><figcaption>Gas fire pit in stone.</figcaption></figure><figure><img src=\"/assets/img/round-fire-pit-stamped-concrete.jpg\" alt=\"Round stone fire pit on a stamped-concrete patio\" loading=\"lazy\"><figcaption>Round stone fire pit on a stamped-concrete patio.</figcaption></figure><figure><img src=\"/assets/img/patio-fire-pit-woods-1.jpg\" alt=\"Patio and fire pit at the edge of the woods\" loading=\"lazy\"><figcaption>Patio and fire pit at the edge of the woods.</figcaption></figure></div>"
-      },
-      {
-        "h2": "How it works"
-      },
-      {
-        "p": "The same four steps on every job, so you know what happens next."
-      },
-      {
-        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free on-site visit</b>We come out, look at the job in person, and talk through what you want.</div><div class=\"step\"><span class=\"num\">2</span><b>Written estimate</b>You get the price in writing — what is included, and what is not.</div><div class=\"step\"><span class=\"num\">3</span><b>The build</b>John and his crew build it, with the base, drainage, and materials done right for Western New York winters.</div><div class=\"step\"><span class=\"num\">4</span><b>Final walkthrough</b>We walk the finished job with you before we call it done.</div></div>"
       },
       {
         "h2": "Questions homeowners ask"
       },
       {
         "faq": [
-          {
-            "q": "How much does a custom fire pit cost in Western NY?",
-            "a": "<p>A built-in wood-burning stone fire pit typically runs $1,500 to $5,000. A gas fire pit or fire boulder usually runs $3,000 to $8,000 or more, plus the gas line, which a licensed plumber runs and connects. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number. <a href=\"/cost-estimator/?project=firepit\">Try our cost estimator &rarr;</a></p>"
-          },
           {
             "q": "Wood or gas fire pit — which is better?",
             "a": "<p>Wood gives you a real fire — crackle, smell, and heat you can feel. Gas gives you instant on and off, no smoke, and no wood to store. Gas costs more up front because of the line and burner. If you love tending a fire, go wood. If you want to flip a switch after dinner, go gas.</p>"
@@ -731,16 +683,8 @@
             "a": "<p>A fire boulder is a single natural stone with a gas flame — an alternative to a fire pit. It takes up less room, looks like a piece of the landscape, and works well on a patio where a full fire pit would be too much. You can even put two fire boulders on a patio instead of one fire pit.</p>"
           },
           {
-            "q": "How long does a fire pit take to build?",
-            "a": "<p>A fire pit on its own usually takes 1 to 3 days. Built into a new patio, it goes in with the patio job. A gas fire pit also needs a day for the plumber to run and connect the line. We give you a real schedule in writing before we start.</p>"
-          },
-          {
             "q": "Do I need a permit for a fire pit?",
             "a": "<p>A wood fire pit usually does not need a building permit, but most towns follow the New York State fire code for outdoor fires: keep it at least 25 feet from the house and other structures. A gas fire pit needs its gas line installed by a licensed plumber, and that part may need a permit. We check with your town before we start.</p>"
-          },
-          {
-            "q": "Do you warranty fire pit work?",
-            "a": "<p>Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty.</p>"
           },
           {
             "q": "How far from the house should a fire pit be?",
@@ -759,6 +703,24 @@
             "a": "<p>Yes — on a solid patio we can set a fire pit on it or cut it in. If the patio is failing, we will tell you before building something new on top of it.</p>"
           }
         ]
+      },
+      {
+        "h2": "Related services"
+      },
+      {
+        "html": "<div class=\"rel-grid\"><a class=\"rel\" href=\"/flagstone-patios/\"><img src=\"/assets/img/flagstone-patio-with-fire-pit.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Flagstone Patios & Hardscapes</b><span>Flagstone patios, walkways, and full backyard hardscape.</span></span></a><a class=\"rel\" href=\"/outdoor-kitchens/\"><img src=\"/assets/img/outdoor-kitchen-grill-island-umbrella.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Outdoor Kitchens & Pizza Ovens</b><span>Built-in grills, countertops, bars, and pizza ovens.</span></span></a><a class=\"rel\" href=\"/fireplaces/\"><img src=\"/assets/facebook/interior-stone-fireplace.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Fireplaces</b><span>Indoor and outdoor fireplaces, refacing, and stone surrounds.</span></span></a></div>"
+      },
+      {
+        "h2": "Guides and tools"
+      },
+      {
+        "html": "<ul class=\"guide-list\"><li><a href=\"/cost-estimator/?project=firepit\">Cost estimator: typical fire pit prices in a minute</a></li><li><a href=\"/blog/wood-vs-gas-fire-pit/\">Wood Fire Pit vs. Gas Fire Pit: Which Is Right for Your Backyard?</a></li><li><a href=\"/blog/flagstone-patio-cost-western-ny/\">How Much Does a Flagstone Patio Cost in Western NY?</a></li><li><a href=\"/blog/how-to-choose-a-mason-western-ny/\">How to Choose a Mason in Western New York</a></li></ul>"
+      },
+      {
+        "h2": "Where we work"
+      },
+      {
+        "html": "<p>We build fire pits and fire boulders across Erie County and northern Cattaraugus County. Pick your town for local permits, ground, and timing:</p><p class=\"town-line\"><a href=\"/springville-ny/\">Springville</a> <span class=\"sep\">&middot;</span> <a href=\"/east-aurora-ny/\">East Aurora</a> <span class=\"sep\">&middot;</span> <a href=\"/orchard-park-ny/\">Orchard Park</a> <span class=\"sep\">&middot;</span> <a href=\"/hamburg-ny/\">Hamburg</a> <span class=\"sep\">&middot;</span> <a href=\"/colden-ny/\">Colden</a> <span class=\"sep\">&middot;</span> <a href=\"/boston-ny/\">Boston</a> <span class=\"sep\">&middot;</span> <a href=\"/ellicottville-ny/\">Ellicottville</a> <span class=\"sep\">&middot;</span> <a href=\"/service-area/\">All towns we serve</a></p>"
       },
       {},
       {
@@ -891,14 +853,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How much does an outdoor kitchen cost in Western NY?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A simple grill island with a stone countertop typically runs $5,000 to $12,000. A full outdoor kitchen with a fridge, bar seating, storage, and a pizza oven usually runs $15,000 to $40,000 or more, depending mostly on size and appliances. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "What goes into an outdoor kitchen?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -915,26 +869,10 @@
           },
           {
             "@type": "Question",
-            "name": "How long does an outdoor kitchen take to build?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A simple grill island usually takes 3 to 5 days on site. A full kitchen with a pizza oven usually takes 1 to 3 weeks, plus any wait for appliances to arrive. We give you a real schedule in writing before we start."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Do I need a permit for an outdoor kitchen?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "The stonework usually does not need a permit, but the gas line and electrical work usually do — those are done by licensed trades. A roof or pavilion over the kitchen usually needs a building permit. We check with your town before we start."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you warranty outdoor kitchen work?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty."
             }
           },
           {
@@ -1035,19 +973,28 @@
         "html": "<ul class=\"checklist\"><li>You host cookouts, family parties, or summer bashes — and you are tired of running in and out of the house for everything.</li><li>Your grill sits on the deck with nowhere to set anything down, and nowhere to keep anything cold.</li><li>You have a patio and a fire pit, and the kitchen is the piece that is missing.</li><li>You want a pizza oven — a real wood-fired one, not a gadget on the deck.</li><li>You are already planning a patio, and building the kitchen in with it costs less than adding it later.</li></ul>"
       },
       {
-        "h2": "Why cheap work fails in Western New York"
+        "h2": "Why outdoor kitchens crack in Western New York"
       },
       {
         "html": "<p>An outdoor kitchen in Western New York has to be built for a climate that is not kind to it. Stone and mortar that are not rated for freeze-thaw will crack in the first winters. Countertops that are not sealed will stain and spall. A grill built into a box with no ventilation overheats and dies early.</p><p>Water is the enemy again: an outdoor kitchen with no drainage and no cover holds water in every joint, and every freeze pries it open a little more. The build has to shed water — in the countertops, in the stonework, and in the base.</p><p>The other failure is a kitchen designed for a catalog, not for the homeowner. A grill nobody can reach comfortably, a counter at the wrong height, a bar with nowhere to sit — a kitchen that looks good in a photo and does not work in real life.</p>"
       },
       {
-        "h2": "How Rock Works builds it"
+        "h2": "How we build an outdoor kitchen for this climate"
       },
       {
-        "html": "<p>We design with you: how you cook, how many people you host, what you want in it — a built-in gas grill with countertops, a fridge, a bar, a pizza oven, storage. The kitchen is drawn around the way you actually use your yard.</p><p>The structure is stone and block, built on a proper base, with natural stone layers outlining the kitchen. Countertops are chosen for outdoor use — stone that can take heat, cold, and weather without cracking or staining.</p><p>The grill is built in, not dropped on top — a gas grill set into a countertop with natural stone around it, with ventilation and access for service. Pizza ovens are wood-fired, built in stone, and placed so the cook can work and the guests can watch.</p><p>Because the kitchen is part of the hardscape, it is built with the patio, not after it — same base, same drainage, same stone, so the whole backyard reads as one job.</p>"
+        "html": "<p>We design with you: how you cook, how many people you host, what you want in it — a built-in gas grill with countertops, a fridge, a bar, a pizza oven, storage. The kitchen is drawn around the way you actually use your yard.</p><p>The structure is stone and block, built on a proper base, with natural stone layers outlining the kitchen. Countertops are chosen for outdoor use — stone that can take heat, cold, and weather without cracking or staining.</p><p>The grill is built in, not dropped on top — a gas grill set into a countertop with natural stone around it, with ventilation and access for service. Pizza ovens are wood-fired, built in stone, and placed so the cook can work and the guests can watch.</p><p>Because the kitchen is part of the hardscape, it is built with the <a href=\"/flagstone-patios/\">patio</a>, not after it — same base, same drainage, same stone, so the whole backyard reads as one job.</p>"
       },
       {
-        "h2": "What it costs"
+        "h2": "Grill island, full kitchen, or pizza oven?"
+      },
+      {
+        "p": "Start with the grill and add what you will actually use."
+      },
+      {
+        "html": "<div class=\"opt-grid\"><div class=\"opt\"><p class=\"opt-tag\">$5,000 – $12,000</p><h3>Grill island</h3><p>A built-in gas grill with a stone countertop on both sides. The most popular place to start, and the piece most people use every week.</p></div><div class=\"opt\"><p class=\"opt-tag\">$15,000 – $40,000+</p><h3>Full outdoor kitchen</h3><p>Grill, fridge, storage, sink, and bar seating, designed around how you cook and how many people you host.</p></div><div class=\"opt\"><p class=\"opt-tag\">Built in stone</p><h3>Wood-fired pizza oven</h3><p>Built into the kitchen or standing on its own, placed so the cook can work and the guests can watch.</p></div><div class=\"opt\"><p class=\"opt-tag\">The whole space</p><h3>Patio, fire pit, and cover</h3><p>Most kitchens are built with a patio and a fire pit. Building them together costs less than adding them one at a time.</p></div></div>"
+      },
+      {
+        "h2": "What an outdoor kitchen costs in the Southtowns"
       },
       {
         "p": "A simple grill island with a stone countertop typically runs $5,000 to $12,000. A full outdoor kitchen with a fridge, bar seating, storage, and a pizza oven usually runs $15,000 to $40,000 or more, depending mostly on size and appliances. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
@@ -1064,48 +1011,34 @@
         ]
       },
       {
-        "p": "The exact number comes from a free on-site visit — call <a href=\"tel:+17169846848\">(716) 984-6848</a> and we will come look at it in person."
+        "html": "<p class=\"cost-cta\"><a class=\"btn\" href=\"/cost-estimator/?project=kitchen\">Estimate your outdoor kitchen</a><a class=\"cost-call\" href=\"tel:+17169846848\">or call (716) 984-6848</a></p>"
       },
       {
-        "h2": "How long it takes"
+        "h2": "How long an outdoor kitchen takes"
       },
       {
         "p": "A simple grill island usually takes 3 to 5 days on site. A full kitchen with a pizza oven usually takes 1 to 3 weeks, plus any wait for appliances to arrive. Spring and summer book up first, so the earlier you call, the better your choice of dates."
       },
       {
-        "h2": "Recent work"
+        "h2": "From first sketch to first cookout"
+      },
+      {
+        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free visit: how you cook</b>We look at the yard and talk about how you cook, how many people you host, and where the gas and power come from.</div><div class=\"step\"><span class=\"num\">2</span><b>Design around your appliances</b>You choose the grill and fridge. We build to their exact cut-outs and put the price, scope, and warranty in writing.</div><div class=\"step\"><span class=\"num\">3</span><b>Base, structure, and countertops</b>Block and stone on a proper base, countertops made for outdoors, and venting for the grill. Licensed trades run gas and power.</div><div class=\"step\"><span class=\"num\">4</span><b>Walkthrough and winterizing</b>We show you how to shut it down for winter and open it up in spring.</div></div>"
+      },
+      {
+        "h2": "Outdoor kitchens we have built"
       },
       {
         "html": "<p>See the outdoor kitchen above, and more in the <a href=\"/projects/\">project gallery</a> — including the stone outdoor kitchen and grill island featured in the Unilock 2026 Ontario Catalog of Dreams.</p><figure><img src=\"/assets/img/outdoor-kitchen-with-grill-and-countertop.jpg\" alt=\"Outdoor kitchen with a built-in grill and stone countertop\" loading=\"lazy\"><figcaption>Outdoor kitchen with a built-in grill and stone countertop.</figcaption></figure>"
       },
-      {},
-      {
-        "h2": "Photos of our work"
-      },
-      {
-        "p": "Outdoor Kitchens & Pizza Ovens by Rock Works Masonry — real jobs, photographed by our crew."
-      },
       {
         "html": "<div class=\"photo-strip\"><figure><img src=\"/assets/img/outdoor-kitchen-with-fridge.jpg\" alt=\"Outdoor kitchen with a built-in grill and fridge\" loading=\"lazy\"><figcaption>Outdoor kitchen with a built-in grill and fridge.</figcaption></figure><figure><img src=\"/assets/img/patio-fire-pit-dusk-pool.jpg\" alt=\"Flagstone patio at dusk with a fire pit and seating wall\" loading=\"lazy\"><figcaption>Flagstone patio at dusk with a fire pit and seating wall.</figcaption></figure></div>"
-      },
-      {
-        "h2": "How it works"
-      },
-      {
-        "p": "The same four steps on every job, so you know what happens next."
-      },
-      {
-        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free on-site visit</b>We come out, look at the job in person, and talk through what you want.</div><div class=\"step\"><span class=\"num\">2</span><b>Written estimate</b>You get the price in writing — what is included, and what is not.</div><div class=\"step\"><span class=\"num\">3</span><b>The build</b>John and his crew build it, with the base, drainage, and materials done right for Western New York winters.</div><div class=\"step\"><span class=\"num\">4</span><b>Final walkthrough</b>We walk the finished job with you before we call it done.</div></div>"
       },
       {
         "h2": "Questions homeowners ask"
       },
       {
         "faq": [
-          {
-            "q": "How much does an outdoor kitchen cost in Western NY?",
-            "a": "<p>A simple grill island with a stone countertop typically runs $5,000 to $12,000. A full outdoor kitchen with a fridge, bar seating, storage, and a pizza oven usually runs $15,000 to $40,000 or more, depending mostly on size and appliances. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number. <a href=\"/cost-estimator/?project=kitchen\">Try our cost estimator &rarr;</a></p>"
-          },
           {
             "q": "What goes into an outdoor kitchen?",
             "a": "<p>A built-in gas grill with stone countertops is the core. From there: a fridge, a bar with seating, storage, a sink, and a wood-fired pizza oven. You pick what fits the way you cook and host — we design it around that.</p>"
@@ -1115,16 +1048,8 @@
             "a": "<p>Yes — wood-fired pizza ovens in stone, built into the outdoor kitchen or standing on their own.</p>"
           },
           {
-            "q": "How long does an outdoor kitchen take to build?",
-            "a": "<p>A simple grill island usually takes 3 to 5 days on site. A full kitchen with a pizza oven usually takes 1 to 3 weeks, plus any wait for appliances to arrive. We give you a real schedule in writing before we start.</p>"
-          },
-          {
             "q": "Do I need a permit for an outdoor kitchen?",
             "a": "<p>The stonework usually does not need a permit, but the gas line and electrical work usually do — those are done by licensed trades. A roof or pavilion over the kitchen usually needs a building permit. We check with your town before we start.</p>"
-          },
-          {
-            "q": "Do you warranty outdoor kitchen work?",
-            "a": "<p>Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty.</p>"
           },
           {
             "q": "What happens to an outdoor kitchen in winter?",
@@ -1143,6 +1068,24 @@
             "a": "<p>Yes. A stone pizza oven is built to take the heat and the cold. In winter, keep it covered and let it dry out between fires.</p>"
           }
         ]
+      },
+      {
+        "h2": "Related services"
+      },
+      {
+        "html": "<div class=\"rel-grid\"><a class=\"rel\" href=\"/flagstone-patios/\"><img src=\"/assets/img/flagstone-patio-with-fire-pit.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Flagstone Patios & Hardscapes</b><span>Flagstone patios, walkways, and full backyard hardscape.</span></span></a><a class=\"rel\" href=\"/fire-pits/\"><img src=\"/assets/facebook/fire-boulders-flames.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Fire Pits & Fire Boulders</b><span>Custom stone fire pits and natural fire boulders.</span></span></a><a class=\"rel\" href=\"/ponds-waterfalls/\"><img src=\"/assets/img/pondless-waterfall.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Ponds & Waterfalls</b><span>Ponds, waterfalls, and pondless waterfalls.</span></span></a></div>"
+      },
+      {
+        "h2": "Guides and tools"
+      },
+      {
+        "html": "<ul class=\"guide-list\"><li><a href=\"/cost-estimator/?project=kitchen\">Cost estimator: typical outdoor kitchen prices in a minute</a></li><li><a href=\"/blog/flagstone-patio-cost-western-ny/\">How Much Does a Flagstone Patio Cost in Western NY?</a></li><li><a href=\"/blog/wood-vs-gas-fire-pit/\">Wood Fire Pit vs. Gas Fire Pit: Which Is Right for Your Backyard?</a></li><li><a href=\"/blog/how-to-choose-a-mason-western-ny/\">How to Choose a Mason in Western New York</a></li></ul>"
+      },
+      {
+        "h2": "Where we work"
+      },
+      {
+        "html": "<p>We build outdoor kitchens and pizza ovens across Erie County and northern Cattaraugus County. Pick your town for local permits, ground, and timing:</p><p class=\"town-line\"><a href=\"/springville-ny/\">Springville</a> <span class=\"sep\">&middot;</span> <a href=\"/east-aurora-ny/\">East Aurora</a> <span class=\"sep\">&middot;</span> <a href=\"/orchard-park-ny/\">Orchard Park</a> <span class=\"sep\">&middot;</span> <a href=\"/hamburg-ny/\">Hamburg</a> <span class=\"sep\">&middot;</span> <a href=\"/colden-ny/\">Colden</a> <span class=\"sep\">&middot;</span> <a href=\"/boston-ny/\">Boston</a> <span class=\"sep\">&middot;</span> <a href=\"/ellicottville-ny/\">Ellicottville</a> <span class=\"sep\">&middot;</span> <a href=\"/service-area/\">All towns we serve</a></p>"
       },
       {},
       {
@@ -1275,14 +1218,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How much does a paver driveway cost in Western NY?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Paver driveways in Western New York typically run $15 to $30 per square foot installed, including tear-out of the old driveway and a deep compacted base. A typical two-car driveway lands around $12,000 to $25,000; borders, inlays, and medallions add to that. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Are pavers better than concrete for a driveway?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -1299,26 +1234,10 @@
           },
           {
             "@type": "Question",
-            "name": "How long does a paver driveway take to build?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Most paver driveways take 1 to 2 weeks on site, from tear-out to the last paver. You can usually drive on it as soon as the final compaction is done. We give you a real schedule in writing before we start."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Do I need a permit for a driveway?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Replacing a driveway in the same footprint often needs no building permit. Widening it, changing the curb cut, or working in the road right-of-way usually needs a permit from the town highway department — or from the county or state on county and state roads. We check before we start."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you warranty paver driveway work?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty."
             }
           },
           {
@@ -1413,19 +1332,28 @@
         "html": "<ul class=\"checklist\"><li>A concrete driveway that is cracked, heaved, or patched so many times the patches have patches.</li><li>An asphalt driveway that ruts, softens in summer heat, and needs sealing every year.</li><li>A driveway that holds water against the garage or the house.</li><li>A front approach that looks tired next to a house you have already improved.</li><li>A new build where the driveway is the last piece — and the one everyone will see first.</li></ul>"
       },
       {
-        "h2": "Why cheap work fails in Western New York"
+        "h2": "Why driveways heave and spread in Western New York"
       },
       {
         "html": "<p>A paver driveway in Western New York lives or dies on the base and the edge. Pavers laid on a shallow base heave and settle unevenly in the first winters; pavers with no edge restraint spread outward under the weight of cars, and the driveway slowly gets wider and wavier.</p><p>Water is the other killer. A driveway that drains toward the garage, or that holds water in low spots, freezes into a sheet of ice all winter and breaks down the joints. Grading and drainage are part of the driveway, not an extra.</p><p>The advantage of pavers over concrete is that they move with the ground instead of cracking against it — but only if the base is deep enough, compacted properly, and edged so the pavers cannot migrate. The cheap bid skips the base depth and the edge restraint, and the driveway shows it within two winters.</p>"
       },
       {
-        "h2": "How Rock Works builds it"
+        "h2": "How we build a paver driveway"
       },
       {
-        "html": "<p>We excavate to the depth a driveway needs — deeper than a patio, because cars are heavier than people — and build the base in compacted layers, graded so water runs away from the house and the garage.</p><p>The pavers are Unilock, laid in the pattern you choose, with edge restraint around the whole driveway so the pavers cannot spread. Medallions, circular inlays, and borders are laid in as part of the design, not added on top.</p><p>Where the driveway meets a slope, stone retaining walls hold the edge — the same walls you see on our award-finalist driveway, which pairs gray pavers with a circular maple-leaf medallion, curved inlays, and stone retaining walls.</p><p>Joints are filled and compacted, and the driveway is sealed where the design calls for it — so the surface stays tight, the color holds, and the joints do not wash out.</p>"
+        "html": "<p>We excavate to the depth a driveway needs — deeper than a <a href=\"/flagstone-patios/\">patio</a>, because cars are heavier than people — and build the base in compacted layers, graded so water runs away from the house and the garage.</p><p>The pavers are Unilock, laid in the pattern you choose, with edge restraint around the whole driveway so the pavers cannot spread. Medallions, circular inlays, and borders are laid in as part of the design, not added on top.</p><p>Where the driveway meets a slope, stone retaining walls hold the edge — the same walls you see on our award-finalist driveway, which pairs gray pavers with a circular maple-leaf medallion, curved inlays, and stone retaining walls.</p><p>Joints are filled and compacted, and the driveway is sealed where the design calls for it — so the surface stays tight, the color holds, and the joints do not wash out.</p>"
       },
       {
-        "h2": "What it costs"
+        "h2": "Make it yours"
+      },
+      {
+        "p": "Every paver driveway starts with the same deep base. What goes on top is up to you."
+      },
+      {
+        "html": "<div class=\"opt-grid\"><div class=\"opt\"><p class=\"opt-tag\">Unilock pavers</p><h3>Pattern and color</h3><p>Herringbone, running bond, or a mix of sizes, in the colors that suit the house. Herringbone is the strongest pattern for cars.</p></div><div class=\"opt\"><p class=\"opt-tag\">Frame the drive</p><h3>Borders and inlays</h3><p>A contrasting border, a soldier course, or curved inlays that outline the approach and the parking pad.</p></div><div class=\"opt\"><p class=\"opt-tag\">A centerpiece</p><h3>Medallions</h3><p>Circular medallions and inlays laid in as part of the design, like the maple-leaf medallion on our award-finalist driveway.</p></div><div class=\"opt\"><p class=\"opt-tag\">Finish the front</p><h3>Walls and walkways</h3><p>Stone retaining walls where the driveway meets a slope, plus walkways and stone columns at the entry.</p></div></div>"
+      },
+      {
+        "h2": "What a paver driveway costs in the Southtowns"
       },
       {
         "p": "Paver driveways in Western New York typically run $15 to $30 per square foot installed, including tear-out of the old driveway and a deep compacted base. A typical two-car driveway lands around $12,000 to $25,000; borders, inlays, and medallions add to that. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
@@ -1442,48 +1370,34 @@
         ]
       },
       {
-        "p": "The exact number comes from a free on-site visit — call <a href=\"tel:+17169846848\">(716) 984-6848</a> and we will come look at it in person."
+        "html": "<p class=\"cost-cta\"><a class=\"btn\" href=\"/cost-estimator/?project=driveway\">Estimate your driveway</a><a class=\"cost-call\" href=\"tel:+17169846848\">or call (716) 984-6848</a></p>"
       },
       {
-        "h2": "How long it takes"
+        "h2": "How long a paver driveway takes"
       },
       {
         "p": "Most paver driveways take 1 to 2 weeks on site, from tear-out to the last paver. You can usually drive on it as soon as the final compaction is done. Spring and summer book up first, so the earlier you call, the better your choice of dates."
       },
       {
-        "h2": "Recent work"
+        "h2": "From tear-out to the last paver"
+      },
+      {
+        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free visit and measure</b>We measure, check the grade and drainage, and look at the curb cut in case the town needs a permit.</div><div class=\"step\"><span class=\"num\">2</span><b>Pattern and written estimate</b>Paver, pattern, borders, and any medallion, with the price, scope, and our workmanship warranty in writing.</div><div class=\"step\"><span class=\"num\">3</span><b>Tear-out, base, and pavers</b>The old driveway comes out, the base goes in deep and compacted in layers, and the pavers are laid and edged.</div><div class=\"step\"><span class=\"num\">4</span><b>Final compaction and walkthrough</b>Joints filled and compacted, then we go over plowing, snowblowing, and salt.</div></div>"
+      },
+      {
+        "h2": "Our award-finalist driveway"
       },
       {
         "html": "<p><strong>Unilock Awards of Excellence 2026 — Finalist, Best Driveway.</strong> Our driveway was selected as a finalist from more than 220 entries across nine regional award categories. See the <a href=\"/projects/unilock-award-driveway/\">award driveway project</a>.</p><figure><img src=\"/assets/facebook/award-driveway-aerial-1.jpg\" alt=\"Aerial view of the Unilock Awards of Excellence 2026 Best Driveway finalist driveway by Rock Works Masonry, with a circular maple-leaf medallion and curved paver inlays\" loading=\"lazy\" data-pending=\"1\"><figcaption>Aerial view of the Unilock Awards of Excellence 2026 Best Driveway finalist driveway by Rock Works Masonry.</figcaption></figure>"
       },
-      {},
-      {
-        "h2": "Photos of our work"
-      },
-      {
-        "p": "Paver Driveways by Rock Works Masonry — real jobs, photographed by our crew."
-      },
       {
         "html": "<div class=\"photo-strip\"><figure><img src=\"/assets/facebook/award-driveway-aerial-2.jpg\" alt=\"The award-finalist driveway, with its maple-leaf medallion\" loading=\"lazy\"><figcaption>The award-finalist driveway, with its maple-leaf medallion.</figcaption></figure><figure><img src=\"/assets/facebook/award-plaque.jpg\" alt=\"Unilock Awards of Excellence 2026 finalist plaque\" loading=\"lazy\"><figcaption>Unilock Awards of Excellence 2026 finalist plaque.</figcaption></figure></div>"
-      },
-      {
-        "h2": "How it works"
-      },
-      {
-        "p": "The same four steps on every job, so you know what happens next."
-      },
-      {
-        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free on-site visit</b>We come out, look at the job in person, and talk through what you want.</div><div class=\"step\"><span class=\"num\">2</span><b>Written estimate</b>You get the price in writing — what is included, and what is not.</div><div class=\"step\"><span class=\"num\">3</span><b>The build</b>John and his crew build it, with the base, drainage, and materials done right for Western New York winters.</div><div class=\"step\"><span class=\"num\">4</span><b>Final walkthrough</b>We walk the finished job with you before we call it done.</div></div>"
       },
       {
         "h2": "Questions homeowners ask"
       },
       {
         "faq": [
-          {
-            "q": "How much does a paver driveway cost in Western NY?",
-            "a": "<p>Paver driveways in Western New York typically run $15 to $30 per square foot installed, including tear-out of the old driveway and a deep compacted base. A typical two-car driveway lands around $12,000 to $25,000; borders, inlays, and medallions add to that. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number. <a href=\"/cost-estimator/?project=driveway\">Try our cost estimator &rarr;</a></p>"
-          },
           {
             "q": "Are pavers better than concrete for a driveway?",
             "a": "<p>In this climate, yes, when they are laid right. Pavers flex with freeze-thaw instead of cracking like concrete, and a single damaged paver can be replaced without tearing up the whole driveway. The key is the base — pavers on a shallow base fail just as fast as bad concrete.</p>"
@@ -1493,16 +1407,8 @@
             "a": "<p>Yes — if the base is deep enough, compacted properly, and edged so the pavers cannot spread. That is the work that makes the difference, and it is the work you cannot see once the driveway is finished.</p>"
           },
           {
-            "q": "How long does a paver driveway take to build?",
-            "a": "<p>Most paver driveways take 1 to 2 weeks on site, from tear-out to the last paver. You can usually drive on it as soon as the final compaction is done. We give you a real schedule in writing before we start.</p>"
-          },
-          {
             "q": "Do I need a permit for a driveway?",
             "a": "<p>Replacing a driveway in the same footprint often needs no building permit. Widening it, changing the curb cut, or working in the road right-of-way usually needs a permit from the town highway department — or from the county or state on county and state roads. We check before we start.</p>"
-          },
-          {
-            "q": "Do you warranty paver driveway work?",
-            "a": "<p>Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty.</p>"
           },
           {
             "q": "Can I plow or snowblow a paver driveway?",
@@ -1521,6 +1427,24 @@
             "a": "<p>Sealing is optional. It deepens the color and helps keep the joint sand in place. If you seal, plan on every few years.</p>"
           }
         ]
+      },
+      {
+        "h2": "Related services"
+      },
+      {
+        "html": "<div class=\"rel-grid\"><a class=\"rel\" href=\"/stone-mailboxes-columns/\"><img src=\"/assets/img/stone-mailbox.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Stone Mailboxes & Columns</b><span>Custom stone mailboxes and entry columns built for WNY winters.</span></span></a><a class=\"rel\" href=\"/flagstone-patios/\"><img src=\"/assets/img/flagstone-patio-with-fire-pit.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Flagstone Patios & Hardscapes</b><span>Flagstone patios, walkways, and full backyard hardscape.</span></span></a><a class=\"rel\" href=\"/stone-veneer/\"><img src=\"/assets/facebook/river-rock-veneer-home.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Stone Veneer & Cultured Stone</b><span>Veneer facades and cultured stone, styled for your home.</span></span></a></div>"
+      },
+      {
+        "h2": "Guides and tools"
+      },
+      {
+        "html": "<ul class=\"guide-list\"><li><a href=\"/cost-estimator/?project=driveway\">Cost estimator: typical driveway prices in a minute</a></li><li><a href=\"/blog/retaining-walls-fail-wny-winters/\">Why Retaining Walls Fail in WNY Winters</a></li><li><a href=\"/blog/how-to-choose-a-mason-western-ny/\">How to Choose a Mason in Western New York</a></li></ul>"
+      },
+      {
+        "h2": "Where we work"
+      },
+      {
+        "html": "<p>We build paver driveways across Erie County and northern Cattaraugus County. Pick your town for local permits, ground, and timing:</p><p class=\"town-line\"><a href=\"/springville-ny/\">Springville</a> <span class=\"sep\">&middot;</span> <a href=\"/east-aurora-ny/\">East Aurora</a> <span class=\"sep\">&middot;</span> <a href=\"/orchard-park-ny/\">Orchard Park</a> <span class=\"sep\">&middot;</span> <a href=\"/hamburg-ny/\">Hamburg</a> <span class=\"sep\">&middot;</span> <a href=\"/colden-ny/\">Colden</a> <span class=\"sep\">&middot;</span> <a href=\"/boston-ny/\">Boston</a> <span class=\"sep\">&middot;</span> <a href=\"/ellicottville-ny/\">Ellicottville</a> <span class=\"sep\">&middot;</span> <a href=\"/service-area/\">All towns we serve</a></p>"
       },
       {},
       {
@@ -1653,14 +1577,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How much does chimney repair cost in Springville, NY?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Tuckpointing a chimney typically runs $650 to $2,500. A new crown usually runs $1,000 to $3,000, and new flashing $500 to $1,500. Rebuilding the top of the chimney from the roofline up usually runs $3,000 to $8,000. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "How do I know if my chimney needs tuckpointing or a rebuild?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -1677,26 +1593,10 @@
           },
           {
             "@type": "Question",
-            "name": "How long does a chimney repair take?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Most chimney repairs take 1 to 3 days on site. A top-of-chimney rebuild usually takes 2 to 5 days. We give you a real schedule in writing before we start."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Do I need a permit for chimney repair?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Repointing, crown repair, and flashing usually do not need a permit. Rebuilding a chimney, relining a flue, or changing how a fireplace or stove vents usually does. We check with your town before we start."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you warranty chimney repair work?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty."
             }
           },
           {
@@ -1791,19 +1691,28 @@
         "html": "<ul class=\"checklist\"><li>Mortar joints that are cracked, crumbling, or missing — you can pick mortar out with a finger or a key.</li><li>Bricks that are flaking, chipping, or falling off in pieces (spalling).</li><li>A white, chalky stain on the brick (efflorescence) — water is moving through the masonry.</li><li>Water stains on the ceiling or wall near the fireplace, or a damp smell when it rains.</li><li>A chimney crown that is cracked, or pieces of concrete on the roof or in the yard.</li><li>A chimney that leans, even slightly, or flashing that has pulled away from the brick.</li><li>Rust on the damper or firebox, or bits of flue tile in the fireplace.</li></ul>"
       },
       {
-        "h2": "Why cheap work fails in Western New York"
+        "h2": "Why chimneys fail in Western New York winters"
       },
       {
         "html": "<p>Western New York winters are hard on chimneys. Water gets into a hairline crack in the mortar or crown in the fall, freezes, expands, and pries the joint open a little wider. Every freeze-thaw cycle does it again. A chimney that looked fine in September can be shedding brick by March.</p><p>The cheap fix is a smear of new mortar over the outside, or a coat of sealer over cracked brick. It looks fixed for a season. It is not. Water is still getting in behind it, and the brick underneath keeps breaking apart — you just cannot see it until the face of the brick falls off.</p><p>The other common shortcut is the wrong mortar. Old chimneys were built with softer lime mortar that flexes with the brick. Patching them with hard modern cement traps moisture inside the brick, and the brick face pops off. Matching the mortar to the chimney matters more than most homeowners are told.</p>"
       },
       {
-        "h2": "How Rock Works builds it"
+        "h2": "How we repair a chimney"
       },
       {
-        "html": "<p>We start by looking at the whole chimney — crown, cap, flashing, flue, and the brick from the roofline down — not just the spot you noticed. A leak at the ceiling is often flashing or a crown problem, not the brick you can see from the yard.</p><p>Tuckpointing means cutting out the failed mortar and packing in new mortar matched to the existing joints, so the repair moves with the brick instead of fighting it. Where brick is too far gone to save, we replace the bad brick rather than covering it.</p><p>Crowns get rebuilt with a proper overhang and drip edge so water runs off instead of down the face of the chimney. Caps keep rain and animals out of the flue. Flashing is reset so the joint between the chimney and the roof is watertight.</p><p>If we find something the repair will not fix — a flue that is cracked through, or a chimney that needs a rebuild — we say so plainly, and we price the rebuild separately. You should never pay for a repair that was never going to hold.</p>"
+        "html": "<p>We start by looking at the whole chimney — crown, cap, flashing, flue, and the brick from the roofline down — not just the spot you noticed. A leak at the ceiling is often flashing or a crown problem, not the brick you can see from the yard.</p><p>Tuckpointing means cutting out the failed mortar and packing in new mortar matched to the existing joints, so the repair moves with the brick instead of fighting it. Where brick is too far gone to save, we replace the bad brick rather than covering it.</p><p>Crowns get rebuilt with a proper overhang and drip edge so water runs off instead of down the face of the chimney. Caps keep rain and animals out of the flue. Flashing is reset so the joint between the chimney and the roof is watertight.</p><p>If we find something the repair will not fix — a flue that is cracked through, or a chimney that needs a <a href=\"/new-chimneys/\">rebuild</a> — we say so plainly, and we price the rebuild separately. You should never pay for a repair that was never going to hold.</p>"
       },
       {
-        "h2": "What it costs"
+        "h2": "What your chimney may need"
+      },
+      {
+        "p": "Most chimneys need one or two of these, not all of them. We tell you which after we look."
+      },
+      {
+        "html": "<div class=\"opt-grid\"><div class=\"opt\"><p class=\"opt-tag\">$650 – $2,500</p><h3>Tuckpointing</h3><p>Failed mortar cut out and replaced with mortar matched to the old joints, so the repair moves with the brick.</p></div><div class=\"opt\"><p class=\"opt-tag\">$1,000 – $3,000</p><h3>New crown</h3><p>A sloped crown with an overhang and drip edge, so water runs off the chimney instead of down into it.</p></div><div class=\"opt\"><p class=\"opt-tag\">$500 – $1,500</p><h3>Flashing</h3><p>The joint where the chimney meets the roof, reset and sealed. The most common source of ceiling leaks.</p></div><div class=\"opt\"><p class=\"opt-tag\">When repair is not enough</p><h3>Cap and rebuild</h3><p>A cap keeps rain and animals out of the flue. If the brick is failing all the way through, see chimney rebuilds.</p></div></div>"
+      },
+      {
+        "h2": "What chimney repair costs in the Southtowns"
       },
       {
         "p": "Tuckpointing a chimney typically runs $650 to $2,500. A new crown usually runs $1,000 to $3,000, and new flashing $500 to $1,500. Rebuilding the top of the chimney from the roofline up usually runs $3,000 to $8,000. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
@@ -1820,51 +1729,31 @@
         ]
       },
       {
-        "p": "The exact number comes from a free on-site visit — call <a href=\"tel:+17169846848\">(716) 984-6848</a> and we will come look at it in person."
+        "html": "<p class=\"cost-cta\"><a class=\"btn\" href=\"/cost-estimator/?project=chimney\">Estimate your chimney repair</a><a class=\"cost-call\" href=\"tel:+17169846848\">or call (716) 984-6848</a></p>"
       },
       {
-        "h2": "How long it takes"
+        "h2": "How long a chimney repair takes"
       },
       {
         "p": "Most chimney repairs take 1 to 3 days on site. A top-of-chimney rebuild usually takes 2 to 5 days. Spring and summer book up first, so the earlier you call, the better your choice of dates."
       },
       {
-        "h2": "Recent work"
+        "h2": "From first look to a dry chimney"
       },
       {
-        "p": "Chimney repair photos, with before-and-after shots, are coming — we photograph repair work as it is completed."
+        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free look at the whole chimney</b>Crown, cap, flashing, flue, and brick from the roofline down, not just the spot you noticed.</div><div class=\"step\"><span class=\"num\">2</span><b>Honest written estimate</b>Repair or rebuild, with the price, scope, and our workmanship warranty in writing.</div><div class=\"step\"><span class=\"num\">3</span><b>The repair</b>Joints cut out and repointed, bad brick replaced, the crown rebuilt, and the flashing reset.</div><div class=\"step\"><span class=\"num\">4</span><b>Walkthrough</b>We show you what was fixed and what to check each spring.</div></div>"
       },
       {
-        "html": "<p>For new chimney work, see our <a href=\"/new-chimneys/\">new chimneys and rebuilds</a> page, and the <a href=\"/projects/\">project gallery</a>.</p>"
-      },
-      {},
-      {
-        "h2": "Photos of our work"
-      },
-      {
-        "p": "Chimney Repair by Rock Works Masonry — real jobs, photographed by our crew."
+        "h2": "Chimney work we have done"
       },
       {
         "html": "<div class=\"photo-strip\"><figure><img src=\"/assets/img/chimney.jpg\" alt=\"Stone chimney on a Western New York home\" loading=\"lazy\"><figcaption>Stone chimney on a Western New York home.</figcaption></figure><figure><img src=\"/assets/facebook/chimney-under-construction.jpg\" alt=\"Chimney rebuild in progress\" loading=\"lazy\"><figcaption>Chimney rebuild in progress.</figcaption></figure></div>"
-      },
-      {
-        "h2": "How it works"
-      },
-      {
-        "p": "The same four steps on every job, so you know what happens next."
-      },
-      {
-        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free on-site visit</b>We come out, look at the job in person, and talk through what you want.</div><div class=\"step\"><span class=\"num\">2</span><b>Written estimate</b>You get the price in writing — what is included, and what is not.</div><div class=\"step\"><span class=\"num\">3</span><b>The build</b>John and his crew build it, with the base, drainage, and materials done right for Western New York winters.</div><div class=\"step\"><span class=\"num\">4</span><b>Final walkthrough</b>We walk the finished job with you before we call it done.</div></div>"
       },
       {
         "h2": "Questions homeowners ask"
       },
       {
         "faq": [
-          {
-            "q": "How much does chimney repair cost in Springville, NY?",
-            "a": "<p>Tuckpointing a chimney typically runs $650 to $2,500. A new crown usually runs $1,000 to $3,000, and new flashing $500 to $1,500. Rebuilding the top of the chimney from the roofline up usually runs $3,000 to $8,000. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number. <a href=\"/cost-estimator/?project=chimney\">Try our cost estimator &rarr;</a></p>"
-          },
           {
             "q": "How do I know if my chimney needs tuckpointing or a rebuild?",
             "a": "<p>If the mortar joints are failing but the brick is still solid, tuckpointing is usually enough. If the brick itself is spalling, the chimney leans, or the flue is cracked through, a rebuild is the honest answer. We look at the whole chimney and tell you which one it is before you spend anything.</p>"
@@ -1874,16 +1763,8 @@
             "a": "<p>Most chimney leaks come from the crown, the cap, or the flashing — not from the brick itself. Water gets in at the top or at the joint where the chimney meets the roof, then shows up as a stain on the ceiling below. Finding the real entry point is the whole job.</p>"
           },
           {
-            "q": "How long does a chimney repair take?",
-            "a": "<p>Most chimney repairs take 1 to 3 days on site. A top-of-chimney rebuild usually takes 2 to 5 days. We give you a real schedule in writing before we start.</p>"
-          },
-          {
             "q": "Do I need a permit for chimney repair?",
             "a": "<p>Repointing, crown repair, and flashing usually do not need a permit. Rebuilding a chimney, relining a flue, or changing how a fireplace or stove vents usually does. We check with your town before we start.</p>"
-          },
-          {
-            "q": "Do you warranty chimney repair work?",
-            "a": "<p>Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty.</p>"
           },
           {
             "q": "Is a leaning chimney dangerous?",
@@ -1902,6 +1783,24 @@
             "a": "<p>Small repairs, yes, on dry days above freezing. Mortar needs warmth to cure, so larger repointing and rebuilds wait for spring unless the chimney is unsafe.</p>"
           }
         ]
+      },
+      {
+        "h2": "Related services"
+      },
+      {
+        "html": "<div class=\"rel-grid\"><a class=\"rel\" href=\"/new-chimneys/\"><img src=\"/assets/facebook/chimney-under-construction.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>New Chimneys & Rebuilds</b><span>Full and partial chimney rebuilds and brand-new chimneys.</span></span></a><a class=\"rel\" href=\"/fireplaces/\"><img src=\"/assets/facebook/interior-stone-fireplace.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Fireplaces</b><span>Indoor and outdoor fireplaces, refacing, and stone surrounds.</span></span></a><a class=\"rel\" href=\"/restoration/\"><img src=\"/assets/img/stone-steps-house-entry.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Masonry Restoration</b><span>Repairing older brick and stone so it lasts another generation.</span></span></a></div>"
+      },
+      {
+        "h2": "Guides and tools"
+      },
+      {
+        "html": "<ul class=\"guide-list\"><li><a href=\"/cost-estimator/?project=chimney\">Cost estimator: typical chimney repair prices in a minute</a></li><li><a href=\"/blog/tuckpointing-vs-rebuilding/\">Tuckpointing vs. Rebuilding: How to Tell Which Your Chimney Needs</a></li><li><a href=\"/blog/chimney-rebuild-cost-western-ny/\">How Much Does a Chimney Rebuild Cost in Western NY?</a></li><li><a href=\"/blog/how-to-choose-a-mason-western-ny/\">How to Choose a Mason in Western New York</a></li></ul>"
+      },
+      {
+        "h2": "Where we work"
+      },
+      {
+        "html": "<p>We build and repair chimneys across Erie County and northern Cattaraugus County. Pick your town for local permits, ground, and timing:</p><p class=\"town-line\"><a href=\"/springville-ny/\">Springville</a> <span class=\"sep\">&middot;</span> <a href=\"/east-aurora-ny/\">East Aurora</a> <span class=\"sep\">&middot;</span> <a href=\"/orchard-park-ny/\">Orchard Park</a> <span class=\"sep\">&middot;</span> <a href=\"/hamburg-ny/\">Hamburg</a> <span class=\"sep\">&middot;</span> <a href=\"/colden-ny/\">Colden</a> <span class=\"sep\">&middot;</span> <a href=\"/boston-ny/\">Boston</a> <span class=\"sep\">&middot;</span> <a href=\"/ellicottville-ny/\">Ellicottville</a> <span class=\"sep\">&middot;</span> <a href=\"/service-area/\">All towns we serve</a></p>"
       },
       {},
       {
@@ -2034,22 +1933,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How much does a chimney rebuild cost in Western NY?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A partial rebuild from the roofline up typically runs $3,000 to $8,000. A full rebuild from the ground up usually runs $10,000 to $25,000 or more, depending on the height, the brick or stone, the flue liner, and how hard the chimney is to reach. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does a chimney rebuild take?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A partial rebuild usually takes 2 to 5 days on site. A full rebuild usually takes 1 to 3 weeks, including inspections. We give you a real schedule in writing before we start."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Can you match the brick on my house?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -2070,14 +1953,6 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Usually yes. A rebuilt or new chimney is structural work, and Southtowns towns generally require a building permit and an inspection under the New York State Uniform Code. We check with your town before we start."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you warranty a rebuilt chimney?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty."
             }
           },
           {
@@ -2178,19 +2053,28 @@
         "html": "<ul class=\"checklist\"><li>Brick that is spalling — flaking, chipping, or crumbling — across a large area, not just one or two bricks.</li><li>Mortar joints that are gone all the way through, so you can see daylight between bricks.</li><li>A chimney that leans or has shifted away from the house.</li><li>A flue liner that is cracked, collapsed, or missing pieces.</li><li>A chimney that has been repaired more than once and keeps failing in the same places.</li><li>Water damage inside the house that keeps coming back after the flashing and crown were already fixed.</li></ul>"
       },
       {
-        "h2": "Why cheap work fails in Western New York"
+        "h2": "Why rebuilt chimneys fail when done cheap"
       },
       {
         "html": "<p>A chimney is the most exposed piece of masonry on a house. It takes rain, snow, and wind from every direction, and it goes through more freeze-thaw cycles than any wall — because it is surrounded by cold air on all sides, it freezes faster and stays frozen longer.</p><p>That is why a rebuild done cheap fails first. A shallow footing, the wrong mortar, a flat crown with no drip edge, or flashing that is caulked instead of stepped — any one of those lets water in, and in this climate water in masonry is a countdown, not a maybe.</p><p>A rebuild also has to match the house. The brick or stone, the mortar color, the cap, and the height all have to look like they belong there. A chimney that looks wrong from the street is a rebuild that did not finish the job.</p>"
       },
       {
-        "h2": "How Rock Works builds it"
+        "h2": "How we rebuild a chimney"
       },
       {
         "html": "<p>We take the chimney down to sound masonry — sometimes that is the roofline, sometimes it is the ground — and rebuild it up from there, course by course, with the brick or stone matched to the house.</p><p>The crown is poured with a proper slope and drip edge, not a flat slab. The cap goes on to keep rain and animals out. The flue liner is checked and replaced if it is cracked. Flashing is stepped into the brick and sealed to the roof, so the joint is watertight for real, not just caulked over.</p><p>For new chimneys on new builds, we work from the plans and build the chimney as part of the house — footing, flue, and finish — so the chimney and the house move together instead of against each other.</p>"
       },
       {
-        "h2": "What it costs"
+        "h2": "Partial rebuild, full rebuild, or new chimney?"
+      },
+      {
+        "p": "How far down we go depends on where the sound masonry starts."
+      },
+      {
+        "html": "<div class=\"opt-grid\"><div class=\"opt\"><p class=\"opt-tag\">$3,000 – $8,000</p><h3>Partial rebuild</h3><p>The chimney taken down to the roofline and rebuilt from there, with a new crown, cap, and flashing.</p></div><div class=\"opt\"><p class=\"opt-tag\">$10,000 – $25,000+</p><h3>Full rebuild</h3><p>Taken down to the ground and rebuilt from the footing, usually with a new flue liner.</p></div><div class=\"opt\"><p class=\"opt-tag\">New homes and additions</p><h3>New chimney</h3><p>Built from the plans as part of the house, from the footing up, so the chimney and the house settle together.</p></div><div class=\"opt\"><p class=\"opt-tag\">Chimneys you no longer use</p><h3>Take it down</h3><p>A failing chimney you do not use can be taken down below the roofline and the roof patched. We tell you which costs less.</p></div></div>"
+      },
+      {
+        "h2": "What a chimney rebuild costs in the Southtowns"
       },
       {
         "p": "A partial rebuild from the roofline up typically runs $3,000 to $8,000. A full rebuild from the ground up usually runs $10,000 to $25,000 or more, depending on the height, the brick or stone, the flue liner, and how hard the chimney is to reach. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
@@ -2207,55 +2091,34 @@
         ]
       },
       {
-        "p": "The exact number comes from a free on-site visit — call <a href=\"tel:+17169846848\">(716) 984-6848</a> and we will come look at it in person."
+        "html": "<p class=\"cost-cta\"><a class=\"btn\" href=\"/cost-estimator/?project=chimney\">Estimate your chimney rebuild</a><a class=\"cost-call\" href=\"tel:+17169846848\">or call (716) 984-6848</a></p>"
       },
       {
-        "h2": "How long it takes"
+        "h2": "How long a chimney rebuild takes"
       },
       {
         "p": "A partial rebuild usually takes 2 to 5 days on site. A full rebuild usually takes 1 to 3 weeks, including inspections. Spring and summer book up first, so the earlier you call, the better your choice of dates."
       },
       {
-        "h2": "Recent work"
+        "h2": "From first visit to final inspection"
+      },
+      {
+        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free visit: repair or rebuild</b>We look at the brick, the mortar, the flue, and the lean, and tell you honestly which one you need.</div><div class=\"step\"><span class=\"num\">2</span><b>Estimate and permit</b>Price, scope, and our workmanship warranty in writing. A rebuild usually needs a town permit, and we check what yours requires.</div><div class=\"step\"><span class=\"num\">3</span><b>Down to sound masonry and back up</b>Rebuilt course by course in brick or stone matched to the house, with a sloped crown, cap, liner, and stepped flashing.</div><div class=\"step\"><span class=\"num\">4</span><b>Inspection and walkthrough</b>The town inspects, and we walk the finished chimney with you.</div></div>"
+      },
+      {
+        "h2": "Chimneys we have built"
       },
       {
         "p": "See the stone chimney in the photo above — a new chimney built as part of a home under construction, with matching stone veneer on the house."
       },
       {
-        "html": "<p>More rebuild photos, with town and scope, are coming as jobs are photographed.</p>"
-      },
-      {},
-      {
-        "h2": "Photos of our work"
-      },
-      {
-        "p": "New Chimneys & Chimney Rebuilds by Rock Works Masonry — real jobs, photographed by our crew."
-      },
-      {
         "html": "<div class=\"photo-strip\"><figure><img src=\"/assets/facebook/chimney-under-construction.jpg\" alt=\"Chimney rebuild in progress\" loading=\"lazy\"><figcaption>Chimney rebuild in progress.</figcaption></figure><figure><img src=\"/assets/img/chimney.jpg\" alt=\"Stone chimney on a Western New York home\" loading=\"lazy\"><figcaption>Stone chimney on a Western New York home.</figcaption></figure></div>"
-      },
-      {
-        "h2": "How it works"
-      },
-      {
-        "p": "The same four steps on every job, so you know what happens next."
-      },
-      {
-        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free on-site visit</b>We come out, look at the job in person, and talk through what you want.</div><div class=\"step\"><span class=\"num\">2</span><b>Written estimate</b>You get the price in writing — what is included, and what is not.</div><div class=\"step\"><span class=\"num\">3</span><b>The build</b>John and his crew build it, with the base, drainage, and materials done right for Western New York winters.</div><div class=\"step\"><span class=\"num\">4</span><b>Final walkthrough</b>We walk the finished job with you before we call it done.</div></div>"
       },
       {
         "h2": "Questions homeowners ask"
       },
       {
         "faq": [
-          {
-            "q": "How much does a chimney rebuild cost in Western NY?",
-            "a": "<p>A partial rebuild from the roofline up typically runs $3,000 to $8,000. A full rebuild from the ground up usually runs $10,000 to $25,000 or more, depending on the height, the brick or stone, the flue liner, and how hard the chimney is to reach. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number. <a href=\"/cost-estimator/?project=chimney\">Try our cost estimator &rarr;</a></p>"
-          },
-          {
-            "q": "How long does a chimney rebuild take?",
-            "a": "<p>A partial rebuild usually takes 2 to 5 days on site. A full rebuild usually takes 1 to 3 weeks, including inspections. We give you a real schedule in writing before we start.</p>"
-          },
           {
             "q": "Can you match the brick on my house?",
             "a": "<p>We match the brick or stone as closely as the material allows, including the mortar color. On older homes an exact match is not always possible, and we will tell you that before we start rather than after.</p>"
@@ -2267,10 +2130,6 @@
           {
             "q": "Do I need a permit for a chimney rebuild?",
             "a": "<p>Usually yes. A rebuilt or new chimney is structural work, and Southtowns towns generally require a building permit and an inspection under the New York State Uniform Code. We check with your town before we start.</p>"
-          },
-          {
-            "q": "Do you warranty a rebuilt chimney?",
-            "a": "<p>Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty.</p>"
           },
           {
             "q": "Do I need a new flue liner with a rebuild?",
@@ -2289,6 +2148,24 @@
             "a": "<p>We protect the roof while we work. The flashing is replaced as part of the job, and that is what keeps the chimney from leaking into the roof afterward.</p>"
           }
         ]
+      },
+      {
+        "h2": "Related services"
+      },
+      {
+        "html": "<div class=\"rel-grid\"><a class=\"rel\" href=\"/chimney-repair/\"><img src=\"/assets/img/chimney.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Chimney Repair</b><span>Tuckpointing, crowns, caps, flashing, liners, and leak diagnosis.</span></span></a><a class=\"rel\" href=\"/fireplaces/\"><img src=\"/assets/facebook/interior-stone-fireplace.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Fireplaces</b><span>Indoor and outdoor fireplaces, refacing, and stone surrounds.</span></span></a><a class=\"rel\" href=\"/stone-veneer/\"><img src=\"/assets/facebook/river-rock-veneer-home.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Stone Veneer & Cultured Stone</b><span>Veneer facades and cultured stone, styled for your home.</span></span></a></div>"
+      },
+      {
+        "h2": "Guides and tools"
+      },
+      {
+        "html": "<ul class=\"guide-list\"><li><a href=\"/cost-estimator/?project=chimney\">Cost estimator: typical chimney rebuild prices in a minute</a></li><li><a href=\"/blog/chimney-rebuild-cost-western-ny/\">How Much Does a Chimney Rebuild Cost in Western NY?</a></li><li><a href=\"/blog/tuckpointing-vs-rebuilding/\">Tuckpointing vs. Rebuilding: How to Tell Which Your Chimney Needs</a></li><li><a href=\"/blog/how-to-choose-a-mason-western-ny/\">How to Choose a Mason in Western New York</a></li></ul>"
+      },
+      {
+        "h2": "Where we work"
+      },
+      {
+        "html": "<p>We build and rebuild chimneys across Erie County and northern Cattaraugus County. Pick your town for local permits, ground, and timing:</p><p class=\"town-line\"><a href=\"/springville-ny/\">Springville</a> <span class=\"sep\">&middot;</span> <a href=\"/east-aurora-ny/\">East Aurora</a> <span class=\"sep\">&middot;</span> <a href=\"/orchard-park-ny/\">Orchard Park</a> <span class=\"sep\">&middot;</span> <a href=\"/hamburg-ny/\">Hamburg</a> <span class=\"sep\">&middot;</span> <a href=\"/colden-ny/\">Colden</a> <span class=\"sep\">&middot;</span> <a href=\"/boston-ny/\">Boston</a> <span class=\"sep\">&middot;</span> <a href=\"/ellicottville-ny/\">Ellicottville</a> <span class=\"sep\">&middot;</span> <a href=\"/service-area/\">All towns we serve</a></p>"
       },
       {},
       {
@@ -2421,14 +2298,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How much does stone veneer cost in Western NY?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Installed stone veneer typically runs $18 to $35 per square foot for manufactured (cultured) stone and $30 to $50 per square foot for natural thin stone, including the drainage layer behind it. A front foundation skirt is often $3,000 to $8,000; a full facade costs considerably more. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "What is the difference between cultured stone and natural stone?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -2449,22 +2318,6 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "We match as closely as the material allows. On older stonework an exact match is not always possible, and we will tell you that honestly before we start."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does a veneer job take?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A foundation skirt or a front entry usually takes 2 to 5 days. A full front facade usually takes 1 to 3 weeks. We give you a real schedule in writing before we start."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you warranty stone veneer work?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty."
             }
           },
           {
@@ -2565,19 +2418,28 @@
         "html": "<ul class=\"checklist\"><li>A front facade that looks plain or dated next to the neighbors — stone gives a house a front it did not have.</li><li>Siding that is failing, or a lower level that takes a beating from snow, salt, and splashing.</li><li>A chimney or entry that looks unfinished against the rest of the house.</li><li>A new build or addition where the plan calls for stone and nobody has priced it yet.</li><li>Existing veneer that is cracking, bulging, or falling off — which usually means it was installed without proper drainage.</li></ul>"
       },
       {
-        "h2": "Why cheap work fails in Western New York"
+        "h2": "Why stone veneer falls off in Western New York"
       },
       {
         "html": "<p>Stone veneer fails in Western New York for one reason more than any other: water trapped behind it. If the wall behind the stone cannot drain and dry, water sits there, freezes, and pushes the stone off the wall — sometimes in whole sheets, a few winters after it looked perfect.</p><p>The fix is not better glue. It is a drainage plane, weep screeds, and flashing at every opening, so water that gets behind the stone has somewhere to go. That work is invisible when it is done, and it is the whole difference between veneer that lasts and veneer that falls off.</p><p>Freeze-thaw also punishes cheap cultured stone. Low-density stone soaks up water like a sponge and spalls in the first hard winter. The stone itself has to be dense enough for this climate, not just the right color.</p>"
       },
       {
-        "h2": "How Rock Works builds it"
+        "h2": "How we install stone veneer that stays on"
       },
       {
         "html": "<p>We start with the wall itself — what is behind it, how it drains, and where the flashing has to go. Veneer goes on a prepared wall, not straight onto whatever is there.</p><p>Stone is laid in a pattern that fits the house — the size, the color, and the mortar joints are chosen to look like the stone belongs there, not like a panel that was glued on. Corners get real corner pieces, not cut ends.</p><p>On a full-home veneer job, we work around the house in order so the pattern and the color stay consistent from the front to the back. On a facade, we tie the stone into the existing siding cleanly, with proper flashing at the joint.</p><p>Materials we use include natural stone and cultured stone in a range of profiles.</p>"
       },
       {
-        "h2": "What it costs"
+        "h2": "Cultured stone or natural stone?"
+      },
+      {
+        "p": "Both look like stone. They differ in weight, price, and how much they vary from piece to piece."
+      },
+      {
+        "html": "<div class=\"opt-grid\"><div class=\"opt\"><p class=\"opt-tag\">$18 – $35 / sq ft</p><h3>Cultured (manufactured) stone</h3><p>Lighter and more consistent in color and size. A good choice for full facades and new builds.</p></div><div class=\"opt\"><p class=\"opt-tag\">$30 – $50 / sq ft</p><h3>Natural thin stone</h3><p>Real stone cut thin for walls. Every piece is different, and it ages the way stone does.</p></div><div class=\"opt\"><p class=\"opt-tag\">Often $3,000 – $8,000</p><h3>Foundation skirt</h3><p>A band of stone along the foundation. One of the most popular jobs, and it changes the whole front of the house.</p></div><div class=\"opt\"><p class=\"opt-tag\">Smaller areas</p><h3>Entries, chimneys, and columns</h3><p>Stone on a front entry, a chimney, or porch columns to tie the house together.</p></div></div>"
+      },
+      {
+        "h2": "What stone veneer costs in the Southtowns"
       },
       {
         "p": "Installed stone veneer typically runs $18 to $35 per square foot for manufactured (cultured) stone and $30 to $50 per square foot for natural thin stone, including the drainage layer behind it. A front foundation skirt is often $3,000 to $8,000; a full facade costs considerably more. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
@@ -2594,48 +2456,34 @@
         ]
       },
       {
-        "p": "The exact number comes from a free on-site visit — call <a href=\"tel:+17169846848\">(716) 984-6848</a> and we will come look at it in person."
+        "html": "<p class=\"cost-cta\"><a class=\"btn\" href=\"/cost-estimator/?project=veneer\">Estimate your stone veneer</a><a class=\"cost-call\" href=\"tel:+17169846848\">or call (716) 984-6848</a></p>"
       },
       {
-        "h2": "How long it takes"
+        "h2": "How long a veneer job takes"
       },
       {
         "p": "A foundation skirt or a front entry usually takes 2 to 5 days. A full front facade usually takes 1 to 3 weeks. Spring and summer book up first, so the earlier you call, the better your choice of dates."
       },
       {
-        "h2": "Recent work"
+        "h2": "From bare wall to finished stone"
+      },
+      {
+        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free visit and wall check</b>We look at what is behind the wall, how it drains, and where flashing has to go.</div><div class=\"step\"><span class=\"num\">2</span><b>Stone choice and estimate</b>Profile, color, and mortar joint chosen with you, with the price, scope, and our workmanship warranty in writing.</div><div class=\"step\"><span class=\"num\">3</span><b>Prep the wall, then lay the stone</b>Siding off, drainage plane, weep screed, and flashing in, then the stone laid with real corner pieces.</div><div class=\"step\"><span class=\"num\">4</span><b>Clean-up and walkthrough</b>Mortar cleaned off the face, the site cleaned up, and a final walk around the house with you.</div></div>"
+      },
+      {
+        "h2": "Stone veneer we have installed"
       },
       {
         "html": "<p>Recent veneer work: a June 2026 home makeover in <a href=\"/projects/june-2026-home-makeover/\">Wolf Creek Country Ledge stone with Ascend board-and-batten siding</a>, and a July 2026 earth-blend river rock veneer on a country home — see the <a href=\"/projects/\">project gallery</a>.</p><figure><img src=\"/assets/img/flagstone-walkway-house.jpg\" alt=\"Flagstone walkway with garden beds leading to a home with stone veneer and a stone chimney\" loading=\"lazy\"><figcaption>Flagstone walkway leading to a home with stone veneer and a stone chimney.</figcaption></figure>"
       },
-      {},
-      {
-        "h2": "Photos of our work"
-      },
-      {
-        "p": "Stone Veneer & Cultured Stone by Rock Works Masonry — real jobs, photographed by our crew."
-      },
       {
         "html": "<div class=\"photo-strip\"><figure><img src=\"/assets/facebook/river-rock-veneer-home.jpg\" alt=\"River rock veneer on a home\" loading=\"lazy\"><figcaption>River rock veneer on a home.</figcaption></figure><figure><img src=\"/assets/facebook/june-2026-home-makeover-1.jpg\" alt=\"Wolf Creek Country Ledge stone home makeover, June 2026\" loading=\"lazy\"><figcaption>Wolf Creek Country Ledge stone home makeover, June 2026.</figcaption></figure><figure><img src=\"/assets/facebook/makeover-garage-after.jpg\" alt=\"Stone-faced garage and tower, June 2026\" loading=\"lazy\"><figcaption>Stone-faced garage and tower, June 2026.</figcaption></figure></div>"
-      },
-      {
-        "h2": "How it works"
-      },
-      {
-        "p": "The same four steps on every job, so you know what happens next."
-      },
-      {
-        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free on-site visit</b>We come out, look at the job in person, and talk through what you want.</div><div class=\"step\"><span class=\"num\">2</span><b>Written estimate</b>You get the price in writing — what is included, and what is not.</div><div class=\"step\"><span class=\"num\">3</span><b>The build</b>John and his crew build it, with the base, drainage, and materials done right for Western New York winters.</div><div class=\"step\"><span class=\"num\">4</span><b>Final walkthrough</b>We walk the finished job with you before we call it done.</div></div>"
       },
       {
         "h2": "Questions homeowners ask"
       },
       {
         "faq": [
-          {
-            "q": "How much does stone veneer cost in Western NY?",
-            "a": "<p>Installed stone veneer typically runs $18 to $35 per square foot for manufactured (cultured) stone and $30 to $50 per square foot for natural thin stone, including the drainage layer behind it. A front foundation skirt is often $3,000 to $8,000; a full facade costs considerably more. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number. <a href=\"/cost-estimator/?project=veneer\">Try our cost estimator &rarr;</a></p>"
-          },
           {
             "q": "What is the difference between cultured stone and natural stone?",
             "a": "<p>Natural stone is cut from real rock; cultured stone is manufactured to look like it. Cultured stone is lighter and usually costs less, and it comes in more consistent colors. Natural stone is heavier and every piece is different. Both can look right — the choice is about the look you want and what your wall can carry.</p>"
@@ -2647,14 +2495,6 @@
           {
             "q": "Can you match existing stone on my house?",
             "a": "<p>We match as closely as the material allows. On older stonework an exact match is not always possible, and we will tell you that honestly before we start.</p>"
-          },
-          {
-            "q": "How long does a veneer job take?",
-            "a": "<p>A foundation skirt or a front entry usually takes 2 to 5 days. A full front facade usually takes 1 to 3 weeks. We give you a real schedule in writing before we start.</p>"
-          },
-          {
-            "q": "Do you warranty stone veneer work?",
-            "a": "<p>Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty.</p>"
           },
           {
             "q": "Can stone veneer go over vinyl siding?",
@@ -2673,6 +2513,24 @@
             "a": "<p>Yes. A stone skirt along the foundation, a front entry, or columns are some of the most common veneer jobs, and they change the whole look of a house.</p>"
           }
         ]
+      },
+      {
+        "h2": "Related services"
+      },
+      {
+        "html": "<div class=\"rel-grid\"><a class=\"rel\" href=\"/restoration/\"><img src=\"/assets/img/stone-steps-house-entry.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Masonry Restoration</b><span>Repairing older brick and stone so it lasts another generation.</span></span></a><a class=\"rel\" href=\"/new-construction/\"><img src=\"/assets/img/stone-columns-in-front-of-house.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>New Construction Masonry</b><span>Brick, block, and stone for new homes and additions.</span></span></a><a class=\"rel\" href=\"/stone-mailboxes-columns/\"><img src=\"/assets/img/stone-mailbox.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Stone Mailboxes & Columns</b><span>Custom stone mailboxes and entry columns built for WNY winters.</span></span></a></div>"
+      },
+      {
+        "h2": "Guides and tools"
+      },
+      {
+        "html": "<ul class=\"guide-list\"><li><a href=\"/cost-estimator/?project=veneer\">Cost estimator: typical stone veneer prices in a minute</a></li><li><a href=\"/blog/stone-veneer-cost-western-ny/\">How Much Does Stone Veneer Cost in Western NY?</a></li><li><a href=\"/blog/how-to-choose-a-mason-western-ny/\">How to Choose a Mason in Western New York</a></li></ul>"
+      },
+      {
+        "h2": "Where we work"
+      },
+      {
+        "html": "<p>We build stone veneer across Erie County and northern Cattaraugus County. Pick your town for local permits, ground, and timing:</p><p class=\"town-line\"><a href=\"/springville-ny/\">Springville</a> <span class=\"sep\">&middot;</span> <a href=\"/east-aurora-ny/\">East Aurora</a> <span class=\"sep\">&middot;</span> <a href=\"/orchard-park-ny/\">Orchard Park</a> <span class=\"sep\">&middot;</span> <a href=\"/hamburg-ny/\">Hamburg</a> <span class=\"sep\">&middot;</span> <a href=\"/colden-ny/\">Colden</a> <span class=\"sep\">&middot;</span> <a href=\"/boston-ny/\">Boston</a> <span class=\"sep\">&middot;</span> <a href=\"/ellicottville-ny/\">Ellicottville</a> <span class=\"sep\">&middot;</span> <a href=\"/service-area/\">All towns we serve</a></p>"
       },
       {},
       {
@@ -2805,14 +2663,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How much does a fireplace cost in Western NY?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Refacing an existing indoor fireplace in stone typically runs $3,000 to $10,000. A new outdoor stone fireplace usually runs $8,000 to $25,000, and a new indoor masonry fireplace and chimney $15,000 to $35,000 or more. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Why does my fireplace smoke into the room?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -2833,22 +2683,6 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes — outdoor fireplaces in stone and brick, built with proper footings, caps, and flashing so they last through Western New York winters."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does a fireplace job take?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A refacing usually takes 2 to 5 days. A new outdoor fireplace usually takes 1 to 3 weeks; a new indoor fireplace and chimney 2 to 4 weeks. We give you a real schedule in writing before we start."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you warranty fireplace work?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty."
             }
           },
           {
@@ -2943,19 +2777,28 @@
         "html": "<ul class=\"checklist\"><li>Smoke coming into the room when you light a fire — a draft, flue, or chimney-height problem.</li><li>A fireplace surround that is dated, cracked, or just never looked like the rest of the room.</li><li>Loose or missing brick and mortar inside the firebox.</li><li>A firebox that is too shallow, too deep, or the wrong size for the opening.</li><li>An outdoor space with nowhere to gather — no fireplace, no fire pit, nothing to sit around.</li><li>A gas insert or a new firebox going into an old chimney that has not been checked.</li></ul>"
       },
       {
-        "h2": "Why cheap work fails in Western New York"
+        "h2": "Why fireplaces smoke and crumble"
       },
       {
-        "html": "<p>A fireplace that smokes is usually a fireplace that was built wrong — the firebox is the wrong size for the opening, the flue is too small, or the chimney is too short for the roofline. Paint and new doors will not fix a fireplace that cannot draw.</p><p>Outdoor fireplaces take the same beating as chimneys: rain and snow from every direction, and freeze-thaw cycles all winter. A stone fireplace with no cap, no proper crown, and flashing done as an afterthought will start shedding stone within a few winters.</p><p>Refacing is where most fireplaces go wrong cosmetically. Stone or tile stuck onto a surface that was not prepared for it comes off — and the surround ends up looking like a cover-up instead of a fireplace.</p>"
+        "html": "<p>A fireplace that smokes is usually a fireplace that was built wrong — the firebox is the wrong size for the opening, the flue is too small, or the <a href=\"/chimney-repair/\">chimney</a> is too short for the roofline. Paint and new doors will not fix a fireplace that cannot draw.</p><p>Outdoor fireplaces take the same beating as <a href=\"/chimney-repair/\">chimneys</a>: rain and snow from every direction, and freeze-thaw cycles all winter. A stone fireplace with no cap, no proper crown, and flashing done as an afterthought will start shedding stone within a few winters.</p><p>Refacing is where most fireplaces go wrong cosmetically. Stone or tile stuck onto a surface that was not prepared for it comes off — and the surround ends up looking like a cover-up instead of a fireplace.</p>"
       },
       {
-        "h2": "How Rock Works builds it"
+        "h2": "How we build and reface fireplaces"
       },
       {
-        "html": "<p>For a new fireplace, we build the firebox to the right proportions for the opening, so it draws properly — and we check the flue and the chimney above it, because a good firebox on a bad flue still smokes.</p><p>The surround is stone or brick chosen to fit the room: the size of the stones, the mortar joints, and the mantel all have to look like they belong there. On a refacing job, the old surface is prepared properly first, so the new stone stays on.</p><p>Outdoor fireplaces are built like small chimneys — proper footing, proper cap and crown, and flashing where the fireplace meets any roof or structure — so they stand up to Western New York winters instead of falling apart in them.</p>"
+        "html": "<p>For a new fireplace, we build the firebox to the right proportions for the opening, so it draws properly — and we check the flue and the <a href=\"/chimney-repair/\">chimney</a> above it, because a good firebox on a bad flue still smokes.</p><p>The surround is stone or brick chosen to fit the room: the size of the stones, the mortar joints, and the mantel all have to look like they belong there. On a refacing job, the old surface is prepared properly first, so the new stone stays on.</p><p>Outdoor fireplaces are built like small <a href=\"/chimney-repair/\">chimneys</a> — proper footing, proper cap and crown, and flashing where the fireplace meets any roof or structure — so they stand up to Western New York winters instead of falling apart in them.</p>"
       },
       {
-        "h2": "What it costs"
+        "h2": "Reface, build new, or go outdoors?"
+      },
+      {
+        "p": "Three kinds of fireplace work, priced very differently."
+      },
+      {
+        "html": "<div class=\"opt-grid\"><div class=\"opt\"><p class=\"opt-tag\">$3,000 – $10,000</p><h3>Reface an indoor fireplace</h3><p>New stone or brick over a properly prepared surround. The quickest way to change how a room looks.</p></div><div class=\"opt\"><p class=\"opt-tag\">$8,000 – $25,000</p><h3>New outdoor fireplace</h3><p>Built like a small chimney, with a real footing, crown, and cap, as the centerpiece of a patio.</p></div><div class=\"opt\"><p class=\"opt-tag\">$15,000 – $35,000+</p><h3>New indoor fireplace</h3><p>A masonry fireplace and chimney, with the firebox sized to the opening so it draws properly.</p></div><div class=\"opt\"><p class=\"opt-tag\">Masonry side</p><h3>Gas conversion or insert</h3><p>We check the firebox and handle the masonry. A licensed plumber runs the gas line.</p></div></div>"
+      },
+      {
+        "h2": "What a fireplace costs in the Southtowns"
       },
       {
         "p": "Refacing an existing indoor fireplace in stone typically runs $3,000 to $10,000. A new outdoor stone fireplace usually runs $8,000 to $25,000, and a new indoor masonry fireplace and chimney $15,000 to $35,000 or more. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
@@ -2972,51 +2815,31 @@
         ]
       },
       {
-        "p": "The exact number comes from a free on-site visit — call <a href=\"tel:+17169846848\">(716) 984-6848</a> and we will come look at it in person."
+        "html": "<p class=\"cost-cta\"><a class=\"btn\" href=\"/cost-estimator/?project=fireplace\">Estimate your fireplace</a><a class=\"cost-call\" href=\"tel:+17169846848\">or call (716) 984-6848</a></p>"
       },
       {
-        "h2": "How long it takes"
+        "h2": "How long a fireplace takes"
       },
       {
         "p": "A refacing usually takes 2 to 5 days. A new outdoor fireplace usually takes 1 to 3 weeks; a new indoor fireplace and chimney 2 to 4 weeks. Spring and summer book up first, so the earlier you call, the better your choice of dates."
       },
       {
-        "h2": "Recent work"
+        "h2": "From first visit to first fire"
       },
       {
-        "p": "Fireplace photos, including an interior stone fireplace with timber beams and outdoor fireplaces from recent jobs, are coming — the photos are on our Facebook Page and are being added to the site."
+        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free visit: firebox, flue, chimney</b>We look at the whole system, because a good firebox on a bad flue still smokes.</div><div class=\"step\"><span class=\"num\">2</span><b>Design and written estimate</b>Stone, mantel, and size chosen with you, with the price, scope, and our workmanship warranty in writing.</div><div class=\"step\"><span class=\"num\">3</span><b>Build or reface</b>Firebox built to the right proportions, or the old surface prepared so the new stone stays on.</div><div class=\"step\"><span class=\"num\">4</span><b>Inspection and first fire</b>New fireplaces are inspected before the first fire. Then we light it with you.</div></div>"
       },
       {
-        "html": "<p>See also our <a href=\"/fire-pits/\">fire pits and fire boulders</a> and <a href=\"/outdoor-kitchens/\">outdoor kitchens</a> pages for outdoor living work.</p>"
-      },
-      {},
-      {
-        "h2": "Photos of our work"
-      },
-      {
-        "p": "Fireplaces by Rock Works Masonry — real jobs, photographed by our crew."
+        "h2": "Fireplaces we have built"
       },
       {
         "html": "<div class=\"photo-strip\"><figure><img src=\"/assets/facebook/interior-stone-fireplace.jpg\" alt=\"Interior stone fireplace\" loading=\"lazy\"><figcaption>Interior stone fireplace.</figcaption></figure><figure><img src=\"/assets/facebook/outdoor-fireplace-2015.jpg\" alt=\"Outdoor stone fireplace\" loading=\"lazy\"><figcaption>Outdoor stone fireplace.</figcaption></figure><figure><img src=\"/assets/img/stone-fire-pit.jpg\" alt=\"Stone fire pit built by Rock Works Masonry\" loading=\"lazy\"><figcaption>Stone fire pit built by Rock Works Masonry.</figcaption></figure></div>"
-      },
-      {
-        "h2": "How it works"
-      },
-      {
-        "p": "The same four steps on every job, so you know what happens next."
-      },
-      {
-        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free on-site visit</b>We come out, look at the job in person, and talk through what you want.</div><div class=\"step\"><span class=\"num\">2</span><b>Written estimate</b>You get the price in writing — what is included, and what is not.</div><div class=\"step\"><span class=\"num\">3</span><b>The build</b>John and his crew build it, with the base, drainage, and materials done right for Western New York winters.</div><div class=\"step\"><span class=\"num\">4</span><b>Final walkthrough</b>We walk the finished job with you before we call it done.</div></div>"
       },
       {
         "h2": "Questions homeowners ask"
       },
       {
         "faq": [
-          {
-            "q": "How much does a fireplace cost in Western NY?",
-            "a": "<p>Refacing an existing indoor fireplace in stone typically runs $3,000 to $10,000. A new outdoor stone fireplace usually runs $8,000 to $25,000, and a new indoor masonry fireplace and chimney $15,000 to $35,000 or more. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number. <a href=\"/cost-estimator/?project=fireplace\">Try our cost estimator &rarr;</a></p>"
-          },
           {
             "q": "Why does my fireplace smoke into the room?",
             "a": "<p>Usually the firebox is the wrong size for the opening, the flue is too small, or the chimney is too short for the roofline. It is a design problem, not a cleaning problem — and it is fixable, but only by fixing the part that is actually wrong.</p>"
@@ -3028,14 +2851,6 @@
           {
             "q": "Do you build outdoor fireplaces?",
             "a": "<p>Yes — outdoor fireplaces in stone and brick, built with proper footings, caps, and flashing so they last through Western New York winters.</p>"
-          },
-          {
-            "q": "How long does a fireplace job take?",
-            "a": "<p>A refacing usually takes 2 to 5 days. A new outdoor fireplace usually takes 1 to 3 weeks; a new indoor fireplace and chimney 2 to 4 weeks. We give you a real schedule in writing before we start.</p>"
-          },
-          {
-            "q": "Do you warranty fireplace work?",
-            "a": "<p>Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty.</p>"
           },
           {
             "q": "Wood, gas, or an insert — which is right for me?",
@@ -3054,6 +2869,24 @@
             "a": "<p>Yes, in most towns. A new fireplace or chimney is inspected before you light the first fire. We build to code and schedule around it.</p>"
           }
         ]
+      },
+      {
+        "h2": "Related services"
+      },
+      {
+        "html": "<div class=\"rel-grid\"><a class=\"rel\" href=\"/chimney-repair/\"><img src=\"/assets/img/chimney.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Chimney Repair</b><span>Tuckpointing, crowns, caps, flashing, liners, and leak diagnosis.</span></span></a><a class=\"rel\" href=\"/fire-pits/\"><img src=\"/assets/facebook/fire-boulders-flames.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Fire Pits & Fire Boulders</b><span>Custom stone fire pits and natural fire boulders.</span></span></a><a class=\"rel\" href=\"/outdoor-kitchens/\"><img src=\"/assets/img/outdoor-kitchen-grill-island-umbrella.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Outdoor Kitchens & Pizza Ovens</b><span>Built-in grills, countertops, bars, and pizza ovens.</span></span></a></div>"
+      },
+      {
+        "h2": "Guides and tools"
+      },
+      {
+        "html": "<ul class=\"guide-list\"><li><a href=\"/cost-estimator/?project=fireplace\">Cost estimator: typical fireplace prices in a minute</a></li><li><a href=\"/blog/chimney-rebuild-cost-western-ny/\">How Much Does a Chimney Rebuild Cost in Western NY?</a></li><li><a href=\"/blog/tuckpointing-vs-rebuilding/\">Tuckpointing vs. Rebuilding: How to Tell Which Your Chimney Needs</a></li><li><a href=\"/blog/how-to-choose-a-mason-western-ny/\">How to Choose a Mason in Western New York</a></li></ul>"
+      },
+      {
+        "h2": "Where we work"
+      },
+      {
+        "html": "<p>We build fireplaces across Erie County and northern Cattaraugus County. Pick your town for local permits, ground, and timing:</p><p class=\"town-line\"><a href=\"/springville-ny/\">Springville</a> <span class=\"sep\">&middot;</span> <a href=\"/east-aurora-ny/\">East Aurora</a> <span class=\"sep\">&middot;</span> <a href=\"/orchard-park-ny/\">Orchard Park</a> <span class=\"sep\">&middot;</span> <a href=\"/hamburg-ny/\">Hamburg</a> <span class=\"sep\">&middot;</span> <a href=\"/colden-ny/\">Colden</a> <span class=\"sep\">&middot;</span> <a href=\"/boston-ny/\">Boston</a> <span class=\"sep\">&middot;</span> <a href=\"/ellicottville-ny/\">Ellicottville</a> <span class=\"sep\">&middot;</span> <a href=\"/service-area/\">All towns we serve</a></p>"
       },
       {},
       {
@@ -3186,14 +3019,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How much does masonry restoration cost in Western NY?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Small repairs and spot repointing typically run $500 to $3,000. Repointing a full wall or a whole house usually runs $5,000 to $20,000 or more, depending on how much wall there is, how deep the joints have failed, and how many bricks need replacing. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Can you match the mortar on my old house?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -3206,14 +3031,6 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Almost always, yes — and it keeps the character of the house. A wall has to be genuinely failing structurally before rebuilding makes more sense than restoring it, and we will tell you which one you have."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does a restoration job take?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Spot repairs usually take 1 to 3 days. Repointing a full wall or house usually takes 1 to 4 weeks, because good restoration is hand work. We give you a real schedule in writing before we start."
             }
           },
           {
@@ -3254,14 +3071,6 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Flaking, or spalling, brick usually has to be replaced one brick at a time, and the water that caused it has to be stopped. The wall around it can usually be repointed and saved."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I know if a wall needs restoration?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Mortar you can scratch out with a key, cracks that follow the joints in a stair-step pattern, loose or flaking brick, and white powder on the wall are all signs. Call us and we will look."
             }
           }
         ]
@@ -3324,19 +3133,28 @@
         "html": "<ul class=\"checklist\"><li>Mortar joints that are soft, sandy, or missing — especially on the weather side of the house.</li><li>Brick faces flaking or popping off, or whole bricks loose in the wall.</li><li>Staining, white deposits, or damp patches that do not dry out.</li><li>Cracks that step through the mortar joints, or a bulge in the wall.</li><li>Previous repairs that stand out — hard gray cement patches on a soft old wall, or mortar a different color than the rest.</li><li>A chimney, parapet, or foundation wall on an older home that has never been repointed.</li></ul>"
       },
       {
-        "h2": "Why cheap work fails in Western New York"
+        "h2": "Why old brick fails after a cheap repair"
       },
       {
         "html": "<p>The most common restoration mistake in Western New York is also the most expensive one: repointing an old wall with hard modern cement. Old brick is soft, and old mortar was soft lime that flexed with it. Hard cement does not flex — it traps moisture in the brick, and the brick face pops off. The wall ends up worse than before the repair.</p><p>The second mistake is sealing an old wall that needs to breathe. Old masonry manages moisture by letting it out. A coat of sealer traps it inside, and the next hard freeze does the damage behind a surface that looks fine.</p><p>Restoration is slow work done by hand, and it cannot be rushed. Cutting out old joints without damaging the brick, mixing mortar to match, and laying it so the joints look original — that is the job, and it is why restoration costs more per square foot than new work but far less than rebuilding the wall.</p>"
       },
       {
-        "h2": "How Rock Works builds it"
+        "h2": "How we restore older masonry"
       },
       {
         "html": "<p>We start by reading the wall: what mortar was used, what brick, how the wall was built, and what is actually failing. A wall that looks bad from the street is often sound underneath, and a wall that looks fine can be failing at the joints.</p><p>Failed joints are cut out by hand to a proper depth, and the new mortar is matched to the old — in strength, in color, and in joint profile. Soft lime mortar goes back on soft old brick. The repair should be hard to spot when we are done.</p><p>Where brick is too far gone to save, we replace it with brick matched as closely as possible, and we tell you honestly when an exact match is not available. Structural problems — a bulging wall, a failed lintel — get flagged before we start, not discovered halfway through.</p>"
       },
       {
-        "h2": "What it costs"
+        "h2": "What restoration covers"
+      },
+      {
+        "p": "Restoration is careful hand work. These are the jobs it is made of."
+      },
+      {
+        "html": "<div class=\"opt-grid\"><div class=\"opt\"><p class=\"opt-tag\">The core of it</p><h3>Repointing</h3><p>Failed joints cut out by hand and refilled with mortar matched in strength, color, and joint profile.</p></div><div class=\"opt\"><p class=\"opt-tag\">One brick at a time</p><h3>Brick replacement</h3><p>Spalled brick cut out and replaced with the closest match available, and the water that caused it stopped.</p></div><div class=\"opt\"><p class=\"opt-tag\">Soft mortar on soft brick</p><h3>Mortar matching</h3><p>Lime-based mortar on older homes, so the joint gives before the brick does.</p></div><div class=\"opt\"><p class=\"opt-tag\">Bulges and lintels</p><h3>Structural repair</h3><p>Bulging walls and failed lintels are flagged honestly and repaired before they get worse.</p></div></div>"
+      },
+      {
+        "h2": "What masonry restoration costs in the Southtowns"
       },
       {
         "p": "Small repairs and spot repointing typically run $500 to $3,000. Repointing a full wall or a whole house usually runs $5,000 to $20,000 or more, depending on how much wall there is, how deep the joints have failed, and how many bricks need replacing. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
@@ -3353,41 +3171,25 @@
         ]
       },
       {
-        "p": "The exact number comes from a free on-site visit — call <a href=\"tel:+17169846848\">(716) 984-6848</a> and we will come look at it in person."
+        "html": "<p class=\"cost-cta\"><a class=\"btn\" href=\"/cost-estimator/?project=restoration\">Estimate your restoration</a><a class=\"cost-call\" href=\"tel:+17169846848\">or call (716) 984-6848</a></p>"
       },
       {
-        "h2": "How long it takes"
+        "h2": "How long restoration takes"
       },
       {
         "p": "Spot repairs usually take 1 to 3 days. Repointing a full wall or house usually takes 1 to 4 weeks, because good restoration is hand work. Spring and summer book up first, so the earlier you call, the better your choice of dates."
       },
       {
-        "h2": "Recent work"
+        "h2": "From reading the wall to the last joint"
       },
       {
-        "p": "Restoration work, including older-home facades and chimney repairs, is photographed as jobs are completed."
+        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Read the wall</b>What mortar, what brick, how it was built, and what is actually failing.</div><div class=\"step\"><span class=\"num\">2</span><b>Estimate with a mortar plan</b>How much wall, which mortar, and which brick, with the price, scope, and our workmanship warranty in writing.</div><div class=\"step\"><span class=\"num\">3</span><b>Hand repointing and repair</b>Joints cut out without damaging the brick, new mortar packed and tooled to match, bad brick replaced.</div><div class=\"step\"><span class=\"num\">4</span><b>Walkthrough</b>We walk the wall with you. The repair should be hard to spot.</div></div>"
       },
       {
-        "html": "<p>See also our <a href=\"/stone-veneer/\">stone veneer</a> page and the <a href=\"/projects/june-2026-home-makeover/\">June 2026 home makeover</a> — Wolf Creek Country Ledge stone on an existing home.</p>"
-      },
-      {},
-      {
-        "h2": "Photos of our work"
-      },
-      {
-        "p": "Masonry Restoration by Rock Works Masonry — real jobs, photographed by our crew."
+        "h2": "Restoration and older-home work"
       },
       {
         "html": "<div class=\"photo-strip\"><figure><img src=\"/assets/img/stone-steps-house-entry.jpg\" alt=\"Stone steps at a house entry\" loading=\"lazy\"><figcaption>Stone steps at a house entry.</figcaption></figure><figure><img src=\"/assets/img/stone-columns.jpg\" alt=\"Stone columns with caps\" loading=\"lazy\"><figcaption>Stone columns with caps.</figcaption></figure><figure><img src=\"/assets/img/chimney.jpg\" alt=\"Stone chimney on a Western New York home\" loading=\"lazy\"><figcaption>Stone chimney on a Western New York home.</figcaption></figure></div>"
-      },
-      {
-        "h2": "How it works"
-      },
-      {
-        "p": "The same four steps on every job, so you know what happens next."
-      },
-      {
-        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free on-site visit</b>We come out, look at the job in person, and talk through what you want.</div><div class=\"step\"><span class=\"num\">2</span><b>Written estimate</b>You get the price in writing — what is included, and what is not.</div><div class=\"step\"><span class=\"num\">3</span><b>The build</b>John and his crew build it, with the base, drainage, and materials done right for Western New York winters.</div><div class=\"step\"><span class=\"num\">4</span><b>Final walkthrough</b>We walk the finished job with you before we call it done.</div></div>"
       },
       {
         "h2": "Questions homeowners ask"
@@ -3395,20 +3197,12 @@
       {
         "faq": [
           {
-            "q": "How much does masonry restoration cost in Western NY?",
-            "a": "<p>Small repairs and spot repointing typically run $500 to $3,000. Repointing a full wall or a whole house usually runs $5,000 to $20,000 or more, depending on how much wall there is, how deep the joints have failed, and how many bricks need replacing. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number. <a href=\"/cost-estimator/?project=restoration\">Try our cost estimator &rarr;</a></p>"
-          },
-          {
             "q": "Can you match the mortar on my old house?",
             "a": "<p>Yes — we match the mortar in strength, color, and joint style. That matters more than most people think: the wrong mortar on an old wall causes more damage than the repair fixes.</p>"
           },
           {
             "q": "Is restoration cheaper than rebuilding the wall?",
             "a": "<p>Almost always, yes — and it keeps the character of the house. A wall has to be genuinely failing structurally before rebuilding makes more sense than restoring it, and we will tell you which one you have.</p>"
-          },
-          {
-            "q": "How long does a restoration job take?",
-            "a": "<p>Spot repairs usually take 1 to 3 days. Repointing a full wall or house usually takes 1 to 4 weeks, because good restoration is hand work. We give you a real schedule in writing before we start.</p>"
           },
           {
             "q": "Will the repair be visible?",
@@ -3429,12 +3223,26 @@
           {
             "q": "My brick is flaking — can it be saved?",
             "a": "<p>Flaking, or spalling, brick usually has to be replaced one brick at a time, and the water that caused it has to be stopped. The wall around it can usually be repointed and saved.</p>"
-          },
-          {
-            "q": "How do I know if a wall needs restoration?",
-            "a": "<p>Mortar you can scratch out with a key, cracks that follow the joints in a stair-step pattern, loose or flaking brick, and white powder on the wall are all signs. Call us and we will look.</p>"
           }
         ]
+      },
+      {
+        "h2": "Related services"
+      },
+      {
+        "html": "<div class=\"rel-grid\"><a class=\"rel\" href=\"/chimney-repair/\"><img src=\"/assets/img/chimney.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Chimney Repair</b><span>Tuckpointing, crowns, caps, flashing, liners, and leak diagnosis.</span></span></a><a class=\"rel\" href=\"/stone-veneer/\"><img src=\"/assets/facebook/river-rock-veneer-home.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Stone Veneer & Cultured Stone</b><span>Veneer facades and cultured stone, styled for your home.</span></span></a><a class=\"rel\" href=\"/new-chimneys/\"><img src=\"/assets/facebook/chimney-under-construction.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>New Chimneys & Rebuilds</b><span>Full and partial chimney rebuilds and brand-new chimneys.</span></span></a></div>"
+      },
+      {
+        "h2": "Guides and tools"
+      },
+      {
+        "html": "<ul class=\"guide-list\"><li><a href=\"/cost-estimator/?project=restoration\">Cost estimator: typical restoration prices in a minute</a></li><li><a href=\"/blog/tuckpointing-vs-rebuilding/\">Tuckpointing vs. Rebuilding: How to Tell Which Your Chimney Needs</a></li><li><a href=\"/blog/how-to-choose-a-mason-western-ny/\">How to Choose a Mason in Western New York</a></li></ul>"
+      },
+      {
+        "h2": "Where we work"
+      },
+      {
+        "html": "<p>We build and restore older masonry across Erie County and northern Cattaraugus County. Pick your town for local permits, ground, and timing:</p><p class=\"town-line\"><a href=\"/springville-ny/\">Springville</a> <span class=\"sep\">&middot;</span> <a href=\"/east-aurora-ny/\">East Aurora</a> <span class=\"sep\">&middot;</span> <a href=\"/orchard-park-ny/\">Orchard Park</a> <span class=\"sep\">&middot;</span> <a href=\"/hamburg-ny/\">Hamburg</a> <span class=\"sep\">&middot;</span> <a href=\"/colden-ny/\">Colden</a> <span class=\"sep\">&middot;</span> <a href=\"/boston-ny/\">Boston</a> <span class=\"sep\">&middot;</span> <a href=\"/ellicottville-ny/\">Ellicottville</a> <span class=\"sep\">&middot;</span> <a href=\"/service-area/\">All towns we serve</a></p>"
       },
       {},
       {
@@ -3567,14 +3375,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How much does new construction masonry cost in Western NY?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "New-construction masonry is priced from the plans. As a rough guide, brick veneer typically runs $15 to $30 per square foot installed and natural stone veneer $30 to $50; foundations, chimneys, and fireplaces are priced as separate line items. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Do you work with builders, or directly with homeowners?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -3591,26 +3391,10 @@
           },
           {
             "@type": "Question",
-            "name": "How long does masonry take on a new build?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Masonry on a typical new home takes 1 to 4 weeks, scheduled around the framing, roofing, and the builder's timeline. We give you a real schedule in writing before we start."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Do you lay brick in winter?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Masonry can be done in cold weather with proper protection — heated enclosures and the right mortar. When it is too cold to cure properly, we say so rather than laying brick that will fail."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you warranty new construction masonry?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty."
             }
           },
           {
@@ -3708,22 +3492,22 @@
         "p": "If it is masonry on a new build, it is probably ours."
       },
       {
-        "html": "<ul class=\"checklist\"><li>Block foundations and foundation walls, laid to the plans and the frost line.</li><li>Brick and stone veneer on new homes, matched to the design.</li><li>New chimneys, built from the footing up with the house.</li><li>Fireplaces and fireplace surrounds in new builds.</li><li>Stone entry steps, columns, and piers.</li><li>Masonry for additions — tying new brick and stone into the existing house.</li></ul>"
+        "html": "<ul class=\"checklist\"><li>Block foundations and foundation walls, laid to the plans and the frost line.</li><li><a href=\"/stone-veneer/\">Brick and stone veneer</a> on new homes, matched to the design.</li><li><a href=\"/new-chimneys/\">New chimneys</a>, built from the footing up with the house.</li><li><a href=\"/fireplaces/\">Fireplaces and fireplace surrounds</a> in new builds.</li><li><a href=\"/stone-mailboxes-columns/\">Stone entry steps, columns, and piers</a>.</li><li>Masonry for additions — tying new brick and stone into the existing house.</li></ul>"
       },
       {
-        "h2": "Why cheap work fails in Western New York"
+        "h2": "Why new masonry fails in its first winters"
       },
       {
         "html": "<p>New masonry in Western New York lives or dies on the footing. A footing that is too shallow heaves in the first hard winter, and everything above it — the wall, the veneer, the chimney — moves with it. Footings here go below the frost line, and the base has to drain, or the wall will tell you about it within a year.</p><p>The other thing that kills new masonry is speed without curing. Mortar that freezes before it cures never reaches its strength, and brick laid in cold weather without protection comes back as a problem in the spring. A mason who will not lay brick in a January cold snap is protecting your house, not stalling your build.</p><p>Matching new work to an existing house is the hardest part of additions. The brick, the mortar color, and the joint style all have to be chosen so the addition looks like it was always there — and on older homes, an exact match is not always possible.</p>"
       },
       {
-        "h2": "How Rock Works builds it"
+        "h2": "How we work on a new build"
       },
       {
         "html": "<p>We work from the builder's plans and the schedule, and we coordinate with the other trades so the masonry is in at the right time — not holding up the framers, and not rushed because the roofers are waiting.</p><p>Foundations go in on proper footings, below the frost line, with drainage. Veneer goes on with the drainage plane and flashing it needs. Chimneys are built with the house, so the chimney and the house settle together.</p><p>For additions, we match the existing brick and mortar as closely as the material allows, and we tell the homeowner honestly when a perfect match is not possible — before the wall goes up, not after.</p>"
       },
       {
-        "h2": "What it costs"
+        "h2": "What new-construction masonry costs"
       },
       {
         "p": "New-construction masonry is priced from the plans. As a rough guide, brick veneer typically runs $15 to $30 per square foot installed and natural stone veneer $30 to $50; foundations, chimneys, and fireplaces are priced as separate line items. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
@@ -3740,51 +3524,34 @@
         ]
       },
       {
-        "p": "The exact number comes from a free on-site visit — call <a href=\"tel:+17169846848\">(716) 984-6848</a> and we will come look at it in person."
+        "html": "<p class=\"cost-cta\"><a class=\"btn\" href=\"/contact/?service=New%20Construction%20Masonry\">Send us your plans</a><a class=\"cost-call\" href=\"tel:+17169846848\">or call (716) 984-6848</a></p>"
       },
       {
-        "h2": "How long it takes"
+        "h2": "How long masonry takes on a new build"
       },
       {
         "p": "Masonry on a typical new home takes 1 to 4 weeks, scheduled around the framing, roofing, and the builder's timeline. Spring and summer book up first, so the earlier you call, the better your choice of dates."
       },
       {
-        "h2": "Recent work"
+        "h2": "From plans to final inspection"
+      },
+      {
+        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Plans and takeoff</b>We price the masonry from the builder's or architect's plans and flag details that will cause problems in this climate.</div><div class=\"step\"><span class=\"num\">2</span><b>Schedule with the builder</b>Masonry is timed around the framers and roofers, with the price, scope, and our workmanship warranty in writing.</div><div class=\"step\"><span class=\"num\">3</span><b>Footings, walls, and veneer</b>Footings below the frost line, then block, brick, stone, chimneys, and fireplaces as the house goes up.</div><div class=\"step\"><span class=\"num\">4</span><b>Inspections and punch list</b>We meet the inspections and walk the finished masonry with the builder and the owner.</div></div>"
+      },
+      {
+        "h2": "New-construction work"
       },
       {
         "p": "See the stone entry above — natural stone steps and boulder landscaping on a newly built home with stone veneer."
       },
       {
-        "html": "<p>More new-construction photos, with town and scope, are coming as jobs are photographed.</p>"
-      },
-      {},
-      {
-        "h2": "Photos of our work"
-      },
-      {
-        "p": "New Construction Masonry by Rock Works Masonry — real jobs, photographed by our crew."
-      },
-      {
         "html": "<div class=\"photo-strip\"><figure><img src=\"/assets/img/stone-columns-in-front-of-house.jpg\" alt=\"Stone columns at the front of a home\" loading=\"lazy\"><figcaption>Stone columns at the front of a home.</figcaption></figure><figure><img src=\"/assets/facebook/makeover-garage-after.jpg\" alt=\"Stone-faced garage and tower, June 2026\" loading=\"lazy\"><figcaption>Stone-faced garage and tower, June 2026.</figcaption></figure><figure><img src=\"/assets/facebook/river-rock-veneer-home.jpg\" alt=\"River rock veneer on a home\" loading=\"lazy\"><figcaption>River rock veneer on a home.</figcaption></figure></div>"
-      },
-      {
-        "h2": "How it works"
-      },
-      {
-        "p": "The same four steps on every job, so you know what happens next."
-      },
-      {
-        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free on-site visit</b>We come out, look at the job in person, and talk through what you want.</div><div class=\"step\"><span class=\"num\">2</span><b>Written estimate</b>You get the price in writing — what is included, and what is not.</div><div class=\"step\"><span class=\"num\">3</span><b>The build</b>John and his crew build it, with the base, drainage, and materials done right for Western New York winters.</div><div class=\"step\"><span class=\"num\">4</span><b>Final walkthrough</b>We walk the finished job with you before we call it done.</div></div>"
       },
       {
         "h2": "Questions homeowners ask"
       },
       {
         "faq": [
-          {
-            "q": "How much does new construction masonry cost in Western NY?",
-            "a": "<p>New-construction masonry is priced from the plans. As a rough guide, brick veneer typically runs $15 to $30 per square foot installed and natural stone veneer $30 to $50; foundations, chimneys, and fireplaces are priced as separate line items. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number.</p>"
-          },
           {
             "q": "Do you work with builders, or directly with homeowners?",
             "a": "<p>Both. We work from builders' plans on new homes, and directly with homeowners on additions and custom work.</p>"
@@ -3794,16 +3561,8 @@
             "a": "<p>We match as closely as the material allows — brick, mortar color, and joint style. On older homes an exact match is not always possible, and we will tell you that before we start.</p>"
           },
           {
-            "q": "How long does masonry take on a new build?",
-            "a": "<p>Masonry on a typical new home takes 1 to 4 weeks, scheduled around the framing, roofing, and the builder's timeline. We give you a real schedule in writing before we start.</p>"
-          },
-          {
             "q": "Do you lay brick in winter?",
             "a": "<p>Masonry can be done in cold weather with proper protection — heated enclosures and the right mortar. When it is too cold to cure properly, we say so rather than laying brick that will fail.</p>"
-          },
-          {
-            "q": "Do you warranty new construction masonry?",
-            "a": "<p>Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty.</p>"
           },
           {
             "q": "When does the mason come in on a new build?",
@@ -3822,6 +3581,24 @@
             "a": "<p>Yes. Matching a new addition to the existing house — brick, stone, mortar color, and joint style — is a big part of new-construction work.</p>"
           }
         ]
+      },
+      {
+        "h2": "Related services"
+      },
+      {
+        "html": "<div class=\"rel-grid\"><a class=\"rel\" href=\"/stone-veneer/\"><img src=\"/assets/facebook/river-rock-veneer-home.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Stone Veneer & Cultured Stone</b><span>Veneer facades and cultured stone, styled for your home.</span></span></a><a class=\"rel\" href=\"/new-chimneys/\"><img src=\"/assets/facebook/chimney-under-construction.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>New Chimneys & Rebuilds</b><span>Full and partial chimney rebuilds and brand-new chimneys.</span></span></a><a class=\"rel\" href=\"/fireplaces/\"><img src=\"/assets/facebook/interior-stone-fireplace.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Fireplaces</b><span>Indoor and outdoor fireplaces, refacing, and stone surrounds.</span></span></a></div>"
+      },
+      {
+        "h2": "Guides and tools"
+      },
+      {
+        "html": "<ul class=\"guide-list\"><li><a href=\"/blog/stone-veneer-cost-western-ny/\">How Much Does Stone Veneer Cost in Western NY?</a></li><li><a href=\"/blog/chimney-rebuild-cost-western-ny/\">How Much Does a Chimney Rebuild Cost in Western NY?</a></li><li><a href=\"/blog/how-to-choose-a-mason-western-ny/\">How to Choose a Mason in Western New York</a></li></ul>"
+      },
+      {
+        "h2": "Where we work"
+      },
+      {
+        "html": "<p>We build new-construction masonry across Erie County and northern Cattaraugus County. Pick your town for local permits, ground, and timing:</p><p class=\"town-line\"><a href=\"/springville-ny/\">Springville</a> <span class=\"sep\">&middot;</span> <a href=\"/east-aurora-ny/\">East Aurora</a> <span class=\"sep\">&middot;</span> <a href=\"/orchard-park-ny/\">Orchard Park</a> <span class=\"sep\">&middot;</span> <a href=\"/hamburg-ny/\">Hamburg</a> <span class=\"sep\">&middot;</span> <a href=\"/colden-ny/\">Colden</a> <span class=\"sep\">&middot;</span> <a href=\"/boston-ny/\">Boston</a> <span class=\"sep\">&middot;</span> <a href=\"/ellicottville-ny/\">Ellicottville</a> <span class=\"sep\">&middot;</span> <a href=\"/service-area/\">All towns we serve</a></p>"
       },
       {},
       {
@@ -3954,14 +3731,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How much does a pondless waterfall cost in Western NY?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A professionally built pondless waterfall typically runs $5,000 to $20,000, depending on its size, how much stone it takes, and how much digging the yard needs. A pond with fish and plants usually costs more than a pondless waterfall of the same size. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "What is a pondless waterfall?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -3982,22 +3751,6 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Ponds need depth for fish to overwinter and a winter plan for the pump and plumbing. Pondless waterfalls shut down for winter in an afternoon. We walk you through the shutdown for your feature when we build it."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does a water feature take to build?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A pondless waterfall usually takes 3 to 7 days. A larger pond usually takes 1 to 2 weeks. We give you a real schedule in writing before we start."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you warranty pond and waterfall work?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty."
             }
           },
           {
@@ -4095,22 +3848,22 @@
         "p": "Three options, three different yards."
       },
       {
-        "html": "<ul class=\"checklist\"><li>A pond — a real body of water with fish and plants, for a yard with room and a homeowner who wants it.</li><li>A waterfall — moving water over stone, usually built into a slope or a rock feature, with or without a pond below it.</li><li>A pondless waterfall — the sound and the sight of a waterfall, with the water disappearing into a hidden reservoir instead of a pond. Less upkeep, safer for kids and pets, and it works in a smaller yard.</li></ul>"
+        "html": "<div class=\"opt-grid\"><div class=\"opt\"><p class=\"opt-tag\">Fish and plants</p><h3>Pond</h3><p>A real body of water for a yard with room. Built deep enough for fish to overwinter.</p></div><div class=\"opt\"><p class=\"opt-tag\">Moving water over stone</p><h3>Waterfall</h3><p>Built into a slope or a rock feature, with or without a pond below it.</p></div><div class=\"opt\"><p class=\"opt-tag\">$5,000 – $20,000</p><h3>Pondless waterfall</h3><p>The sound and look of a waterfall, with the water dropping into a hidden reservoir. Less upkeep, safer for kids and pets, and it fits a smaller yard.</p></div></div>"
       },
       {
-        "h2": "Why cheap work fails in Western New York"
+        "h2": "Why water features fail in Western New York"
       },
       {
         "html": "<p>Water features in Western New York have to be built for a climate that freezes solid. A pond that is too shallow freezes through and kills the fish; a waterfall with no winter plan cracks its plumbing in the first hard freeze. The depth, the liner, and the winter shutdown are part of the design, not an afterthought.</p><p>The other failure is a water feature that looks like a pile of rocks with a hose in it. Natural stone has to be placed the way water actually flows over it — in steps, with the right sizes in the right places — or it reads as fake from ten feet away.</p><p>Leaks are the quiet killer. A liner pinched during the build, or a low edge that lets water escape, means a pond that always needs topping up and a waterfall that never runs right. The liner and the edge details are the whole job, and they are invisible when they are done well.</p>"
       },
       {
-        "h2": "How Rock Works builds it"
+        "h2": "How we build a water feature"
       },
       {
-        "html": "<p>We design the feature to the yard — the slope, the sun, the size, and how close it sits to the patio, so you hear the water from where you actually sit.</p><p>The liner goes in protected, with the edges set so water stays in the system. Stone is placed in the order water flows, so the waterfall looks like it has always been there. The pump is sized to the feature and placed for service, not buried where nobody can reach it.</p><p>A pondless waterfall uses a hidden reservoir under the gravel at the bottom — the water falls, disappears, and is pumped back to the top. No open water to maintain, no safety worry, and it can be shut down for winter in an afternoon.</p><p>Ponds get the depth they need for fish to overwinter, and a winter plan — a de-icer or a shutdown routine — so the first hard freeze does not undo the whole job.</p>"
+        "html": "<p>We design the feature to the yard — the slope, the sun, the size, and how close it sits to the <a href=\"/flagstone-patios/\">patio</a>, so you hear the water from where you actually sit.</p><p>The liner goes in protected, with the edges set so water stays in the system. Stone is placed in the order water flows, so the waterfall looks like it has always been there. The pump is sized to the feature and placed for service, not buried where nobody can reach it.</p><p>A pondless waterfall uses a hidden reservoir under the gravel at the bottom — the water falls, disappears, and is pumped back to the top. No open water to maintain, no safety worry, and it can be shut down for winter in an afternoon.</p><p>Ponds get the depth they need for fish to overwinter, and a winter plan — a de-icer or a shutdown routine — so the first hard freeze does not undo the whole job.</p>"
       },
       {
-        "h2": "What it costs"
+        "h2": "What a water feature costs in the Southtowns"
       },
       {
         "p": "A professionally built pondless waterfall typically runs $5,000 to $20,000, depending on its size, how much stone it takes, and how much digging the yard needs. A pond with fish and plants usually costs more than a pondless waterfall of the same size. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
@@ -4127,48 +3880,34 @@
         ]
       },
       {
-        "p": "The exact number comes from a free on-site visit — call <a href=\"tel:+17169846848\">(716) 984-6848</a> and we will come look at it in person."
+        "html": "<p class=\"cost-cta\"><a class=\"btn\" href=\"/cost-estimator/?project=waterfall\">Estimate your waterfall</a><a class=\"cost-call\" href=\"tel:+17169846848\">or call (716) 984-6848</a></p>"
       },
       {
-        "h2": "How long it takes"
+        "h2": "How long a water feature takes"
       },
       {
         "p": "A pondless waterfall usually takes 3 to 7 days. A larger pond usually takes 1 to 2 weeks. Spring and summer book up first, so the earlier you call, the better your choice of dates."
       },
       {
-        "h2": "Recent work"
+        "h2": "From first visit to the first sound of water"
+      },
+      {
+        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free visit: slope, sun, and seating</b>We look at where the water will sit and where you will sit, so you hear it from the patio.</div><div class=\"step\"><span class=\"num\">2</span><b>Design and written estimate</b>Pond, waterfall, or pondless, with the price, scope, and our workmanship warranty in writing.</div><div class=\"step\"><span class=\"num\">3</span><b>Dig, liner, stone, and pump</b>The liner goes in protected, stone is placed the way water flows, and the pump is set where it can be serviced.</div><div class=\"step\"><span class=\"num\">4</span><b>Start-up and winter lesson</b>We start it up with you and show you the fall shutdown and spring start-up.</div></div>"
+      },
+      {
+        "h2": "Water features we have built"
       },
       {
         "html": "<p>See the pondless waterfall above, and more water features in the <a href=\"/projects/\">project gallery</a>.</p><figure><img src=\"/assets/img/pool-raised-stone-spa.jpg\" alt=\"Backyard pool with a raised circular stone spa and stone coping\" loading=\"lazy\"><figcaption>Backyard pool with a raised circular stone spa and stone coping.</figcaption></figure>"
       },
-      {},
-      {
-        "h2": "Photos of our work"
-      },
-      {
-        "p": "Ponds & Waterfalls by Rock Works Masonry — real jobs, photographed by our crew."
-      },
       {
         "html": "<div class=\"photo-strip\"><figure><img src=\"/assets/img/pondless-waterfall.jpg\" alt=\"Pondless waterfall over natural stone\" loading=\"lazy\"><figcaption>Pondless waterfall over natural stone.</figcaption></figure><figure><img src=\"/assets/img/pool-raised-stone-spa.jpg\" alt=\"Raised circular stone spa beside a pool\" loading=\"lazy\"><figcaption>Raised circular stone spa beside a pool.</figcaption></figure><figure><img src=\"/assets/img/flagstone-patio-with-landscape.jpg\" alt=\"Flagstone patio framed by new landscaping\" loading=\"lazy\"><figcaption>Flagstone patio framed by new landscaping.</figcaption></figure></div>"
-      },
-      {
-        "h2": "How it works"
-      },
-      {
-        "p": "The same four steps on every job, so you know what happens next."
-      },
-      {
-        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free on-site visit</b>We come out, look at the job in person, and talk through what you want.</div><div class=\"step\"><span class=\"num\">2</span><b>Written estimate</b>You get the price in writing — what is included, and what is not.</div><div class=\"step\"><span class=\"num\">3</span><b>The build</b>John and his crew build it, with the base, drainage, and materials done right for Western New York winters.</div><div class=\"step\"><span class=\"num\">4</span><b>Final walkthrough</b>We walk the finished job with you before we call it done.</div></div>"
       },
       {
         "h2": "Questions homeowners ask"
       },
       {
         "faq": [
-          {
-            "q": "How much does a pondless waterfall cost in Western NY?",
-            "a": "<p>A professionally built pondless waterfall typically runs $5,000 to $20,000, depending on its size, how much stone it takes, and how much digging the yard needs. A pond with fish and plants usually costs more than a pondless waterfall of the same size. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number. <a href=\"/cost-estimator/?project=waterfall\">Try our cost estimator &rarr;</a></p>"
-          },
           {
             "q": "What is a pondless waterfall?",
             "a": "<p>It is a waterfall without a pond. The water falls over natural stone and disappears into a hidden reservoir under the gravel, then a pump sends it back to the top. You get the sound and the look of a waterfall, with far less upkeep than a pond — and no open water.</p>"
@@ -4180,14 +3919,6 @@
           {
             "q": "How do I winterize a water feature?",
             "a": "<p>Ponds need depth for fish to overwinter and a winter plan for the pump and plumbing. Pondless waterfalls shut down for winter in an afternoon. We walk you through the shutdown for your feature when we build it.</p>"
-          },
-          {
-            "q": "How long does a water feature take to build?",
-            "a": "<p>A pondless waterfall usually takes 3 to 7 days. A larger pond usually takes 1 to 2 weeks. We give you a real schedule in writing before we start.</p>"
-          },
-          {
-            "q": "Do you warranty pond and waterfall work?",
-            "a": "<p>Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty.</p>"
           },
           {
             "q": "How much upkeep does a pondless waterfall need?",
@@ -4206,6 +3937,24 @@
             "a": "<p>Yes — fill it, check the pump, and clear out the winter debris. It takes about an hour, and we show you how when we build it.</p>"
           }
         ]
+      },
+      {
+        "h2": "Related services"
+      },
+      {
+        "html": "<div class=\"rel-grid\"><a class=\"rel\" href=\"/flagstone-patios/\"><img src=\"/assets/img/flagstone-patio-with-fire-pit.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Flagstone Patios & Hardscapes</b><span>Flagstone patios, walkways, and full backyard hardscape.</span></span></a><a class=\"rel\" href=\"/fire-pits/\"><img src=\"/assets/facebook/fire-boulders-flames.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Fire Pits & Fire Boulders</b><span>Custom stone fire pits and natural fire boulders.</span></span></a><a class=\"rel\" href=\"/outdoor-kitchens/\"><img src=\"/assets/img/outdoor-kitchen-grill-island-umbrella.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Outdoor Kitchens & Pizza Ovens</b><span>Built-in grills, countertops, bars, and pizza ovens.</span></span></a></div>"
+      },
+      {
+        "h2": "Guides and tools"
+      },
+      {
+        "html": "<ul class=\"guide-list\"><li><a href=\"/cost-estimator/?project=waterfall\">Cost estimator: typical water feature prices in a minute</a></li><li><a href=\"/blog/what-is-pondless-waterfall/\">What Is a Pondless Waterfall — and Is It Right for Your Yard?</a></li><li><a href=\"/blog/how-to-choose-a-mason-western-ny/\">How to Choose a Mason in Western New York</a></li></ul>"
+      },
+      {
+        "h2": "Where we work"
+      },
+      {
+        "html": "<p>We build ponds and waterfalls across Erie County and northern Cattaraugus County. Pick your town for local permits, ground, and timing:</p><p class=\"town-line\"><a href=\"/springville-ny/\">Springville</a> <span class=\"sep\">&middot;</span> <a href=\"/east-aurora-ny/\">East Aurora</a> <span class=\"sep\">&middot;</span> <a href=\"/orchard-park-ny/\">Orchard Park</a> <span class=\"sep\">&middot;</span> <a href=\"/hamburg-ny/\">Hamburg</a> <span class=\"sep\">&middot;</span> <a href=\"/colden-ny/\">Colden</a> <span class=\"sep\">&middot;</span> <a href=\"/boston-ny/\">Boston</a> <span class=\"sep\">&middot;</span> <a href=\"/ellicottville-ny/\">Ellicottville</a> <span class=\"sep\">&middot;</span> <a href=\"/service-area/\">All towns we serve</a></p>"
       },
       {},
       {
@@ -4338,14 +4087,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How much does a stone mailbox cost in Western NY?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A stone mailbox on a proper footing typically runs $1,500 to $4,000. Stone entry columns usually run $1,500 to $4,000 each, depending on the height, the stone, and whether they get caps, lights, or a house number. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Will a stone mailbox survive winter?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -4362,26 +4103,10 @@
           },
           {
             "@type": "Question",
-            "name": "How long does a stone mailbox take to build?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A single stone mailbox usually takes 1 to 2 days, plus a few days for the footing and mortar to cure before the box goes on. A pair of entry columns usually takes 2 to 4 days. We give you a real schedule in writing before we start."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Do I need a permit for a stone mailbox?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Most towns do not require a permit for a mailbox, but it sits in the road right-of-way, so it has to meet Postal Service rules: the bottom of the box 41 to 45 inches above the road, and its front 6 to 8 inches back from the curb or road edge. Towns generally are not responsible if a plow hits a mailbox in the right-of-way — one more reason to build it solid."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you warranty mailbox and column work?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty."
             }
           },
           {
@@ -4406,14 +4131,6 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes. Lights, house numbers, a newspaper slot, and caps can all be built in. Lights need power run to the mailbox, which we plan for."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can you match my mailbox to the house?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes — we match the stone and mortar to the house, the chimney, or the entry columns, so it all looks like one property."
             }
           }
         ]
@@ -4482,19 +4199,28 @@
         "html": "<ul class=\"checklist\"><li>Harsh winters: snow, ice, and freeze-thaw crack and lean a regular mailbox post within a few seasons.</li><li>Windstorms: a wood or metal post bends or snaps; a stone column does not move.</li><li>Plows and cars: there are instances when an automobile damages a mailbox — a stone mailbox takes the hit and keeps standing.</li><li>Curb appeal: a stone mailbox or a pair of stone columns at the entry makes the whole front of the house look better.</li><li>Matching the house: stone columns can be built to match the stone on the house, the chimney, or the entry.</li></ul>"
       },
       {
-        "h2": "Why cheap work fails in Western New York"
+        "h2": "Why stone mailboxes lean and crack"
       },
       {
         "html": "<p>A stone mailbox fails the same way every other piece of masonry fails here: from the footing. A column set on a shallow base heaves in the first winter and leans a little more every year after. A proper footing, below the frost line, is what keeps a stone mailbox plumb for decades.</p><p>The other failure is a mailbox box that is not set right — too high, too low, or not level, so the door does not close and the mail gets wet. The stone is the pretty part; the box has to work.</p><p>Salt is the quiet enemy. Road salt splashes onto the base of the column all winter, and the wrong mortar or the wrong stone will show it. The materials have to be chosen for a roadside in Western New York, not for a garden.</p>"
       },
       {
-        "h2": "How Rock Works builds it"
+        "h2": "How we build a stone mailbox"
       },
       {
         "html": "<p>We build the column on a proper footing, below the frost line, so it stays straight through freeze-thaw winters. The stone is laid to match the house — or to the style you choose — with the mortar joints finished clean.</p><p>The mailbox itself is set at the right height and level, with a door that closes properly and keeps the mail dry. The cap goes on to shed water, so the top of the column does not soak up rain and snow.</p><p>Entry columns are built the same way, in pairs, sized to the driveway and the house — with the option of lighting or a pier cap to finish them.</p>"
       },
       {
-        "h2": "What it costs"
+        "h2": "Mailbox, columns, and finishing touches"
+      },
+      {
+        "p": "Built one at a time, to match the house."
+      },
+      {
+        "html": "<div class=\"opt-grid\"><div class=\"opt\"><p class=\"opt-tag\">$1,500 – $4,000</p><h3>Stone mailbox</h3><p>A stone column on a footing below the frost line, with the box set at the Postal Service height.</p></div><div class=\"opt\"><p class=\"opt-tag\">$1,500 – $4,000 each</p><h3>Entry columns</h3><p>Pairs of stone columns at the driveway or walkway, sized to the entry and the house.</p></div><div class=\"opt\"><p class=\"opt-tag\">Built in</p><h3>Lights and house numbers</h3><p>Lights, a carved or cast house number, a newspaper slot, and caps. Lights need power, which we plan for.</p></div><div class=\"opt\"><p class=\"opt-tag\">One property</p><h3>Matched to the house</h3><p>Stone and mortar matched to the house, the chimney, or the entry, so it all looks like it belongs.</p></div></div>"
+      },
+      {
+        "h2": "What a stone mailbox costs in the Southtowns"
       },
       {
         "p": "A stone mailbox on a proper footing typically runs $1,500 to $4,000. Stone entry columns usually run $1,500 to $4,000 each, depending on the height, the stone, and whether they get caps, lights, or a house number. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number."
@@ -4511,48 +4237,34 @@
         ]
       },
       {
-        "p": "The exact number comes from a free on-site visit — call <a href=\"tel:+17169846848\">(716) 984-6848</a> and we will come look at it in person."
+        "html": "<p class=\"cost-cta\"><a class=\"btn\" href=\"/cost-estimator/?project=mailbox\">Estimate your mailbox or columns</a><a class=\"cost-call\" href=\"tel:+17169846848\">or call (716) 984-6848</a></p>"
       },
       {
-        "h2": "How long it takes"
+        "h2": "How long a stone mailbox takes"
       },
       {
         "p": "A single stone mailbox usually takes 1 to 2 days, plus a few days for the footing and mortar to cure before the box goes on. A pair of entry columns usually takes 2 to 4 days. Spring and summer book up first, so the earlier you call, the better your choice of dates."
       },
       {
-        "h2": "Recent work"
+        "h2": "From first visit to first delivery"
+      },
+      {
+        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free visit and placement</b>We check the spot against the Postal Service height and setback rules and the road edge.</div><div class=\"step\"><span class=\"num\">2</span><b>Stone choice and estimate</b>Stone, cap, and any lights or numbers, with the price, scope, and our workmanship warranty in writing.</div><div class=\"step\"><span class=\"num\">3</span><b>Footing, stone, and cap</b>A footing below the frost line, the column laid in stone, and a cap that sheds water.</div><div class=\"step\"><span class=\"num\">4</span><b>Cure, set the box, walkthrough</b>The mortar cures for a few days, then the box goes on level with a door that closes.</div></div>"
+      },
+      {
+        "h2": "Stone mailboxes and columns we have built"
       },
       {
         "html": "<p>See the stone columns above, and more in the <a href=\"/projects/\">project gallery</a>.</p><figure><img src=\"/assets/img/stone-mailbox.jpg\" alt=\"Custom stone mailbox built by Rock Works Masonry\" loading=\"lazy\"><figcaption>Custom stone mailbox built by Rock Works Masonry.</figcaption></figure><figure><img src=\"/assets/img/stone-columns.jpg\" alt=\"Stone columns built by Rock Works Masonry\" loading=\"lazy\"><figcaption>Stone columns built by Rock Works Masonry.</figcaption></figure>"
       },
-      {},
-      {
-        "h2": "Photos of our work"
-      },
-      {
-        "p": "Stone Mailboxes & Columns by Rock Works Masonry — real jobs, photographed by our crew."
-      },
       {
         "html": "<div class=\"photo-strip\"><figure><img src=\"/assets/img/stone-mailbox.jpg\" alt=\"Stone mailbox built by Rock Works Masonry\" loading=\"lazy\"><figcaption>Stone mailbox built by Rock Works Masonry.</figcaption></figure><figure><img src=\"/assets/img/stone-columns.jpg\" alt=\"Stone columns with caps\" loading=\"lazy\"><figcaption>Stone columns with caps.</figcaption></figure><figure><img src=\"/assets/img/stone-columns-in-front-of-house.jpg\" alt=\"Stone columns at the front of a home\" loading=\"lazy\"><figcaption>Stone columns at the front of a home.</figcaption></figure></div>"
-      },
-      {
-        "h2": "How it works"
-      },
-      {
-        "p": "The same four steps on every job, so you know what happens next."
-      },
-      {
-        "html": "<div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><b>Free on-site visit</b>We come out, look at the job in person, and talk through what you want.</div><div class=\"step\"><span class=\"num\">2</span><b>Written estimate</b>You get the price in writing — what is included, and what is not.</div><div class=\"step\"><span class=\"num\">3</span><b>The build</b>John and his crew build it, with the base, drainage, and materials done right for Western New York winters.</div><div class=\"step\"><span class=\"num\">4</span><b>Final walkthrough</b>We walk the finished job with you before we call it done.</div></div>"
       },
       {
         "h2": "Questions homeowners ask"
       },
       {
         "faq": [
-          {
-            "q": "How much does a stone mailbox cost in Western NY?",
-            "a": "<p>A stone mailbox on a proper footing typically runs $1,500 to $4,000. Stone entry columns usually run $1,500 to $4,000 each, depending on the height, the stone, and whether they get caps, lights, or a house number. These are typical ranges for the Southtowns, not a quote — your free on-site visit and written estimate give you the real number. <a href=\"/cost-estimator/?project=mailbox\">Try our cost estimator &rarr;</a></p>"
-          },
           {
             "q": "Will a stone mailbox survive winter?",
             "a": "<p>Yes — if it is built on a proper footing below the frost line. That is the whole difference between a stone mailbox that stands straight for decades and one that leans after the first winter.</p>"
@@ -4562,16 +4274,8 @@
             "a": "<p>Yes — we match the stone and the mortar to the house, the chimney, or the entry, so the mailbox looks like it was always part of the property.</p>"
           },
           {
-            "q": "How long does a stone mailbox take to build?",
-            "a": "<p>A single stone mailbox usually takes 1 to 2 days, plus a few days for the footing and mortar to cure before the box goes on. A pair of entry columns usually takes 2 to 4 days. We give you a real schedule in writing before we start.</p>"
-          },
-          {
             "q": "Do I need a permit for a stone mailbox?",
             "a": "<p>Most towns do not require a permit for a mailbox, but it sits in the road right-of-way, so it has to meet Postal Service rules: the bottom of the box 41 to 45 inches above the road, and its front 6 to 8 inches back from the curb or road edge. Towns generally are not responsible if a plow hits a mailbox in the right-of-way — one more reason to build it solid.</p>"
-          },
-          {
-            "q": "Do you warranty mailbox and column work?",
-            "a": "<p>Most masonry contractors in Western New York warranty their workmanship for 1 to 5 years. Ours is written into your estimate, so you know exactly what is covered before any work starts. Products such as Unilock pavers and wall units also carry their manufacturer's own warranty.</p>"
           },
           {
             "q": "How tall should a mailbox be?",
@@ -4584,12 +4288,26 @@
           {
             "q": "Can you add a light or house number?",
             "a": "<p>Yes. Lights, house numbers, a newspaper slot, and caps can all be built in. Lights need power run to the mailbox, which we plan for.</p>"
-          },
-          {
-            "q": "Can you match my mailbox to the house?",
-            "a": "<p>Yes — we match the stone and mortar to the house, the chimney, or the entry columns, so it all looks like one property.</p>"
           }
         ]
+      },
+      {
+        "h2": "Related services"
+      },
+      {
+        "html": "<div class=\"rel-grid\"><a class=\"rel\" href=\"/paver-driveways/\"><img src=\"/assets/facebook/award-driveway-aerial-2.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Paver Driveways</b><span>Unilock paver driveways with medallions and inlays.</span></span></a><a class=\"rel\" href=\"/stone-veneer/\"><img src=\"/assets/facebook/river-rock-veneer-home.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>Stone Veneer & Cultured Stone</b><span>Veneer facades and cultured stone, styled for your home.</span></span></a><a class=\"rel\" href=\"/new-construction/\"><img src=\"/assets/img/stone-columns-in-front-of-house.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"rel-body\"><b>New Construction Masonry</b><span>Brick, block, and stone for new homes and additions.</span></span></a></div>"
+      },
+      {
+        "h2": "Guides and tools"
+      },
+      {
+        "html": "<ul class=\"guide-list\"><li><a href=\"/cost-estimator/?project=mailbox\">Cost estimator: typical stone mailbox prices in a minute</a></li><li><a href=\"/blog/stone-mailbox-vs-regular-mailbox/\">Stone Mailbox vs. Regular Mailbox: Why Stone Holds Up in WNY Winters</a></li><li><a href=\"/blog/how-to-choose-a-mason-western-ny/\">How to Choose a Mason in Western New York</a></li></ul>"
+      },
+      {
+        "h2": "Where we work"
+      },
+      {
+        "html": "<p>We build stone mailboxes and columns across Erie County and northern Cattaraugus County. Pick your town for local permits, ground, and timing:</p><p class=\"town-line\"><a href=\"/springville-ny/\">Springville</a> <span class=\"sep\">&middot;</span> <a href=\"/east-aurora-ny/\">East Aurora</a> <span class=\"sep\">&middot;</span> <a href=\"/orchard-park-ny/\">Orchard Park</a> <span class=\"sep\">&middot;</span> <a href=\"/hamburg-ny/\">Hamburg</a> <span class=\"sep\">&middot;</span> <a href=\"/colden-ny/\">Colden</a> <span class=\"sep\">&middot;</span> <a href=\"/boston-ny/\">Boston</a> <span class=\"sep\">&middot;</span> <a href=\"/ellicottville-ny/\">Ellicottville</a> <span class=\"sep\">&middot;</span> <a href=\"/service-area/\">All towns we serve</a></p>"
       },
       {},
       {
