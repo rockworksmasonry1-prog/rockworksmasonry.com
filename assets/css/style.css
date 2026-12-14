@@ -763,3 +763,17 @@ background:rgba(16,14,12,.35);-webkit-backdrop-filter:blur(6px);backdrop-filter:
 /* mobile: keep wide content (price table) inside the screen (Dec 14 2026) */
 .band .inner>.band-head,.band .inner>.band-body{min-width:0}
 @media (max-width:640px){.ce-table{min-width:0}.ce-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.ce-table,.ce-table tbody,.ce-table tr,.ce-table th,.ce-table td{display:block}.ce-table tr{padding:14px 0;border-bottom:1px solid var(--line,rgba(0,0,0,.1))}.ce-table th,.ce-table td{padding:2px 0;border:0}.ce-table td:nth-child(2){white-space:normal;margin-top:4px}}
+
+/* footer: three columns on desktop (Dec 14 2026). The logo column used to
+   stretch and squeeze the text into a narrow strip on the right. */
+.site-footer{padding-top:clamp(64px,7vw,96px)}
+@media (min-width:861px){
+.footer-slim{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,.8fr);grid-template-rows:auto auto 1fr;gap:28px 72px;align-items:start}
+.footer-logo{grid-column:1;grid-row:1}
+.footer-line{grid-column:1;grid-row:2/4;font-size:clamp(1.6rem,2.3vw,2.2rem);max-width:15em}
+.footer-contact{grid-column:2;grid-row:1;display:flex;flex-direction:column;align-items:flex-start;gap:12px;font-size:0}
+.footer-contact a{font-size:1.05rem;margin:0}
+.footer-social{grid-column:2;grid-row:2;align-self:start;margin:0}
+.footer-nav{grid-column:3;grid-row:1/4;flex-direction:column;gap:12px}
+.footer-contact::before,.footer-nav::before{content:attr(data-label);display:block;font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--red-hot,#e03a3e);margin-bottom:6px}
+}
